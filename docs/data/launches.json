@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T10:11:54.859Z",
+ "generatedAt": "2026-11-29T18:45:52.309Z",
  "siteUrl": "https://benjaminowens612.github.io/spacex-launch-alerts/",
  "categories": [
   {
@@ -28,13 +28,13 @@
    "id": "all",
    "name": "SpaceX Launches",
    "description": "Every SpaceX launch",
-   "count": 62
+   "count": 61
   },
   {
    "id": "no-starlink",
    "name": "SpaceX (no Starlink)",
    "description": "Everything except routine Starlink missions",
-   "count": 61
+   "count": 60
   },
   {
    "id": "notable",
@@ -62,39 +62,6 @@
   }
  ],
  "launches": [
-  {
-   "id": "951a341f-236b-42fe-a667-4ab2fcf36eac",
-   "name": "Falcon 9 Block 5 | NROL-136",
-   "mission": "NROL-136",
-   "vehicle": "Falcon 9",
-   "categories": [
-    "other"
-   ],
-   "status": "Success",
-   "statusName": "Launch Successful",
-   "net": "2026-11-22T12:23:56Z",
-   "precision": "exact",
-   "precisionName": "Second",
-   "windowStart": "2026-11-22T12:16:00Z",
-   "windowEnd": "2026-11-22T12:46:00Z",
-   "pad": "Space Launch Complex 4E",
-   "padShort": "SLC-4E",
-   "location": "Vandenberg SFB, CA, USA",
-   "site": "Vandenberg",
-   "landing": {
-    "label": "LZ-4",
-    "name": "Landing Zone 4",
-    "type": "RTLS"
-   },
-   "orbit": "Low Earth Orbit",
-   "description": "Fifteenth batch of satellites for a reconnaissance satellite constellation built by SpaceX and Northrop Grumman for the National Reconnaissance Office to provide imaging and other reconnaissance capabilities.",
-   "probability": 100,
-   "webcast": "https://www.youtube.com/watch?v=NFIjyRFTPao",
-   "webcastLive": false,
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_on_slc_image_thumbnail_20241024165957.jpeg",
-   "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_on_slc_image_20241024165956.jpg",
-   "updated": "2026-11-23T01:22:16Z"
-  },
   {
    "id": "460d9db7-eaf6-4cd9-b095-cff433534c09",
    "name": "Falcon 9 Block 5 | USSF-266",
@@ -130,14 +97,14 @@
   },
   {
    "id": "d74afbc7-0de5-491c-be05-4e9c31f736ac",
-   "name": "Falcon 9 Block 5 | Cygnus CRS-2 NG-25",
-   "mission": "Cygnus CRS-2 NG-25",
+   "name": "Falcon 9 Block 5 | Cygnus CRS-2 NG-25 (S.S. James “Jim” A. Lovell)",
+   "mission": "Cygnus CRS-2 NG-25 (S.S. James “Jim” A. Lovell)",
    "vehicle": "Falcon 9",
    "categories": [
     "other"
    ],
-   "status": "Go",
-   "statusName": "Go for Launch",
+   "status": "Deployed",
+   "statusName": "Payload Deployed",
    "net": "2026-11-29T15:47:23Z",
    "precision": "exact",
    "precisionName": "Second",
@@ -155,11 +122,11 @@
    "orbit": "Low Earth Orbit",
    "description": "This is the 25th flight of the Orbital ATK's uncrewed resupply spacecraft Cygnus and its 24th flight to the International Space Station under the Commercial Resupply Services contract with NASA.",
    "probability": 75,
-   "webcast": "https://www.youtube.com/watch?v=YLrybIli73I",
+   "webcast": "https://www.youtube.com/watch?v=p60kliiJUTs",
    "webcastLive": false,
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-   "updated": "2026-11-29T02:38:09Z"
+   "updated": "2026-11-29T16:53:21Z"
   },
   {
    "id": "b0d27def-0a88-44c3-a947-1fd5b8503e2c",
@@ -171,9 +138,9 @@
    ],
    "status": "Go",
    "statusName": "Go for Launch",
-   "net": "2026-11-30T02:26:00Z",
+   "net": "2026-11-30T04:22:05Z",
    "precision": "exact",
-   "precisionName": "Minute",
+   "precisionName": "Second",
    "windowStart": "2026-11-30T02:26:00Z",
    "windowEnd": "2026-11-30T06:26:00Z",
    "pad": "Space Launch Complex 4E",
@@ -192,7 +159,7 @@
    "webcastLive": false,
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20260816171423.jpeg",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20260816171423.jpg",
-   "updated": "2026-11-29T04:43:32Z"
+   "updated": "2026-11-29T17:24:31Z"
   },
   {
    "id": "5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
@@ -225,7 +192,7 @@
    "webcastLive": false,
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_on_slc_image_thumbnail_20241024165957.jpeg",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_on_slc_image_20241024165956.jpg",
-   "updated": "2026-11-23T16:43:43Z"
+   "updated": "2026-11-29T11:29:44Z"
   },
   {
    "id": "8bf5f61e-a7e1-41e6-aede-7b87e4beebab",
@@ -382,7 +349,7 @@
    "webcastLive": false,
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20241020164114.jpeg",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20241020164113.jpeg",
-   "updated": "2026-11-20T18:32:42Z"
+   "updated": "2026-11-29T11:29:47Z"
   },
   {
    "id": "71df1dd0-d658-4762-b0bc-0fca6886aea7",
@@ -474,39 +441,6 @@
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192320.png",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png",
    "updated": "2026-11-20T18:33:02Z"
-  },
-  {
-   "id": "11b218b1-5e40-4b9d-854e-50320299239d",
-   "name": "Falcon 9 Block 5 | BlueBird 14-16 (Block 2 #9-11)",
-   "mission": "BlueBird 14-16 (Block 2 #9-11)",
-   "vehicle": "Falcon 9",
-   "categories": [
-    "other"
-   ],
-   "status": "TBD",
-   "statusName": "To Be Determined",
-   "net": "2026-12-31T00:00:00Z",
-   "precision": "vague",
-   "precisionName": "Quarter 4",
-   "windowStart": "2026-12-31T00:00:00Z",
-   "windowEnd": "2026-12-31T00:00:00Z",
-   "pad": "Space Launch Complex 40",
-   "padShort": "SLC-40",
-   "location": "Cape Canaveral SFS, FL, USA",
-   "site": "Cape Canaveral",
-   "landing": {
-    "label": "ASOG",
-    "name": "A Shortfall of Gravitas",
-    "type": "ASDS"
-   },
-   "orbit": "Low Earth Orbit",
-   "description": "AST SpaceMobile’s Block 2 BlueBird satellites are designed to deliver up to 10 times the bandwidth capacity of the BlueBird Block 1 satellites, required to achieve 24/7 continuous cellular broadband service coverage in the United States, with beams designed to support a capacity of up to 40 MHz, enabling peak data transmission speeds up to 120 Mbps, supporting voice, full data and video applications. The Block 2 BlueBirds, featuring as large as 2400 square foot communications arrays, will be the largest satellites ever commercially deployed in Low Earth orbit once launched.\r\n\r\nThis launch will feature 3 satellites.",
-   "probability": null,
-   "webcast": null,
-   "webcastLive": false,
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/f9_on_slc-40_2_image_thumbnail_20240919072420.jpeg",
-   "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/f9_on_slc-40_2_image_20240919072420.jpg",
-   "updated": "2026-10-15T12:12:53Z"
   },
   {
    "id": "2d0472b9-463d-49c8-afb1-7925e49a3368",
@@ -861,6 +795,35 @@
    "updated": "2026-11-09T18:22:21Z"
   },
   {
+   "id": "c277ebf9-3ce3-49d6-b212-2f350a2b89ee",
+   "name": "Falcon 9 Block 5 | Amazon Leo (LF-05)",
+   "mission": "Amazon Leo (LF-05)",
+   "vehicle": "Falcon 9",
+   "categories": [
+    "other"
+   ],
+   "status": "TBD",
+   "statusName": "To Be Determined",
+   "net": "2027-01-31T00:00:00Z",
+   "precision": "vague",
+   "precisionName": "Month",
+   "windowStart": "2027-01-31T00:00:00Z",
+   "windowEnd": "2027-01-31T00:00:00Z",
+   "pad": "Unknown Pad",
+   "padShort": null,
+   "location": "Cape Canaveral SFS, FL, USA",
+   "site": "Cape Canaveral",
+   "landing": null,
+   "orbit": "Low Earth Orbit",
+   "description": "Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit designed to offer broadband internet access managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276 satellites. The satellites are projected to be placed in 98 orbital planes in three orbital layers, one at 590 km, 610 km and 630 km altitude.",
+   "probability": null,
+   "webcast": null,
+   "webcastLive": false,
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
+   "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
+   "updated": "2026-11-29T17:22:58Z"
+  },
+  {
    "id": "de3d5d91-f115-4a86-b923-203a91a08735",
    "name": "Falcon 9 Block 5 | Axiom Space Mission 5",
    "mission": "Axiom Space Mission 5",
@@ -1128,6 +1091,39 @@
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_on_slc_image_thumbnail_20241221043404.jpeg",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_on_slc_image_20241221043403.jpg",
    "updated": "2026-09-20T02:11:19Z"
+  },
+  {
+   "id": "11b218b1-5e40-4b9d-854e-50320299239d",
+   "name": "Falcon 9 Block 5 | BlueBird 14-16 (Block 2 #9-11)",
+   "mission": "BlueBird 14-16 (Block 2 #9-11)",
+   "vehicle": "Falcon 9",
+   "categories": [
+    "other"
+   ],
+   "status": "TBD",
+   "statusName": "To Be Determined",
+   "net": "2027-03-31T00:00:00Z",
+   "precision": "vague",
+   "precisionName": "Quarter 1",
+   "windowStart": "2027-03-31T00:00:00Z",
+   "windowEnd": "2027-03-31T00:00:00Z",
+   "pad": "Space Launch Complex 40",
+   "padShort": "SLC-40",
+   "location": "Cape Canaveral SFS, FL, USA",
+   "site": "Cape Canaveral",
+   "landing": {
+    "label": "ASOG",
+    "name": "A Shortfall of Gravitas",
+    "type": "ASDS"
+   },
+   "orbit": "Low Earth Orbit",
+   "description": "AST SpaceMobile’s Block 2 BlueBird satellites are designed to deliver up to 10 times the bandwidth capacity of the BlueBird Block 1 satellites, required to achieve 24/7 continuous cellular broadband service coverage in the United States, with beams designed to support a capacity of up to 40 MHz, enabling peak data transmission speeds up to 120 Mbps, supporting voice, full data and video applications. The Block 2 BlueBirds, featuring as large as 2400 square foot communications arrays, will be the largest satellites ever commercially deployed in Low Earth orbit once launched.\r\n\r\nThis launch will feature 3 satellites.",
+   "probability": null,
+   "webcast": null,
+   "webcastLive": false,
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/f9_on_slc-40_2_image_thumbnail_20240919072420.jpeg",
+   "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/f9_on_slc-40_2_image_20240919072420.jpg",
+   "updated": "2026-11-29T17:21:43Z"
   },
   {
    "id": "4cc61288-6f94-41de-8fd5-7fe4d72aedfb",
@@ -1891,35 +1887,6 @@
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
    "updated": "2024-07-23T07:00:38Z"
-  },
-  {
-   "id": "37908d2e-fb37-4cb1-80ca-35f1ca949b76",
-   "name": "Falcon 9 Block 5 | Exolaunch Exo-1",
-   "mission": "Exolaunch Exo-1",
-   "vehicle": "Falcon 9",
-   "categories": [
-    "other"
-   ],
-   "status": "TBD",
-   "statusName": "To Be Determined",
-   "net": "2027-12-31T00:00:00Z",
-   "precision": "vague",
-   "precisionName": "Quarter 4",
-   "windowStart": "2027-12-31T00:00:00Z",
-   "windowEnd": "2027-12-31T00:00:00Z",
-   "pad": "Space Launch Complex 4E",
-   "padShort": "SLC-4E",
-   "location": "Vandenberg SFB, CA, USA",
-   "site": "Vandenberg",
-   "landing": null,
-   "orbit": "Low Earth Orbit",
-   "description": "Dedicated ride-share mission to be offered by the small satellite launch integrator Exolaunch to low Earth orbit.",
-   "probability": null,
-   "webcast": null,
-   "webcastLive": false,
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
-   "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-   "updated": "2026-05-27T15:50:10Z"
   }
  ]
 }

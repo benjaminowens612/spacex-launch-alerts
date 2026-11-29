@@ -10,29 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
 URL:https://benjaminowens612.github.io/spacex-launch-alerts/
 BEGIN:VEVENT
-UID:951a341f-236b-42fe-a667-4ab2fcf36eac@spacex-launch-alerts
-DTSTAMP:20261123T012216Z
-LAST-MODIFIED:20261123T012216Z
-SEQUENCE:217560136
-SUMMARY:✅ Falcon 9 · NROL-136
-DTSTART:20261122T122356Z
-DTEND:20261122T125356Z
-LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
-DESCRIPTION:Status: Launch Successful\nWindow: Sun\, 22 Nov 2026 12:16:00 U
- TC – Sun\, 22 Nov 2026 12:46:00 UTC\nWeather: 100% GO\nOrbit: Low Earth 
- Orbit\nPad: Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA\n\n▶ Wat
- ch live: https://www.youtube.com/watch?v=NFIjyRFTPao\n\nFifteenth batch of
-  satellites for a reconnaissance satellite constellation built by SpaceX a
- nd Northrop Grumman for the National Reconnaissance Office to provide imag
- ing and other reconnaissance capabilities.\n\nCountdown & updates: https:/
- /benjaminowens612.github.io/spacex-launch-alerts/#951a341f-236b-42fe-a667-
- 4ab2fcf36eac
-URL:https://www.youtube.com/watch?v=NFIjyRFTPao
-CATEGORIES:other
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:460d9db7-eaf6-4cd9-b095-cff433534c09@spacex-launch-alerts
 DTSTAMP:20261125T024538Z
 LAST-MODIFIED:20261125T024538Z
@@ -57,44 +34,47 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d74afbc7-0de5-491c-be05-4e9c31f736ac@spacex-launch-alerts
-DTSTAMP:20261129T023809Z
-LAST-MODIFIED:20261129T023809Z
-SEQUENCE:218083089
-SUMMARY:🚀 Falcon 9 · Cygnus CRS-2 NG-25
+DTSTAMP:20261129T165321Z
+LAST-MODIFIED:20261129T165321Z
+SEQUENCE:218134401
+SUMMARY:🚀 Falcon 9 · Cygnus CRS-2 NG-25 (S.S. James “Jim” A. Lovell
+ )
 DTSTART:20261129T154723Z
 DTEND:20261129T161723Z
 LOCATION:Space Launch Complex 40\, Cape Canaveral SFS\, FL\, USA
-DESCRIPTION:Status: Go for Launch\nLaunch: Sun\, 29 Nov 2026 15:47:23 UTC (
- instantaneous window)\nWeather: 75% GO\nOrbit: Low Earth Orbit\nPad: Space
-  Launch Complex 40\, Cape Canaveral SFS\, FL\, USA\n\n▶ Watch live: http
- s://www.youtube.com/watch?v=YLrybIli73I\n\nThis is the 25th flight of the 
- Orbital ATK's uncrewed resupply spacecraft Cygnus and its 24th flight to t
- he International Space Station under the Commercial Resupply Services cont
- ract with NASA.\n\nCountdown & updates: https://benjaminowens612.github.io
- /spacex-launch-alerts/#d74afbc7-0de5-491c-be05-4e9c31f736ac
-URL:https://www.youtube.com/watch?v=YLrybIli73I
+DESCRIPTION:Status: Payload Deployed\nLaunch: Sun\, 29 Nov 2026 15:47:23 UT
+ C (instantaneous window)\nWeather: 75% GO\nOrbit: Low Earth Orbit\nPad: Sp
+ ace Launch Complex 40\, Cape Canaveral SFS\, FL\, USA\n\n▶ Watch live: h
+ ttps://www.youtube.com/watch?v=p60kliiJUTs\n\nThis is the 25th flight of t
+ he Orbital ATK's uncrewed resupply spacecraft Cygnus and its 24th flight t
+ o the International Space Station under the Commercial Resupply Services c
+ ontract with NASA.\n\nCountdown & updates: https://benjaminowens612.github
+ .io/spacex-launch-alerts/#d74afbc7-0de5-491c-be05-4e9c31f736ac
+URL:https://www.youtube.com/watch?v=p60kliiJUTs
 CATEGORIES:other
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:T-1h: Falcon 9 · Cygnus CRS-2 NG-25
+DESCRIPTION:T-1h: Falcon 9 · Cygnus CRS-2 NG-25 (S.S. James “Jim” A. L
+ ovell)
 TRIGGER:-PT60M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:T-10m: Falcon 9 · Cygnus CRS-2 NG-25
+DESCRIPTION:T-10m: Falcon 9 · Cygnus CRS-2 NG-25 (S.S. James “Jim” A. 
+ Lovell)
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b0d27def-0a88-44c3-a947-1fd5b8503e2c@spacex-launch-alerts
-DTSTAMP:20261129T044332Z
-LAST-MODIFIED:20261129T044332Z
-SEQUENCE:218090612
+DTSTAMP:20261129T172431Z
+LAST-MODIFIED:20261129T172431Z
+SEQUENCE:218136271
 SUMMARY:🚀 Falcon 9 · USSF-380
-DTSTART:20261130T022600Z
-DTEND:20261130T062600Z
+DTSTART:20261130T042205Z
+DTEND:20261130T082205Z
 LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
 DESCRIPTION:Status: Go for Launch\nWindow: Mon\, 30 Nov 2026 02:26:00 UTC 
  – Mon\, 30 Nov 2026 06:26:00 UTC\nOrbit: Low Earth Orbit\nPad: Space Lau
@@ -122,9 +102,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:5591cfa3-6336-41ab-a37a-7c57aa28ab5f@spacex-launch-alerts
-DTSTAMP:20261123T164343Z
-LAST-MODIFIED:20261123T164343Z
-SEQUENCE:217615423
+DTSTAMP:20261129T112944Z
+LAST-MODIFIED:20261129T112944Z
+SEQUENCE:218114984
 SUMMARY:🚀 [TBC] Falcon 9 · NROL-132
 DTSTART:20261202T203000Z
 DTEND:20261203T003000Z
