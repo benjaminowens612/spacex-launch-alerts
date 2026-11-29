@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-28T21:05:26.434Z",
+ "generatedAt": "2026-11-29T01:59:46.153Z",
  "siteUrl": "https://benjaminowens612.github.io/spacex-launch-alerts/",
  "categories": [
   {
@@ -129,39 +129,6 @@
    "updated": "2026-11-25T02:45:38Z"
   },
   {
-   "id": "b0d27def-0a88-44c3-a947-1fd5b8503e2c",
-   "name": "Falcon 9 Block 5 | USSF-380",
-   "mission": "USSF-380",
-   "vehicle": "Falcon 9",
-   "categories": [
-    "other"
-   ],
-   "status": "Go",
-   "statusName": "Go for Launch",
-   "net": "2026-11-29T06:26:45Z",
-   "precision": "exact",
-   "precisionName": "Second",
-   "windowStart": "2026-11-29T04:39:00Z",
-   "windowEnd": "2026-11-29T08:39:00Z",
-   "pad": "Space Launch Complex 4E",
-   "padShort": "SLC-4E",
-   "location": "Vandenberg SFB, CA, USA",
-   "site": "Vandenberg",
-   "landing": {
-    "label": "OCISLY",
-    "name": "Of Course I Still Love You",
-    "type": "ASDS"
-   },
-   "orbit": "Low Earth Orbit",
-   "description": "A classified mission for the United States Space Force. It is possibly a batch of classified LEO satellites based on SpaceX’s Starshield satellite bus, based on locations of rocket stage drop zones being exact fits with previous Starlink Group 15 launches.",
-   "probability": null,
-   "webcast": "https://www.youtube.com/watch?v=xpfmP-4EGIw",
-   "webcastLive": false,
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20260816171423.jpeg",
-   "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20260816171423.jpg",
-   "updated": "2026-11-28T18:39:31Z"
-  },
-  {
    "id": "d74afbc7-0de5-491c-be05-4e9c31f736ac",
    "name": "Falcon 9 Block 5 | Cygnus CRS-2 NG-25",
    "mission": "Cygnus CRS-2 NG-25",
@@ -187,12 +154,45 @@
    },
    "orbit": "Low Earth Orbit",
    "description": "This is the 25th flight of the Orbital ATK's uncrewed resupply spacecraft Cygnus and its 24th flight to the International Space Station under the Commercial Resupply Services contract with NASA.",
-   "probability": 60,
+   "probability": 75,
    "webcast": "https://www.youtube.com/watch?v=YLrybIli73I",
    "webcastLive": false,
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-   "updated": "2026-11-28T17:57:49Z"
+   "updated": "2026-11-29T01:58:27Z"
+  },
+  {
+   "id": "b0d27def-0a88-44c3-a947-1fd5b8503e2c",
+   "name": "Falcon 9 Block 5 | USSF-380",
+   "mission": "USSF-380",
+   "vehicle": "Falcon 9",
+   "categories": [
+    "other"
+   ],
+   "status": "Go",
+   "statusName": "Go for Launch",
+   "net": "2026-11-30T02:26:00Z",
+   "precision": "exact",
+   "precisionName": "Minute",
+   "windowStart": "2026-11-30T02:26:00Z",
+   "windowEnd": "2026-11-30T06:26:00Z",
+   "pad": "Space Launch Complex 4E",
+   "padShort": "SLC-4E",
+   "location": "Vandenberg SFB, CA, USA",
+   "site": "Vandenberg",
+   "landing": {
+    "label": "OCISLY",
+    "name": "Of Course I Still Love You",
+    "type": "ASDS"
+   },
+   "orbit": "Low Earth Orbit",
+   "description": "A classified mission for the United States Space Force. It is possibly a batch of classified LEO satellites based on SpaceX’s Starshield satellite bus, based on locations of rocket stage drop zones being exact fits with previous Starlink Group 15 launches.",
+   "probability": null,
+   "webcast": "https://www.youtube.com/watch?v=xpfmP-4EGIw",
+   "webcastLive": false,
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20260816171423.jpeg",
+   "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20260816171423.jpg",
+   "updated": "2026-11-29T01:51:22Z"
   },
   {
    "id": "5591cfa3-6336-41ab-a37a-7c57aa28ab5f",

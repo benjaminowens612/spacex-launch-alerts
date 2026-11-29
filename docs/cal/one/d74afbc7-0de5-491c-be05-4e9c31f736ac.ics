@@ -6,15 +6,15 @@ METHOD:PUBLISH
 URL:https://benjaminowens612.github.io/spacex-launch-alerts/
 BEGIN:VEVENT
 UID:d74afbc7-0de5-491c-be05-4e9c31f736ac@spacex-launch-alerts
-DTSTAMP:20261128T175749Z
-LAST-MODIFIED:20261128T175749Z
-SEQUENCE:218051869
+DTSTAMP:20261129T015827Z
+LAST-MODIFIED:20261129T015827Z
+SEQUENCE:218080707
 SUMMARY:🚀 Falcon 9 · Cygnus CRS-2 NG-25
 DTSTART:20261129T154723Z
 DTEND:20261129T161723Z
 LOCATION:Space Launch Complex 40\, Cape Canaveral SFS\, FL\, USA
 DESCRIPTION:Status: Go for Launch\nLaunch: Sun\, 29 Nov 2026 15:47:23 UTC (
- instantaneous window)\nWeather: 60% GO\nOrbit: Low Earth Orbit\nPad: Space
+ instantaneous window)\nWeather: 75% GO\nOrbit: Low Earth Orbit\nPad: Space
   Launch Complex 40\, Cape Canaveral SFS\, FL\, USA\n\n▶ Watch live: http
  s://www.youtube.com/watch?v=YLrybIli73I\n\nThis is the 25th flight of the 
  Orbital ATK's uncrewed resupply spacecraft Cygnus and its 24th flight to t
