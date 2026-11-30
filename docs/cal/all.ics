@@ -34,44 +34,31 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d74afbc7-0de5-491c-be05-4e9c31f736ac@spacex-launch-alerts
-DTSTAMP:20261129T165321Z
-LAST-MODIFIED:20261129T165321Z
-SEQUENCE:218134401
-SUMMARY:🚀 Falcon 9 · Cygnus CRS-2 NG-25 (S.S. James “Jim” A. Lovell
- )
+DTSTAMP:20261129T231529Z
+LAST-MODIFIED:20261129T231529Z
+SEQUENCE:218157329
+SUMMARY:✅ Falcon 9 · Cygnus CRS-2 NG-25 (S.S. James “Jim” A. Lovell)
 DTSTART:20261129T154723Z
 DTEND:20261129T161723Z
 LOCATION:Space Launch Complex 40\, Cape Canaveral SFS\, FL\, USA
-DESCRIPTION:Status: Payload Deployed\nLaunch: Sun\, 29 Nov 2026 15:47:23 UT
- C (instantaneous window)\nWeather: 75% GO\nOrbit: Low Earth Orbit\nPad: Sp
- ace Launch Complex 40\, Cape Canaveral SFS\, FL\, USA\n\n▶ Watch live: h
- ttps://www.youtube.com/watch?v=p60kliiJUTs\n\nThis is the 25th flight of t
- he Orbital ATK's uncrewed resupply spacecraft Cygnus and its 24th flight t
- o the International Space Station under the Commercial Resupply Services c
- ontract with NASA.\n\nCountdown & updates: https://benjaminowens612.github
- .io/spacex-launch-alerts/#d74afbc7-0de5-491c-be05-4e9c31f736ac
+DESCRIPTION:Status: Launch Successful\nLaunch: Sun\, 29 Nov 2026 15:47:23 U
+ TC (instantaneous window)\nWeather: 75% GO\nOrbit: Low Earth Orbit\nPad: S
+ pace Launch Complex 40\, Cape Canaveral SFS\, FL\, USA\n\n▶ Watch live: 
+ https://www.youtube.com/watch?v=p60kliiJUTs\n\nThis is the 25th flight of 
+ the Orbital ATK's uncrewed resupply spacecraft Cygnus and its 24th flight 
+ to the International Space Station under the Commercial Resupply Services 
+ contract with NASA.\n\nCountdown & updates: https://benjaminowens612.githu
+ b.io/spacex-launch-alerts/#d74afbc7-0de5-491c-be05-4e9c31f736ac
 URL:https://www.youtube.com/watch?v=p60kliiJUTs
 CATEGORIES:other
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:T-1h: Falcon 9 · Cygnus CRS-2 NG-25 (S.S. James “Jim” A. L
- ovell)
-TRIGGER:-PT60M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:T-10m: Falcon 9 · Cygnus CRS-2 NG-25 (S.S. James “Jim” A. 
- Lovell)
-TRIGGER:-PT10M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b0d27def-0a88-44c3-a947-1fd5b8503e2c@spacex-launch-alerts
-DTSTAMP:20261129T172431Z
-LAST-MODIFIED:20261129T172431Z
-SEQUENCE:218136271
+DTSTAMP:20261129T234126Z
+LAST-MODIFIED:20261129T234126Z
+SEQUENCE:218158886
 SUMMARY:🚀 Falcon 9 · USSF-380
 DTSTART:20261130T042205Z
 DTEND:20261130T082205Z
