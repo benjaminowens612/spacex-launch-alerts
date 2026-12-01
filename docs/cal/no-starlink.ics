@@ -79,15 +79,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:5591cfa3-6336-41ab-a37a-7c57aa28ab5f@spacex-launch-alerts
-DTSTAMP:20261130T194307Z
-LAST-MODIFIED:20261130T194307Z
-SEQUENCE:218230987
+DTSTAMP:20261201T020715Z
+LAST-MODIFIED:20261201T020715Z
+SEQUENCE:218254035
 SUMMARY:🚀 Falcon 9 · NROL-132
-DTSTART:20261202T203000Z
-DTEND:20261202T233000Z
+DTSTART:20261203T201600Z
+DTEND:20261203T231600Z
 LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
-DESCRIPTION:Status: Go for Launch\nWindow: Wed\, 02 Dec 2026 20:30:00 UTC 
- – Wed\, 02 Dec 2026 23:30:00 UTC\nOrbit: Low Earth Orbit\nPad: Space Lau
+DESCRIPTION:Status: Go for Launch\nWindow: Thu\, 03 Dec 2026 20:16:00 UTC 
+ – Thu\, 03 Dec 2026 23:16:00 UTC\nOrbit: Low Earth Orbit\nPad: Space Lau
  nch Complex 4E\, Vandenberg SFB\, CA\, USA\n\n▶ Watch live: https://x.co
  m/i/broadcasts/2kEmZgyAnXEyJk\n\nSixteenth batch of satellites for a recon
  naissance satellite constellation built by SpaceX and Northrop Grumman for
