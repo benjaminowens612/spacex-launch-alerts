@@ -10,33 +10,10 @@ REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
 URL:https://benjaminowens612.github.io/spacex-launch-alerts/
 BEGIN:VEVENT
-UID:460d9db7-eaf6-4cd9-b095-cff433534c09@spacex-launch-alerts
-DTSTAMP:20261125T024538Z
-LAST-MODIFIED:20261125T024538Z
-SEQUENCE:217737938
-SUMMARY:✅ Falcon 9 · USSF-266
-DTSTART:20261124T160859Z
-DTEND:20261124T200859Z
-LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
-DESCRIPTION:Status: Launch Successful\nWindow: Tue\, 24 Nov 2026 15:55:00 U
- TC – Tue\, 24 Nov 2026 19:55:00 UTC\nOrbit: Polar Orbit\nPad: Space Laun
- ch Complex 4E\, Vandenberg SFB\, CA\, USA\n\n▶ Watch live: https://www.y
- outube.com/watch?v=Fb7P2xSoF28\n\nA classified mission for the United Stat
- es Space Force. It is possibly a batch of classified LEO satellites based 
- on SpaceX’s Starshield satellite bus\, based on locations of ascent rock
- et stage drop zones being fits with previous SDA Transport Layer launches.
- \n\nCountdown & updates: https://benjaminowens612.github.io/spacex-launch-
- alerts/#460d9db7-eaf6-4cd9-b095-cff433534c09
-URL:https://www.youtube.com/watch?v=Fb7P2xSoF28
-CATEGORIES:other
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:d74afbc7-0de5-491c-be05-4e9c31f736ac@spacex-launch-alerts
-DTSTAMP:20261130T153657Z
-LAST-MODIFIED:20261130T153657Z
-SEQUENCE:218216217
+DTSTAMP:20261201T160603Z
+LAST-MODIFIED:20261201T160603Z
+SEQUENCE:218304363
 SUMMARY:✅ Falcon 9 · Cygnus CRS-2 NG-25 (S.S. James “Jim” A. Lovell)
 DTSTART:20261129T154723Z
 DTEND:20261129T161723Z
@@ -78,38 +55,6 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:5591cfa3-6336-41ab-a37a-7c57aa28ab5f@spacex-launch-alerts
-DTSTAMP:20261201T020715Z
-LAST-MODIFIED:20261201T020715Z
-SEQUENCE:218254035
-SUMMARY:🚀 Falcon 9 · NROL-132
-DTSTART:20261203T201600Z
-DTEND:20261203T231600Z
-LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
-DESCRIPTION:Status: Go for Launch\nWindow: Thu\, 03 Dec 2026 20:16:00 UTC 
- – Thu\, 03 Dec 2026 23:16:00 UTC\nOrbit: Low Earth Orbit\nPad: Space Lau
- nch Complex 4E\, Vandenberg SFB\, CA\, USA\n\n▶ Watch live: https://x.co
- m/i/broadcasts/2kEmZgyAnXEyJk\n\nSixteenth batch of satellites for a recon
- naissance satellite constellation built by SpaceX and Northrop Grumman for
-  the National Reconnaissance Office to provide imaging and other reconnais
- sance capabilities.\n\nCountdown & updates: https://benjaminowens612.githu
- b.io/spacex-launch-alerts/#5591cfa3-6336-41ab-a37a-7c57aa28ab5f
-URL:https://x.com/i/broadcasts/2kEmZgyAnXEyJk
-CATEGORIES:other
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:T-1h: Falcon 9 · NROL-132
-TRIGGER:-PT60M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:T-10m: Falcon 9 · NROL-132
-TRIGGER:-PT10M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:8bf5f61e-a7e1-41e6-aede-7b87e4beebab@spacex-launch-alerts
 DTSTAMP:20261125T182204Z
 LAST-MODIFIED:20261125T182204Z
@@ -148,6 +93,38 @@ END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:T-10m: Falcon 9 · CHORUS
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5591cfa3-6336-41ab-a37a-7c57aa28ab5f@spacex-launch-alerts
+DTSTAMP:20261202T025726Z
+LAST-MODIFIED:20261202T025726Z
+SEQUENCE:218343446
+SUMMARY:🚀 Falcon 9 · NROL-132
+DTSTART:20261204T200200Z
+DTEND:20261204T230200Z
+LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
+DESCRIPTION:Status: Go for Launch\nWindow: Fri\, 04 Dec 2026 20:02:00 UTC 
+ – Fri\, 04 Dec 2026 23:02:00 UTC\nOrbit: Low Earth Orbit\nPad: Space Lau
+ nch Complex 4E\, Vandenberg SFB\, CA\, USA\n\n▶ Watch live: https://x.co
+ m/i/broadcasts/2kEmZgyAnXEyJk\n\nSixteenth batch of satellites for a recon
+ naissance satellite constellation built by SpaceX and Northrop Grumman for
+  the National Reconnaissance Office to provide imaging and other reconnais
+ sance capabilities.\n\nCountdown & updates: https://benjaminowens612.githu
+ b.io/spacex-launch-alerts/#5591cfa3-6336-41ab-a37a-7c57aa28ab5f
+URL:https://x.com/i/broadcasts/2kEmZgyAnXEyJk
+CATEGORIES:other
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:T-1h: Falcon 9 · NROL-132
+TRIGGER:-PT60M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:T-10m: Falcon 9 · NROL-132
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
