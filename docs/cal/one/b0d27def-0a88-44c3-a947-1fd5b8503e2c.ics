@@ -6,9 +6,9 @@ METHOD:PUBLISH
 URL:https://benjaminowens612.github.io/spacex-launch-alerts/
 BEGIN:VEVENT
 UID:b0d27def-0a88-44c3-a947-1fd5b8503e2c@spacex-launch-alerts
-DTSTAMP:20261130T184238Z
-LAST-MODIFIED:20261130T184238Z
-SEQUENCE:218227358
+DTSTAMP:20261202T200729Z
+LAST-MODIFIED:20261202T200729Z
+SEQUENCE:218405249
 SUMMARY:✅ Falcon 9 · USSF-380
 DTSTART:20261130T042205Z
 DTEND:20261130T082205Z
@@ -17,11 +17,17 @@ DESCRIPTION:Status: Launch Successful\nWindow: Mon\, 30 Nov 2026 02:26:00 U
  TC – Mon\, 30 Nov 2026 06:26:00 UTC\nOrbit: Low Earth Orbit\nPad: Space 
  Launch Complex 4E\, Vandenberg SFB\, CA\, USA\n\n▶ Watch live: https://w
  ww.youtube.com/watch?v=6l2g2CgK1nM\n\nA classified mission for the United 
- States Space Force. It is possibly a batch of classified LEO satellites ba
- sed on SpaceX’s Starshield satellite bus\, based on locations of rocket 
- stage drop zones being exact fits with previous Starlink Group 15 launches
- .\n\nCountdown & updates: https://benjaminowens612.github.io/spacex-launch
- -alerts/#b0d27def-0a88-44c3-a947-1fd5b8503e2c
+ States Space Force\, with a batch of Starshield satellites for the SDN Bac
+ kbone program.\n\nThe Space Data Network Backbone (SDN Backbone) is a prol
+ iferated LEO satellite constellation which functions as an integrated comm
+ unication network\, providing robust\, resilient\, high-capacity\, and low
+ -latency data transport for the Joint Force. The SDN Backbone works alongs
+ ide the Space Development Agency’s (SDA) Transport Layer and will be res
+ ponsible for high throughput\, low latency data backhaul. Together\, these
+  systems will form a unified and open architecture to provide critical dat
+ a transport for current and future Department of War missions.\n\nCountdow
+ n & updates: https://benjaminowens612.github.io/spacex-launch-alerts/#b0d2
+ 7def-0a88-44c3-a947-1fd5b8503e2c
 URL:https://www.youtube.com/watch?v=6l2g2CgK1nM
 CATEGORIES:other
 STATUS:CONFIRMED

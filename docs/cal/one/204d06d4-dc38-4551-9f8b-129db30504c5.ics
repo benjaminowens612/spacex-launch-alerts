@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//spacex-launch-alerts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+URL:https://benjaminowens612.github.io/spacex-launch-alerts/
+BEGIN:VEVENT
+UID:204d06d4-dc38-4551-9f8b-129db30504c5@spacex-launch-alerts
+DTSTAMP:20261202T200454Z
+LAST-MODIFIED:20261202T200454Z
+SEQUENCE:218405094
+SUMMARY:🚀 [TBC] Falcon 9 · USSF-xxx ("TH-4")
+DTSTART:20261213T002000Z
+DTEND:20261213T042000Z
+LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
+DESCRIPTION:Status: To Be Confirmed\nWindow: Sun\, 13 Dec 2026 00:20:00 UTC
+  – Sun\, 13 Dec 2026 04:20:00 UTC\nOrbit: Polar Orbit\nPad: Space Launch
+  Complex 4E\, Vandenberg SFB\, CA\, USA\n\nNote: USSF official designation
+  is TBD.\n\nA classified mission for the United States Space Force\, possi
+ bly with a batch of Starshield satellites for the SB-AMTI program.\n\nThe 
+ Space Based Airborne Target Indicator Program (SB-AMTI) aims to enhance th
+ e Space Force’s capabilities to the Joint Force through the establishmen
+ t of a persistent\, global capability to sense and track airborne targets 
+ from space\, complementing military airborne platforms that have increasin
+ g difficulties to track moving targets as adversaries develop increasingly
+  sophisticated anti-access/area-denial (A2/AD) systems. These Low Earth or
+ bit satellites will satisfy the requirement for a layered\, highly resilie
+ nt tracking architecture.\n\nCountdown & updates: https://benjaminowens612
+ .github.io/spacex-launch-alerts/#204d06d4-dc38-4551-9f8b-129db30504c5
+URL:https://benjaminowens612.github.io/spacex-launch-alerts/#204d06d4-dc38-
+ 4551-9f8b-129db30504c5
+CATEGORIES:other
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:T-1h: Falcon 9 · USSF-xxx ("TH-4")
+TRIGGER:-PT60M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:T-10m: Falcon 9 · USSF-xxx ("TH-4")
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

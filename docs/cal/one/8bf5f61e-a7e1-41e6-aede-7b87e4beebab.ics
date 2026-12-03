@@ -6,9 +6,9 @@ METHOD:PUBLISH
 URL:https://benjaminowens612.github.io/spacex-launch-alerts/
 BEGIN:VEVENT
 UID:8bf5f61e-a7e1-41e6-aede-7b87e4beebab@spacex-launch-alerts
-DTSTAMP:20261125T182204Z
-LAST-MODIFIED:20261125T182204Z
-SEQUENCE:217794124
+DTSTAMP:20261202T202933Z
+LAST-MODIFIED:20261202T202933Z
+SEQUENCE:218406573
 SUMMARY:🚀 Falcon 9 · CHORUS
 DTSTART:20261204T125500Z
 DTEND:20261204T132400Z
@@ -26,11 +26,11 @@ DESCRIPTION:Status: Go for Launch\nWindow: Fri\, 04 Dec 2026 12:55:00 UTC
  will be able to image day or night\, regardless of weather conditions\, wi
  th daily access of up to 95% of the coverage area. From an industry-leadin
  g 700km-wide imaging swath down to sub-metre high resolution\, CHORUS will
-  provide the most extensive and unrivalled Earth observation radar imaging
-  capacity available on the market in a single mission.\n\nAlso on board th
- is mission are 2 satellites from ICEYE and PECCY.\n\nCountdown & updates: 
- https://benjaminowens612.github.io/spacex-launch-alerts/#8bf5f61e-a7e1-41e
- 6-aede-7b87e4beebab
+  provide the most extensive and unrivaled Earth observation radar imaging 
+ capacity available on the market in a single mission.\n\nAlso on board thi
+ s mission are 2 satellites from ICEYE and PECCY.\n\nCountdown & updates: h
+ ttps://benjaminowens612.github.io/spacex-launch-alerts/#8bf5f61e-a7e1-41e6
+ -aede-7b87e4beebab
 URL:https://x.com/i/broadcasts/2VNlrbYvYNmMgM
 CATEGORIES:other
 STATUS:CONFIRMED
