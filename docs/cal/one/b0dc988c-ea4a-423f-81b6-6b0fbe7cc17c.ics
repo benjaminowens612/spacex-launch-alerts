@@ -6,14 +6,14 @@ METHOD:PUBLISH
 URL:https://benjaminowens612.github.io/spacex-launch-alerts/
 BEGIN:VEVENT
 UID:b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c@spacex-launch-alerts
-DTSTAMP:20261203T210722Z
-LAST-MODIFIED:20261203T210722Z
-SEQUENCE:218495242
+DTSTAMP:20261204T201736Z
+LAST-MODIFIED:20261204T201736Z
+SEQUENCE:218578656
 SUMMARY:🚀 Falcon 9 · OneWeb 21
-DTSTART:20261206T155400Z
-DTEND:20261206T162400Z
+DTSTART:20261207T155000Z
+DTEND:20261207T162000Z
 LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
-DESCRIPTION:Status: Go for Launch\nLaunch: Sun\, 06 Dec 2026 15:54:00 UTC (
+DESCRIPTION:Status: Go for Launch\nLaunch: Mon\, 07 Dec 2026 15:50:00 UTC (
  instantaneous window)\nOrbit: Polar Orbit\nPad: Space Launch Complex 4E\, 
  Vandenberg SFB\, CA\, USA\n\n▶ Watch live: https://x.com/i/broadcasts/2O
  dEavMdqmBpqy\n\nA batch of 32 satellites for the OneWeb satellite constell

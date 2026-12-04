@@ -6,15 +6,15 @@ METHOD:PUBLISH
 URL:https://benjaminowens612.github.io/spacex-launch-alerts/
 BEGIN:VEVENT
 UID:5591cfa3-6336-41ab-a37a-7c57aa28ab5f@spacex-launch-alerts
-DTSTAMP:20261204T144831Z
-LAST-MODIFIED:20261204T144831Z
-SEQUENCE:218558911
+DTSTAMP:20261204T184035Z
+LAST-MODIFIED:20261204T184035Z
+SEQUENCE:218572835
 SUMMARY:🚀 Falcon 9 · NROL-132
-DTSTART:20261204T201756Z
-DTEND:20261204T231756Z
+DTSTART:20261205T194800Z
+DTEND:20261205T224800Z
 LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
-DESCRIPTION:Status: Go for Launch\nWindow: Fri\, 04 Dec 2026 20:02:00 UTC 
- – Fri\, 04 Dec 2026 23:02:00 UTC\nOrbit: Low Earth Orbit\nPad: Space Lau
+DESCRIPTION:Status: Go for Launch\nWindow: Sat\, 05 Dec 2026 19:48:00 UTC 
+ – Sat\, 05 Dec 2026 22:48:00 UTC\nOrbit: Low Earth Orbit\nPad: Space Lau
  nch Complex 4E\, Vandenberg SFB\, CA\, USA\n\n▶ Watch live: https://www.
  youtube.com/watch?v=ojZZHkUU55g\n\nSixteenth batch of satellites for a rec
  onnaissance satellite constellation built by SpaceX and Northrop Grumman f

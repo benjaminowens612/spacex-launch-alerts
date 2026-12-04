@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T16:28:13.531Z",
+ "generatedAt": "2026-12-04T23:29:38.909Z",
  "siteUrl": "https://benjaminowens612.github.io/spacex-launch-alerts/",
  "categories": [
   {
@@ -136,8 +136,8 @@
    "categories": [
     "other"
    ],
-   "status": "Deployed",
-   "statusName": "Payload Deployed",
+   "status": "Success",
+   "statusName": "Launch Successful",
    "net": "2026-12-04T12:55:00Z",
    "precision": "exact",
    "precisionName": "Minute",
@@ -159,7 +159,7 @@
    "webcastLive": false,
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-   "updated": "2026-12-04T16:17:44Z"
+   "updated": "2026-12-04T18:58:58Z"
   },
   {
    "id": "5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
@@ -171,11 +171,11 @@
    ],
    "status": "Go",
    "statusName": "Go for Launch",
-   "net": "2026-12-04T20:17:56Z",
+   "net": "2026-12-05T19:48:00Z",
    "precision": "exact",
-   "precisionName": "Second",
-   "windowStart": "2026-12-04T20:02:00Z",
-   "windowEnd": "2026-12-04T23:02:00Z",
+   "precisionName": "Minute",
+   "windowStart": "2026-12-05T19:48:00Z",
+   "windowEnd": "2026-12-05T22:48:00Z",
    "pad": "Space Launch Complex 4E",
    "padShort": "SLC-4E",
    "location": "Vandenberg SFB, CA, USA",
@@ -192,7 +192,7 @@
    "webcastLive": false,
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_on_slc_image_thumbnail_20241024165957.jpeg",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_on_slc_image_20241024165956.jpg",
-   "updated": "2026-12-04T14:48:31Z"
+   "updated": "2026-12-04T18:40:35Z"
   },
   {
    "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
@@ -204,11 +204,11 @@
    ],
    "status": "Go",
    "statusName": "Go for Launch",
-   "net": "2026-12-06T15:54:00Z",
+   "net": "2026-12-07T15:50:00Z",
    "precision": "exact",
    "precisionName": "Minute",
-   "windowStart": "2026-12-06T15:54:00Z",
-   "windowEnd": "2026-12-06T15:54:00Z",
+   "windowStart": "2026-12-07T15:50:00Z",
+   "windowEnd": "2026-12-07T15:50:00Z",
    "pad": "Space Launch Complex 4E",
    "padShort": "SLC-4E",
    "location": "Vandenberg SFB, CA, USA",
@@ -225,7 +225,7 @@
    "webcastLive": false,
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20241020164114.jpeg",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20241020164113.jpeg",
-   "updated": "2026-12-03T21:07:22Z"
+   "updated": "2026-12-04T20:17:36Z"
   },
   {
    "id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
