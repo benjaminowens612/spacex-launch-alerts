@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T07:48:51.043Z",
+ "generatedAt": "2026-12-04T16:28:13.531Z",
  "siteUrl": "https://benjaminowens612.github.io/spacex-launch-alerts/",
  "categories": [
   {
@@ -93,7 +93,7 @@
    "webcastLive": false,
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-   "updated": "2026-12-03T15:14:36Z"
+   "updated": "2026-12-04T15:14:21Z"
   },
   {
    "id": "b0d27def-0a88-44c3-a947-1fd5b8503e2c",
@@ -136,8 +136,8 @@
    "categories": [
     "other"
    ],
-   "status": "Go",
-   "statusName": "Go for Launch",
+   "status": "Deployed",
+   "statusName": "Payload Deployed",
    "net": "2026-12-04T12:55:00Z",
    "precision": "exact",
    "precisionName": "Minute",
@@ -154,12 +154,12 @@
    },
    "orbit": "Low Earth Orbit",
    "description": "CHORUS is MDA's next generation Earth observation constellation, consisting of 2 radar satellites (C-band SAR and X-band SAR), in a 53.5 degree 600 km altitude LEO, with the X-band trailing the C-band by 60 minutes. A collaborative multi-sensor constellation, CHORUS will bring together diverse and unique imagery and data sources and provide a new level of near real-time insight and innovative Earth observation services. Operating in a unique mid-inclination orbit, CHORUS will be able to image day or night, regardless of weather conditions, with daily access of up to 95% of the coverage area. From an industry-leading 700km-wide imaging swath down to sub-metre high resolution, CHORUS will provide the most extensive and unrivaled Earth observation radar imaging capacity available on the market in a single mission.\r\n\r\nAlso on board this mission are 2 satellites from ICEYE and PECCY.",
-   "probability": null,
-   "webcast": "https://x.com/i/broadcasts/2VNlrbYvYNmMgM",
+   "probability": 85,
+   "webcast": "https://www.youtube.com/watch?v=jH1r8hpNY78",
    "webcastLive": false,
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-   "updated": "2026-12-02T20:29:33Z"
+   "updated": "2026-12-04T16:17:44Z"
   },
   {
    "id": "5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
@@ -171,9 +171,9 @@
    ],
    "status": "Go",
    "statusName": "Go for Launch",
-   "net": "2026-12-04T20:02:00Z",
+   "net": "2026-12-04T20:17:56Z",
    "precision": "exact",
-   "precisionName": "Minute",
+   "precisionName": "Second",
    "windowStart": "2026-12-04T20:02:00Z",
    "windowEnd": "2026-12-04T23:02:00Z",
    "pad": "Space Launch Complex 4E",
@@ -188,11 +188,11 @@
    "orbit": "Low Earth Orbit",
    "description": "Sixteenth batch of satellites for a reconnaissance satellite constellation built by SpaceX and Northrop Grumman for the National Reconnaissance Office to provide imaging and other reconnaissance capabilities.",
    "probability": null,
-   "webcast": "https://x.com/i/broadcasts/2kEmZgyAnXEyJk",
+   "webcast": "https://www.youtube.com/watch?v=ojZZHkUU55g",
    "webcastLive": false,
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_on_slc_image_thumbnail_20241024165957.jpeg",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_on_slc_image_20241024165956.jpg",
-   "updated": "2026-12-02T02:57:26Z"
+   "updated": "2026-12-04T14:48:31Z"
   },
   {
    "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",

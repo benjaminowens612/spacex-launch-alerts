@@ -11,9 +11,9 @@ X-PUBLISHED-TTL:PT15M
 URL:https://benjaminowens612.github.io/spacex-launch-alerts/
 BEGIN:VEVENT
 UID:d74afbc7-0de5-491c-be05-4e9c31f736ac@spacex-launch-alerts
-DTSTAMP:20261203T151436Z
-LAST-MODIFIED:20261203T151436Z
-SEQUENCE:218474076
+DTSTAMP:20261204T151421Z
+LAST-MODIFIED:20261204T151421Z
+SEQUENCE:218560461
 SUMMARY:✅ Falcon 9 · Cygnus CRS-2 NG-25 (S.S. James “Jim” A. Lovell)
 DTSTART:20261129T154723Z
 DTEND:20261129T161723Z
@@ -62,32 +62,32 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:8bf5f61e-a7e1-41e6-aede-7b87e4beebab@spacex-launch-alerts
-DTSTAMP:20261202T202933Z
-LAST-MODIFIED:20261202T202933Z
-SEQUENCE:218406573
+DTSTAMP:20261204T161744Z
+LAST-MODIFIED:20261204T161744Z
+SEQUENCE:218564264
 SUMMARY:🚀 Falcon 9 · CHORUS
 DTSTART:20261204T125500Z
 DTEND:20261204T132400Z
 LOCATION:Space Launch Complex 40\, Cape Canaveral SFS\, FL\, USA
-DESCRIPTION:Status: Go for Launch\nWindow: Fri\, 04 Dec 2026 12:55:00 UTC 
- – Fri\, 04 Dec 2026 13:24:00 UTC\nOrbit: Low Earth Orbit\nPad: Space Lau
- nch Complex 40\, Cape Canaveral SFS\, FL\, USA\n\n▶ Watch live: https://
- x.com/i/broadcasts/2VNlrbYvYNmMgM\n\nCHORUS is MDA's next generation Earth
-  observation constellation\, consisting of 2 radar satellites (C-band SAR 
- and X-band SAR)\, in a 53.5 degree 600 km altitude LEO\, with the X-band t
- railing the C-band by 60 minutes. A collaborative multi-sensor constellati
- on\, CHORUS will bring together diverse and unique imagery and data source
- s and provide a new level of near real-time insight and innovative Earth o
- bservation services. Operating in a unique mid-inclination orbit\, CHORUS 
- will be able to image day or night\, regardless of weather conditions\, wi
- th daily access of up to 95% of the coverage area. From an industry-leadin
- g 700km-wide imaging swath down to sub-metre high resolution\, CHORUS will
-  provide the most extensive and unrivaled Earth observation radar imaging 
- capacity available on the market in a single mission.\n\nAlso on board thi
- s mission are 2 satellites from ICEYE and PECCY.\n\nCountdown & updates: h
- ttps://benjaminowens612.github.io/spacex-launch-alerts/#8bf5f61e-a7e1-41e6
- -aede-7b87e4beebab
-URL:https://x.com/i/broadcasts/2VNlrbYvYNmMgM
+DESCRIPTION:Status: Payload Deployed\nWindow: Fri\, 04 Dec 2026 12:55:00 UT
+ C – Fri\, 04 Dec 2026 13:24:00 UTC\nWeather: 85% GO\nOrbit: Low Earth Or
+ bit\nPad: Space Launch Complex 40\, Cape Canaveral SFS\, FL\, USA\n\n▶ W
+ atch live: https://www.youtube.com/watch?v=jH1r8hpNY78\n\nCHORUS is MDA's 
+ next generation Earth observation constellation\, consisting of 2 radar sa
+ tellites (C-band SAR and X-band SAR)\, in a 53.5 degree 600 km altitude LE
+ O\, with the X-band trailing the C-band by 60 minutes. A collaborative mul
+ ti-sensor constellation\, CHORUS will bring together diverse and unique im
+ agery and data sources and provide a new level of near real-time insight a
+ nd innovative Earth observation services. Operating in a unique mid-inclin
+ ation orbit\, CHORUS will be able to image day or night\, regardless of we
+ ather conditions\, with daily access of up to 95% of the coverage area. Fr
+ om an industry-leading 700km-wide imaging swath down to sub-metre high res
+ olution\, CHORUS will provide the most extensive and unrivaled Earth obser
+ vation radar imaging capacity available on the market in a single mission.
+ \n\nAlso on board this mission are 2 satellites from ICEYE and PECCY.\n\nC
+ ountdown & updates: https://benjaminowens612.github.io/spacex-launch-alert
+ s/#8bf5f61e-a7e1-41e6-aede-7b87e4beebab
+URL:https://www.youtube.com/watch?v=jH1r8hpNY78
 CATEGORIES:other
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -104,22 +104,22 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:5591cfa3-6336-41ab-a37a-7c57aa28ab5f@spacex-launch-alerts
-DTSTAMP:20261202T025726Z
-LAST-MODIFIED:20261202T025726Z
-SEQUENCE:218343446
+DTSTAMP:20261204T144831Z
+LAST-MODIFIED:20261204T144831Z
+SEQUENCE:218558911
 SUMMARY:🚀 Falcon 9 · NROL-132
-DTSTART:20261204T200200Z
-DTEND:20261204T230200Z
+DTSTART:20261204T201756Z
+DTEND:20261204T231756Z
 LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
 DESCRIPTION:Status: Go for Launch\nWindow: Fri\, 04 Dec 2026 20:02:00 UTC 
  – Fri\, 04 Dec 2026 23:02:00 UTC\nOrbit: Low Earth Orbit\nPad: Space Lau
- nch Complex 4E\, Vandenberg SFB\, CA\, USA\n\n▶ Watch live: https://x.co
- m/i/broadcasts/2kEmZgyAnXEyJk\n\nSixteenth batch of satellites for a recon
- naissance satellite constellation built by SpaceX and Northrop Grumman for
-  the National Reconnaissance Office to provide imaging and other reconnais
- sance capabilities.\n\nCountdown & updates: https://benjaminowens612.githu
- b.io/spacex-launch-alerts/#5591cfa3-6336-41ab-a37a-7c57aa28ab5f
-URL:https://x.com/i/broadcasts/2kEmZgyAnXEyJk
+ nch Complex 4E\, Vandenberg SFB\, CA\, USA\n\n▶ Watch live: https://www.
+ youtube.com/watch?v=ojZZHkUU55g\n\nSixteenth batch of satellites for a rec
+ onnaissance satellite constellation built by SpaceX and Northrop Grumman f
+ or the National Reconnaissance Office to provide imaging and other reconna
+ issance capabilities.\n\nCountdown & updates: https://benjaminowens612.git
+ hub.io/spacex-launch-alerts/#5591cfa3-6336-41ab-a37a-7c57aa28ab5f
+URL:https://www.youtube.com/watch?v=ojZZHkUU55g
 CATEGORIES:other
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
