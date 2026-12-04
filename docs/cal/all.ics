@@ -11,9 +11,9 @@ X-PUBLISHED-TTL:PT15M
 URL:https://benjaminowens612.github.io/spacex-launch-alerts/
 BEGIN:VEVENT
 UID:d74afbc7-0de5-491c-be05-4e9c31f736ac@spacex-launch-alerts
-DTSTAMP:20261202T150723Z
-LAST-MODIFIED:20261202T150723Z
-SEQUENCE:218387243
+DTSTAMP:20261203T151436Z
+LAST-MODIFIED:20261203T151436Z
+SEQUENCE:218474076
 SUMMARY:✅ Falcon 9 · Cygnus CRS-2 NG-25 (S.S. James “Jim” A. Lovell)
 DTSTART:20261129T154723Z
 DTEND:20261129T161723Z
@@ -136,26 +136,25 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c@spacex-launch-alerts
-DTSTAMP:20261130T194624Z
-LAST-MODIFIED:20261130T194624Z
-SEQUENCE:218231184
-SUMMARY:🚀 [TBC] Falcon 9 · OneWeb 21
-DTSTART:20261206T154400Z
-DTEND:20261206T164800Z
+DTSTAMP:20261203T210722Z
+LAST-MODIFIED:20261203T210722Z
+SEQUENCE:218495242
+SUMMARY:🚀 Falcon 9 · OneWeb 21
+DTSTART:20261206T155400Z
+DTEND:20261206T162400Z
 LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
-DESCRIPTION:Status: To Be Confirmed\nWindow: Sun\, 06 Dec 2026 15:44:00 UTC
-  – Sun\, 06 Dec 2026 16:48:00 UTC\nOrbit: Polar Orbit\nPad: Space Launch
-  Complex 4E\, Vandenberg SFB\, CA\, USA\n\nA batch of 32 satellites for th
- e OneWeb satellite constellation\, which is intended to provide global Int
- ernet broadband service for individual consumers. The constellation is pla
- nned to have around 648 microsatellites (of which 60 are spares)\, around 
- 150 kg each\, operating in Ku-band from low Earth orbit.\n\nCountdown & up
- dates: https://benjaminowens612.github.io/spacex-launch-alerts/#b0dc988c-e
- a4a-423f-81b6-6b0fbe7cc17c
-URL:https://benjaminowens612.github.io/spacex-launch-alerts/#b0dc988c-ea4a-
- 423f-81b6-6b0fbe7cc17c
+DESCRIPTION:Status: Go for Launch\nLaunch: Sun\, 06 Dec 2026 15:54:00 UTC (
+ instantaneous window)\nOrbit: Polar Orbit\nPad: Space Launch Complex 4E\, 
+ Vandenberg SFB\, CA\, USA\n\n▶ Watch live: https://x.com/i/broadcasts/2O
+ dEavMdqmBpqy\n\nA batch of 32 satellites for the OneWeb satellite constell
+ ation\, which is intended to provide global Internet broadband service for
+  individual consumers. The constellation is planned to have around 648 mic
+ rosatellites (of which 60 are spares)\, around 150 kg each\, operating in 
+ Ku-band from low Earth orbit.\n\nCountdown & updates: https://benjaminowen
+ s612.github.io/spacex-launch-alerts/#b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c
+URL:https://x.com/i/broadcasts/2OdEavMdqmBpqy
 CATEGORIES:other
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -170,24 +169,24 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:8fca9e92-5fe8-405e-8713-a4c9ccff9c95@spacex-launch-alerts
-DTSTAMP:20261202T195643Z
-LAST-MODIFIED:20261202T195643Z
-SEQUENCE:218404603
-SUMMARY:🚀 [TBC] Falcon 9 · NROL-53
-DTSTART:20261210T135000Z
-DTEND:20261210T155300Z
+DTSTAMP:20261204T053602Z
+LAST-MODIFIED:20261204T053602Z
+SEQUENCE:218525762
+SUMMARY:🚀 Falcon 9 · NROL-53
+DTSTART:20261210T140100Z
+DTEND:20261210T152100Z
 LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
-DESCRIPTION:Status: To Be Confirmed\nWindow: Thu\, 10 Dec 2026 13:50:00 UTC
-  – Thu\, 10 Dec 2026 15:53:00 UTC\nOrbit: Unknown\nPad: Space Launch Com
- plex 4E\, Vandenberg SFB\, CA\, USA\n\nClassified payload for the National
-  Reconnaissance Office. It is suspected to be a next-generation radar imag
- ing satellite based on the launch azimuth that shows it being launched to 
- a retrograde orbit.\n\nCountdown & updates: https://benjaminowens612.githu
- b.io/spacex-launch-alerts/#8fca9e92-5fe8-405e-8713-a4c9ccff9c95
-URL:https://benjaminowens612.github.io/spacex-launch-alerts/#8fca9e92-5fe8-
- 405e-8713-a4c9ccff9c95
+DESCRIPTION:Status: Go for Launch\nWindow: Thu\, 10 Dec 2026 14:01:00 UTC 
+ – Thu\, 10 Dec 2026 15:21:00 UTC\nOrbit: Unknown\nPad: Space Launch Comp
+ lex 4E\, Vandenberg SFB\, CA\, USA\n\n▶ Watch live: https://x.com/i/broa
+ dcasts/2kEKJMMMkmNnPq\n\nClassified payload for the National Reconnaissanc
+ e Office. It is suspected to be a next-generation radar imaging satellite 
+ based on the launch azimuth that shows it being launched to a retrograde o
+ rbit.\n\nCountdown & updates: https://benjaminowens612.github.io/spacex-la
+ unch-alerts/#8fca9e92-5fe8-405e-8713-a4c9ccff9c95
+URL:https://x.com/i/broadcasts/2kEKJMMMkmNnPq
 CATEGORIES:other
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
