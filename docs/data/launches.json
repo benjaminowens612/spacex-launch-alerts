@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T04:41:52.975Z",
+ "generatedAt": "2026-12-05T13:52:13.668Z",
  "siteUrl": "https://benjaminowens612.github.io/spacex-launch-alerts/",
  "categories": [
   {
@@ -28,13 +28,13 @@
    "id": "all",
    "name": "SpaceX Launches",
    "description": "Every SpaceX launch",
-   "count": 62
+   "count": 63
   },
   {
    "id": "no-starlink",
    "name": "SpaceX (no Starlink)",
    "description": "Everything except routine Starlink missions",
-   "count": 61
+   "count": 62
   },
   {
    "id": "notable",
@@ -1925,6 +1925,35 @@
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
    "updated": "2024-08-20T08:07:23Z"
+  },
+  {
+   "id": "01642f58-d8a9-4322-87b9-f051591ee165",
+   "name": "Falcon 9 Block 5 | Nova-C IM-4 & 2 Lunar Data Relay Satellites",
+   "mission": "Nova-C IM-4 & 2 Lunar Data Relay Satellites",
+   "vehicle": "Falcon 9",
+   "categories": [
+    "other"
+   ],
+   "status": "TBD",
+   "statusName": "To Be Determined",
+   "net": "2027-12-31T00:00:00Z",
+   "precision": "vague",
+   "precisionName": "Year Half 2",
+   "windowStart": "2027-12-31T00:00:00Z",
+   "windowEnd": "2027-12-31T00:00:00Z",
+   "pad": "Unknown Pad",
+   "padShort": null,
+   "location": "Cape Canaveral SFS, FL, USA",
+   "site": "Cape Canaveral",
+   "landing": null,
+   "orbit": "Lunar Orbit",
+   "description": "This is the fourth mission to the Moon for Intuitive Machines with its Nova-C lunar lander. This mission also carries two lunar data relay satellites.",
+   "probability": null,
+   "webcast": null,
+   "webcastLive": false,
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
+   "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
+   "updated": "2025-08-07T12:00:33Z"
   }
  ]
 }
