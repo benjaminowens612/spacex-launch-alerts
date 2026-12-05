@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T13:52:13.668Z",
+ "generatedAt": "2026-12-05T21:38:51.645Z",
  "siteUrl": "https://benjaminowens612.github.io/spacex-launch-alerts/",
  "categories": [
   {
@@ -93,7 +93,7 @@
    "webcastLive": false,
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-   "updated": "2026-12-04T15:14:21Z"
+   "updated": "2026-12-05T15:04:17Z"
   },
   {
    "id": "b0d27def-0a88-44c3-a947-1fd5b8503e2c",
@@ -169,13 +169,13 @@
    "categories": [
     "other"
    ],
-   "status": "Go",
-   "statusName": "Go for Launch",
-   "net": "2026-12-05T19:48:00Z",
+   "status": "In Flight",
+   "statusName": "Launch in Flight",
+   "net": "2026-12-05T21:00:00Z",
    "precision": "exact",
    "precisionName": "Minute",
    "windowStart": "2026-12-05T19:48:00Z",
-   "windowEnd": "2026-12-05T22:48:00Z",
+   "windowEnd": "2026-12-05T23:48:00Z",
    "pad": "Space Launch Complex 4E",
    "padShort": "SLC-4E",
    "location": "Vandenberg SFB, CA, USA",
@@ -190,9 +190,9 @@
    "probability": null,
    "webcast": "https://www.youtube.com/watch?v=ojZZHkUU55g",
    "webcastLive": false,
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_on_slc_image_thumbnail_20241024165957.jpeg",
-   "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_on_slc_image_20241024165956.jpg",
-   "updated": "2026-12-04T18:40:35Z"
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_on_slc_image_thumbnail_20261205204359.jpeg",
+   "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_on_slc_image_20261205204358.jpg",
+   "updated": "2026-12-05T21:19:11Z"
   },
   {
    "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",

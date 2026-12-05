@@ -6,21 +6,21 @@ METHOD:PUBLISH
 URL:https://benjaminowens612.github.io/spacex-launch-alerts/
 BEGIN:VEVENT
 UID:5591cfa3-6336-41ab-a37a-7c57aa28ab5f@spacex-launch-alerts
-DTSTAMP:20261204T184035Z
-LAST-MODIFIED:20261204T184035Z
-SEQUENCE:218572835
+DTSTAMP:20261205T211911Z
+LAST-MODIFIED:20261205T211911Z
+SEQUENCE:218668751
 SUMMARY:🚀 Falcon 9 · NROL-132
-DTSTART:20261205T194800Z
-DTEND:20261205T224800Z
+DTSTART:20261205T210000Z
+DTEND:20261206T010000Z
 LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
-DESCRIPTION:Status: Go for Launch\nWindow: Sat\, 05 Dec 2026 19:48:00 UTC 
- – Sat\, 05 Dec 2026 22:48:00 UTC\nOrbit: Low Earth Orbit\nPad: Space Lau
- nch Complex 4E\, Vandenberg SFB\, CA\, USA\n\n▶ Watch live: https://www.
- youtube.com/watch?v=ojZZHkUU55g\n\nSixteenth batch of satellites for a rec
- onnaissance satellite constellation built by SpaceX and Northrop Grumman f
- or the National Reconnaissance Office to provide imaging and other reconna
- issance capabilities.\n\nCountdown & updates: https://benjaminowens612.git
- hub.io/spacex-launch-alerts/#5591cfa3-6336-41ab-a37a-7c57aa28ab5f
+DESCRIPTION:Status: Launch in Flight\nWindow: Sat\, 05 Dec 2026 19:48:00 UT
+ C – Sat\, 05 Dec 2026 23:48:00 UTC\nOrbit: Low Earth Orbit\nPad: Space L
+ aunch Complex 4E\, Vandenberg SFB\, CA\, USA\n\n▶ Watch live: https://ww
+ w.youtube.com/watch?v=ojZZHkUU55g\n\nSixteenth batch of satellites for a r
+ econnaissance satellite constellation built by SpaceX and Northrop Grumman
+  for the National Reconnaissance Office to provide imaging and other recon
+ naissance capabilities.\n\nCountdown & updates: https://benjaminowens612.g
+ ithub.io/spacex-launch-alerts/#5591cfa3-6336-41ab-a37a-7c57aa28ab5f
 URL:https://www.youtube.com/watch?v=ojZZHkUU55g
 CATEGORIES:other
 STATUS:CONFIRMED
