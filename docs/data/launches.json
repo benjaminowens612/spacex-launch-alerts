@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T21:38:51.645Z",
+ "generatedAt": "2026-12-06T02:49:12.680Z",
  "siteUrl": "https://benjaminowens612.github.io/spacex-launch-alerts/",
  "categories": [
   {
@@ -169,8 +169,8 @@
    "categories": [
     "other"
    ],
-   "status": "In Flight",
-   "statusName": "Launch in Flight",
+   "status": "Success",
+   "statusName": "Launch Successful",
    "net": "2026-12-05T21:00:00Z",
    "precision": "exact",
    "precisionName": "Minute",
@@ -188,11 +188,11 @@
    "orbit": "Low Earth Orbit",
    "description": "Sixteenth batch of satellites for a reconnaissance satellite constellation built by SpaceX and Northrop Grumman for the National Reconnaissance Office to provide imaging and other reconnaissance capabilities.",
    "probability": null,
-   "webcast": "https://www.youtube.com/watch?v=ojZZHkUU55g",
+   "webcast": "https://www.youtube.com/watch?v=z-838WHey7A",
    "webcastLive": false,
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_on_slc_image_thumbnail_20261205204359.jpeg",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_on_slc_image_20261205204358.jpg",
-   "updated": "2026-12-05T21:19:11Z"
+   "updated": "2026-12-06T00:39:20Z"
   },
   {
    "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
