@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T02:49:12.680Z",
+ "generatedAt": "2026-12-06T19:13:07.560Z",
  "siteUrl": "https://benjaminowens612.github.io/spacex-launch-alerts/",
  "categories": [
   {
@@ -28,13 +28,13 @@
    "id": "all",
    "name": "SpaceX Launches",
    "description": "Every SpaceX launch",
-   "count": 63
+   "count": 62
   },
   {
    "id": "no-starlink",
    "name": "SpaceX (no Starlink)",
    "description": "Everything except routine Starlink missions",
-   "count": 62
+   "count": 61
   },
   {
    "id": "notable",
@@ -62,39 +62,6 @@
   }
  ],
  "launches": [
-  {
-   "id": "d74afbc7-0de5-491c-be05-4e9c31f736ac",
-   "name": "Falcon 9 Block 5 | Cygnus CRS-2 NG-25 (S.S. James “Jim” A. Lovell)",
-   "mission": "Cygnus CRS-2 NG-25 (S.S. James “Jim” A. Lovell)",
-   "vehicle": "Falcon 9",
-   "categories": [
-    "other"
-   ],
-   "status": "Success",
-   "statusName": "Launch Successful",
-   "net": "2026-11-29T15:47:23Z",
-   "precision": "exact",
-   "precisionName": "Second",
-   "windowStart": "2026-11-29T15:47:23Z",
-   "windowEnd": "2026-11-29T15:47:23Z",
-   "pad": "Space Launch Complex 40",
-   "padShort": "SLC-40",
-   "location": "Cape Canaveral SFS, FL, USA",
-   "site": "Cape Canaveral",
-   "landing": {
-    "label": "LZ-40",
-    "name": "Landing Zone 40",
-    "type": "RTLS"
-   },
-   "orbit": "Low Earth Orbit",
-   "description": "This is the 25th flight of the Orbital ATK's uncrewed resupply spacecraft Cygnus and its 24th flight to the International Space Station under the Commercial Resupply Services contract with NASA.",
-   "probability": 75,
-   "webcast": "https://www.youtube.com/watch?v=p60kliiJUTs",
-   "webcastLive": false,
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
-   "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-   "updated": "2026-12-05T15:04:17Z"
-  },
   {
    "id": "b0d27def-0a88-44c3-a947-1fd5b8503e2c",
    "name": "Falcon 9 Block 5 | USSF-380",
