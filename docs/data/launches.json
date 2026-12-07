@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T09:57:16.727Z",
+ "generatedAt": "2026-12-07T23:45:57.499Z",
  "siteUrl": "https://benjaminowens612.github.io/spacex-launch-alerts/",
  "categories": [
   {
@@ -136,8 +136,8 @@
    "categories": [
     "other"
    ],
-   "status": "Go",
-   "statusName": "Go for Launch",
+   "status": "Success",
+   "statusName": "Launch Successful",
    "net": "2026-12-07T15:50:00Z",
    "precision": "exact",
    "precisionName": "Minute",
@@ -155,11 +155,11 @@
    "orbit": "Polar Orbit",
    "description": "A batch of 32 satellites for the OneWeb satellite constellation, which is intended to provide global Internet broadband service for individual consumers. The constellation is planned to have around 648 microsatellites (of which 60 are spares), around 150 kg each, operating in Ku-band from low Earth orbit.",
    "probability": null,
-   "webcast": "https://www.youtube.com/watch?v=oREOOdFlpJ8",
+   "webcast": "https://www.youtube.com/watch?v=-vXedsRcBMI",
    "webcastLive": false,
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20241020164114.jpeg",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20241020164113.jpeg",
-   "updated": "2026-12-07T08:05:43Z"
+   "updated": "2026-12-07T19:54:10Z"
   },
   {
    "id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
@@ -196,14 +196,14 @@
   },
   {
    "id": "204d06d4-dc38-4551-9f8b-129db30504c5",
-   "name": "Falcon 9 Block 5 | USSF-xxx (\"TH-4\")",
-   "mission": "USSF-xxx (\"TH-4\")",
+   "name": "Falcon 9 Block 5 | USSF-321",
+   "mission": "USSF-321",
    "vehicle": "Falcon 9",
    "categories": [
     "other"
    ],
-   "status": "TBC",
-   "statusName": "To Be Confirmed",
+   "status": "Go",
+   "statusName": "Go for Launch",
    "net": "2026-12-13T00:20:00Z",
    "precision": "exact",
    "precisionName": "Minute",
@@ -219,13 +219,79 @@
     "type": "ASDS"
    },
    "orbit": "Polar Orbit",
-   "description": "Note: USSF official designation is TBD.\r\n\r\nA classified mission for the United States Space Force, possibly with a batch of Starshield satellites for the SB-AMTI program.\r\n\r\nThe Space Based Airborne Target Indicator Program (SB-AMTI) aims to enhance the Space Force’s capabilities to the Joint Force through the establishment of a persistent, global capability to sense and track airborne targets from space, complementing military airborne platforms that have increasing difficulties to track moving targets as adversaries develop increasingly sophisticated anti-access/area-denial (A2/AD) systems. These Low Earth orbit satellites will satisfy the requirement for a layered, highly resilient tracking architecture.",
+   "description": "A classified mission for the United States Space Force, possibly with a batch of Starshield satellites for the SB-AMTI program.\r\n\r\nThe Space Based Airborne Target Indicator Program (SB-AMTI) aims to enhance the Space Force’s capabilities to the Joint Force through the establishment of a persistent, global capability to sense and track airborne targets from space, complementing military airborne platforms that have increasing difficulties to track moving targets as adversaries develop increasingly sophisticated anti-access/area-denial (A2/AD) systems. These Low Earth orbit satellites will satisfy the requirement for a layered, highly resilient tracking architecture.",
+   "probability": null,
+   "webcast": "https://x.com/i/broadcasts/2OdEeKlkKOygBk",
+   "webcastLive": false,
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20260816171423.jpeg",
+   "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20260816171423.jpg",
+   "updated": "2026-12-07T20:43:25Z"
+  },
+  {
+   "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
+   "name": "Falcon 9 Block 5 | USSF-xxx (\"R-8\")",
+   "mission": "USSF-xxx (\"R-8\")",
+   "vehicle": "Falcon 9",
+   "categories": [
+    "other"
+   ],
+   "status": "TBC",
+   "statusName": "To Be Confirmed",
+   "net": "2026-12-16T02:35:00Z",
+   "precision": "exact",
+   "precisionName": "Minute",
+   "windowStart": "2026-12-16T02:35:00Z",
+   "windowEnd": "2026-12-16T06:35:00Z",
+   "pad": "Space Launch Complex 4E",
+   "padShort": "SLC-4E",
+   "location": "Vandenberg SFB, CA, USA",
+   "site": "Vandenberg",
+   "landing": {
+    "label": "OCISLY",
+    "name": "Of Course I Still Love You",
+    "type": "ASDS"
+   },
+   "orbit": "Low Earth Orbit",
+   "description": "Note: USSF official designation is TBD.\r\n\r\nA classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works alongside the Space Development Agency’s (SDA) Transport Layer and will be responsible for high throughput, low latency data backhaul. Together, these systems will form a unified and open architecture to provide critical data transport for current and future Department of War missions.",
    "probability": null,
    "webcast": null,
    "webcastLive": false,
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20260816171423.jpeg",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20260816171423.jpg",
-   "updated": "2026-12-02T20:04:54Z"
+   "updated": "2026-12-07T18:11:29Z"
+  },
+  {
+   "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
+   "name": "Falcon 9 Block 5 | Starlink Group 15-21",
+   "mission": "Starlink Group 15-21",
+   "vehicle": "Falcon 9",
+   "categories": [
+    "starlink"
+   ],
+   "status": "Go",
+   "statusName": "Go for Launch",
+   "net": "2026-12-18T21:14:00Z",
+   "precision": "exact",
+   "precisionName": "Minute",
+   "windowStart": "2026-12-18T21:14:00Z",
+   "windowEnd": "2026-12-19T01:14:00Z",
+   "pad": "Space Launch Complex 4E",
+   "padShort": "SLC-4E",
+   "location": "Vandenberg SFB, CA, USA",
+   "site": "Vandenberg",
+   "landing": {
+    "label": "OCISLY",
+    "name": "Of Course I Still Love You",
+    "type": "ASDS"
+   },
+   "orbit": "Low Earth Orbit",
+   "description": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
+   "probability": null,
+   "webcast": "https://x.com/i/broadcasts/2dKrPqEaKJeVlP",
+   "webcastLive": false,
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192320.png",
+   "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png",
+   "updated": "2026-12-07T20:22:38Z"
   },
   {
    "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
@@ -321,39 +387,6 @@
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_on_slc_image_thumbnail_20241024165957.jpeg",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_on_slc_image_20241024165956.jpg",
    "updated": "2026-11-20T18:32:25Z"
-  },
-  {
-   "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
-   "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-   "mission": "Starlink Group 15-21",
-   "vehicle": "Falcon 9",
-   "categories": [
-    "starlink"
-   ],
-   "status": "TBD",
-   "statusName": "To Be Determined",
-   "net": "2026-12-31T00:00:00Z",
-   "precision": "vague",
-   "precisionName": "Month",
-   "windowStart": "2026-12-31T00:00:00Z",
-   "windowEnd": "2026-12-31T00:00:00Z",
-   "pad": "Space Launch Complex 4E",
-   "padShort": "SLC-4E",
-   "location": "Vandenberg SFB, CA, USA",
-   "site": "Vandenberg",
-   "landing": {
-    "label": "OCISLY",
-    "name": "Of Course I Still Love You",
-    "type": "ASDS"
-   },
-   "orbit": "Low Earth Orbit",
-   "description": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
-   "probability": null,
-   "webcast": "https://x.com/i/broadcasts/1aJbdEgvmWaKX",
-   "webcastLive": false,
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192320.png",
-   "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png",
-   "updated": "2026-11-20T18:33:02Z"
   },
   {
    "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
@@ -1889,35 +1922,6 @@
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
    "updated": "2024-08-20T08:07:23Z"
-  },
-  {
-   "id": "01642f58-d8a9-4322-87b9-f051591ee165",
-   "name": "Falcon 9 Block 5 | Nova-C IM-4 & 2 Lunar Data Relay Satellites",
-   "mission": "Nova-C IM-4 & 2 Lunar Data Relay Satellites",
-   "vehicle": "Falcon 9",
-   "categories": [
-    "other"
-   ],
-   "status": "TBD",
-   "statusName": "To Be Determined",
-   "net": "2027-12-31T00:00:00Z",
-   "precision": "vague",
-   "precisionName": "Year Half 2",
-   "windowStart": "2027-12-31T00:00:00Z",
-   "windowEnd": "2027-12-31T00:00:00Z",
-   "pad": "Unknown Pad",
-   "padShort": null,
-   "location": "Cape Canaveral SFS, FL, USA",
-   "site": "Cape Canaveral",
-   "landing": null,
-   "orbit": "Lunar Orbit",
-   "description": "This is the fourth mission to the Moon for Intuitive Machines with its Nova-C lunar lander. This mission also carries two lunar data relay satellites.",
-   "probability": null,
-   "webcast": null,
-   "webcastLive": false,
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
-   "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-   "updated": "2025-08-07T12:00:33Z"
   }
  ]
 }

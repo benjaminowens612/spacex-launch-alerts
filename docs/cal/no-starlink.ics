@@ -65,37 +65,27 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c@spacex-launch-alerts
-DTSTAMP:20261207T080543Z
-LAST-MODIFIED:20261207T080543Z
-SEQUENCE:218793943
-SUMMARY:🚀 Falcon 9 · OneWeb 21
+DTSTAMP:20261207T195410Z
+LAST-MODIFIED:20261207T195410Z
+SEQUENCE:218836450
+SUMMARY:✅ Falcon 9 · OneWeb 21
 DTSTART:20261207T155000Z
 DTEND:20261207T162000Z
 LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
-DESCRIPTION:Status: Go for Launch\nLaunch: Mon\, 07 Dec 2026 15:50:00 UTC (
- instantaneous window)\nOrbit: Polar Orbit\nPad: Space Launch Complex 4E\, 
- Vandenberg SFB\, CA\, USA\n\n▶ Watch live: https://www.youtube.com/watch
- ?v=oREOOdFlpJ8\n\nA batch of 32 satellites for the OneWeb satellite conste
- llation\, which is intended to provide global Internet broadband service f
- or individual consumers. The constellation is planned to have around 648 m
- icrosatellites (of which 60 are spares)\, around 150 kg each\, operating i
- n Ku-band from low Earth orbit.\n\nCountdown & updates: https://benjaminow
- ens612.github.io/spacex-launch-alerts/#b0dc988c-ea4a-423f-81b6-6b0fbe7cc17
- c
-URL:https://www.youtube.com/watch?v=oREOOdFlpJ8
+DESCRIPTION:Status: Launch Successful\nLaunch: Mon\, 07 Dec 2026 15:50:00 U
+ TC (instantaneous window)\nOrbit: Polar Orbit\nPad: Space Launch Complex 4
+ E\, Vandenberg SFB\, CA\, USA\n\n▶ Watch live: https://www.youtube.com/w
+ atch?v=-vXedsRcBMI\n\nA batch of 32 satellites for the OneWeb satellite co
+ nstellation\, which is intended to provide global Internet broadband servi
+ ce for individual consumers. The constellation is planned to have around 6
+ 48 microsatellites (of which 60 are spares)\, around 150 kg each\, operati
+ ng in Ku-band from low Earth orbit.\n\nCountdown & updates: https://benjam
+ inowens612.github.io/spacex-launch-alerts/#b0dc988c-ea4a-423f-81b6-6b0fbe7
+ cc17c
+URL:https://www.youtube.com/watch?v=-vXedsRcBMI
 CATEGORIES:other
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:T-1h: Falcon 9 · OneWeb 21
-TRIGGER:-PT60M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:T-10m: Falcon 9 · OneWeb 21
-TRIGGER:-PT10M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:8fca9e92-5fe8-405e-8713-a4c9ccff9c95@spacex-launch-alerts
@@ -131,40 +121,80 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:204d06d4-dc38-4551-9f8b-129db30504c5@spacex-launch-alerts
-DTSTAMP:20261202T200454Z
-LAST-MODIFIED:20261202T200454Z
-SEQUENCE:218405094
-SUMMARY:🚀 [TBC] Falcon 9 · USSF-xxx ("TH-4")
+DTSTAMP:20261207T204325Z
+LAST-MODIFIED:20261207T204325Z
+SEQUENCE:218839405
+SUMMARY:🚀 Falcon 9 · USSF-321
 DTSTART:20261213T002000Z
 DTEND:20261213T042000Z
 LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
-DESCRIPTION:Status: To Be Confirmed\nWindow: Sun\, 13 Dec 2026 00:20:00 UTC
-  – Sun\, 13 Dec 2026 04:20:00 UTC\nOrbit: Polar Orbit\nPad: Space Launch
-  Complex 4E\, Vandenberg SFB\, CA\, USA\n\nNote: USSF official designation
-  is TBD.\n\nA classified mission for the United States Space Force\, possi
- bly with a batch of Starshield satellites for the SB-AMTI program.\n\nThe 
- Space Based Airborne Target Indicator Program (SB-AMTI) aims to enhance th
- e Space Force’s capabilities to the Joint Force through the establishmen
- t of a persistent\, global capability to sense and track airborne targets 
- from space\, complementing military airborne platforms that have increasin
- g difficulties to track moving targets as adversaries develop increasingly
-  sophisticated anti-access/area-denial (A2/AD) systems. These Low Earth or
- bit satellites will satisfy the requirement for a layered\, highly resilie
- nt tracking architecture.\n\nCountdown & updates: https://benjaminowens612
- .github.io/spacex-launch-alerts/#204d06d4-dc38-4551-9f8b-129db30504c5
-URL:https://benjaminowens612.github.io/spacex-launch-alerts/#204d06d4-dc38-
- 4551-9f8b-129db30504c5
+DESCRIPTION:Status: Go for Launch\nWindow: Sun\, 13 Dec 2026 00:20:00 UTC 
+ – Sun\, 13 Dec 2026 04:20:00 UTC\nOrbit: Polar Orbit\nPad: Space Launch 
+ Complex 4E\, Vandenberg SFB\, CA\, USA\n\n▶ Watch live: https://x.com/i/
+ broadcasts/2OdEeKlkKOygBk\n\nA classified mission for the United States Sp
+ ace Force\, possibly with a batch of Starshield satellites for the SB-AMTI
+  program.\n\nThe Space Based Airborne Target Indicator Program (SB-AMTI) a
+ ims to enhance the Space Force’s capabilities to the Joint Force through
+  the establishment of a persistent\, global capability to sense and track 
+ airborne targets from space\, complementing military airborne platforms th
+ at have increasing difficulties to track moving targets as adversaries dev
+ elop increasingly sophisticated anti-access/area-denial (A2/AD) systems. T
+ hese Low Earth orbit satellites will satisfy the requirement for a layered
+ \, highly resilient tracking architecture.\n\nCountdown & updates: https:/
+ /benjaminowens612.github.io/spacex-launch-alerts/#204d06d4-dc38-4551-9f8b-
+ 129db30504c5
+URL:https://x.com/i/broadcasts/2OdEeKlkKOygBk
+CATEGORIES:other
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:T-1h: Falcon 9 · USSF-321
+TRIGGER:-PT60M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:T-10m: Falcon 9 · USSF-321
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:05ffd064-8ad7-417e-a36c-905f046c602f@spacex-launch-alerts
+DTSTAMP:20261207T181129Z
+LAST-MODIFIED:20261207T181129Z
+SEQUENCE:218830289
+SUMMARY:🚀 [TBC] Falcon 9 · USSF-xxx ("R-8")
+DTSTART:20261216T023500Z
+DTEND:20261216T063500Z
+LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
+DESCRIPTION:Status: To Be Confirmed\nWindow: Wed\, 16 Dec 2026 02:35:00 UTC
+  – Wed\, 16 Dec 2026 06:35:00 UTC\nOrbit: Low Earth Orbit\nPad: Space La
+ unch Complex 4E\, Vandenberg SFB\, CA\, USA\n\nNote: USSF official designa
+ tion is TBD.\n\nA classified mission for the United States Space Force\, w
+ ith a batch of Starshield satellites for the SDN Backbone program.\n\nThe 
+ Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite
+  constellation which functions as an integrated communication network\, pr
+ oviding robust\, resilient\, high-capacity\, and low-latency data transpor
+ t for the Joint Force. The SDN Backbone works alongside the Space Developm
+ ent Agency’s (SDA) Transport Layer and will be responsible for high thro
+ ughput\, low latency data backhaul. Together\, these systems will form a u
+ nified and open architecture to provide critical data transport for curren
+ t and future Department of War missions.\n\nCountdown & updates: https://b
+ enjaminowens612.github.io/spacex-launch-alerts/#05ffd064-8ad7-417e-a36c-90
+ 5f046c602f
+URL:https://benjaminowens612.github.io/spacex-launch-alerts/#05ffd064-8ad7-
+ 417e-a36c-905f046c602f
 CATEGORIES:other
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:T-1h: Falcon 9 · USSF-xxx ("TH-4")
+DESCRIPTION:T-1h: Falcon 9 · USSF-xxx ("R-8")
 TRIGGER:-PT60M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:T-10m: Falcon 9 · USSF-xxx ("TH-4")
+DESCRIPTION:T-10m: Falcon 9 · USSF-xxx ("R-8")
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT

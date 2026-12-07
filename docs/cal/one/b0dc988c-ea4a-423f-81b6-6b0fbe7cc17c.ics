@@ -6,36 +6,26 @@ METHOD:PUBLISH
 URL:https://benjaminowens612.github.io/spacex-launch-alerts/
 BEGIN:VEVENT
 UID:b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c@spacex-launch-alerts
-DTSTAMP:20261207T080543Z
-LAST-MODIFIED:20261207T080543Z
-SEQUENCE:218793943
-SUMMARY:🚀 Falcon 9 · OneWeb 21
+DTSTAMP:20261207T195410Z
+LAST-MODIFIED:20261207T195410Z
+SEQUENCE:218836450
+SUMMARY:✅ Falcon 9 · OneWeb 21
 DTSTART:20261207T155000Z
 DTEND:20261207T162000Z
 LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
-DESCRIPTION:Status: Go for Launch\nLaunch: Mon\, 07 Dec 2026 15:50:00 UTC (
- instantaneous window)\nOrbit: Polar Orbit\nPad: Space Launch Complex 4E\, 
- Vandenberg SFB\, CA\, USA\n\n▶ Watch live: https://www.youtube.com/watch
- ?v=oREOOdFlpJ8\n\nA batch of 32 satellites for the OneWeb satellite conste
- llation\, which is intended to provide global Internet broadband service f
- or individual consumers. The constellation is planned to have around 648 m
- icrosatellites (of which 60 are spares)\, around 150 kg each\, operating i
- n Ku-band from low Earth orbit.\n\nCountdown & updates: https://benjaminow
- ens612.github.io/spacex-launch-alerts/#b0dc988c-ea4a-423f-81b6-6b0fbe7cc17
- c
-URL:https://www.youtube.com/watch?v=oREOOdFlpJ8
+DESCRIPTION:Status: Launch Successful\nLaunch: Mon\, 07 Dec 2026 15:50:00 U
+ TC (instantaneous window)\nOrbit: Polar Orbit\nPad: Space Launch Complex 4
+ E\, Vandenberg SFB\, CA\, USA\n\n▶ Watch live: https://www.youtube.com/w
+ atch?v=-vXedsRcBMI\n\nA batch of 32 satellites for the OneWeb satellite co
+ nstellation\, which is intended to provide global Internet broadband servi
+ ce for individual consumers. The constellation is planned to have around 6
+ 48 microsatellites (of which 60 are spares)\, around 150 kg each\, operati
+ ng in Ku-band from low Earth orbit.\n\nCountdown & updates: https://benjam
+ inowens612.github.io/spacex-launch-alerts/#b0dc988c-ea4a-423f-81b6-6b0fbe7
+ cc17c
+URL:https://www.youtube.com/watch?v=-vXedsRcBMI
 CATEGORIES:other
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:T-1h: Falcon 9 · OneWeb 21
-TRIGGER:-PT60M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:T-10m: Falcon 9 · OneWeb 21
-TRIGGER:-PT10M
-END:VALARM
 END:VEVENT
 END:VCALENDAR
