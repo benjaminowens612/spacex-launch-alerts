@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T19:13:07.560Z",
+ "generatedAt": "2026-12-07T01:18:11.927Z",
  "siteUrl": "https://benjaminowens612.github.io/spacex-launch-alerts/",
  "categories": [
   {
@@ -28,25 +28,25 @@
    "id": "all",
    "name": "SpaceX Launches",
    "description": "Every SpaceX launch",
-   "count": 62
+   "count": 63
   },
   {
    "id": "no-starlink",
    "name": "SpaceX (no Starlink)",
    "description": "Everything except routine Starlink missions",
-   "count": 61
+   "count": 62
   },
   {
    "id": "notable",
    "name": "SpaceX Notable",
    "description": "Starship, crewed and Falcon Heavy only",
-   "count": 11
+   "count": 12
   },
   {
    "id": "starship",
    "name": "SpaceX Starship",
    "description": "Starship flight tests",
-   "count": 2
+   "count": 3
   },
   {
    "id": "crewed",
@@ -58,7 +58,7 @@
    "id": "starlink",
    "name": "SpaceX Starlink",
    "description": "Starlink missions only",
-   "count": 2
+   "count": 3
   }
  ],
  "launches": [
@@ -1042,6 +1042,36 @@
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
    "updated": "2026-08-20T20:12:53Z"
+  },
+  {
+   "id": "edede59d-b2c5-4596-8f5a-78230d7aca4b",
+   "name": "Starship | Starlink Group 30-1 (Starship Flight 17)",
+   "mission": "Starlink Group 30-1 (Starship Flight 17)",
+   "vehicle": "Starship",
+   "categories": [
+    "starlink",
+    "starship"
+   ],
+   "status": "TBD",
+   "statusName": "To Be Determined",
+   "net": "2027-03-31T00:00:00Z",
+   "precision": "vague",
+   "precisionName": "Quarter 1",
+   "windowStart": "2027-03-31T00:00:00Z",
+   "windowEnd": "2027-03-31T00:00:00Z",
+   "pad": "Launch Complex 39A Starship Pad",
+   "padShort": "Launch Complex 39A Starship Pad",
+   "location": "Kennedy Space Center, FL, USA",
+   "site": "Kennedy Space Center",
+   "landing": null,
+   "orbit": "Low Earth Orbit",
+   "description": "17th test flight of the two-stage Starship launch vehicle and 6th flight of Starship V3. 4th Starship flight to deploy Starlink satellites (Starlink Group 30-1) into Low Earth Orbit. Currently planned to be the first ever Starship launch from Cape Canaveral, Florida.",
+   "probability": null,
+   "webcast": null,
+   "webcastLive": false,
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_42_dur_image_thumbnail_20261118092531.jpeg",
+   "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_42_dur_image_20261118092530.jpeg",
+   "updated": "2026-12-06T23:17:33Z"
   },
   {
    "id": "d89815f1-7cc8-4dad-b3c4-5db80a9f4c01",
