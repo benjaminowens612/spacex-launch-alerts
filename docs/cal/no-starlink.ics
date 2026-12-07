@@ -10,35 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
 URL:https://benjaminowens612.github.io/spacex-launch-alerts/
 BEGIN:VEVENT
-UID:b0d27def-0a88-44c3-a947-1fd5b8503e2c@spacex-launch-alerts
-DTSTAMP:20261202T200729Z
-LAST-MODIFIED:20261202T200729Z
-SEQUENCE:218405249
-SUMMARY:✅ Falcon 9 · USSF-380
-DTSTART:20261130T042205Z
-DTEND:20261130T082205Z
-LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
-DESCRIPTION:Status: Launch Successful\nWindow: Mon\, 30 Nov 2026 02:26:00 U
- TC – Mon\, 30 Nov 2026 06:26:00 UTC\nOrbit: Low Earth Orbit\nPad: Space 
- Launch Complex 4E\, Vandenberg SFB\, CA\, USA\n\n▶ Watch live: https://w
- ww.youtube.com/watch?v=6l2g2CgK1nM\n\nA classified mission for the United 
- States Space Force\, with a batch of Starshield satellites for the SDN Bac
- kbone program.\n\nThe Space Data Network Backbone (SDN Backbone) is a prol
- iferated LEO satellite constellation which functions as an integrated comm
- unication network\, providing robust\, resilient\, high-capacity\, and low
- -latency data transport for the Joint Force. The SDN Backbone works alongs
- ide the Space Development Agency’s (SDA) Transport Layer and will be res
- ponsible for high throughput\, low latency data backhaul. Together\, these
-  systems will form a unified and open architecture to provide critical dat
- a transport for current and future Department of War missions.\n\nCountdow
- n & updates: https://benjaminowens612.github.io/spacex-launch-alerts/#b0d2
- 7def-0a88-44c3-a947-1fd5b8503e2c
-URL:https://www.youtube.com/watch?v=6l2g2CgK1nM
-CATEGORIES:other
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:8bf5f61e-a7e1-41e6-aede-7b87e4beebab@spacex-launch-alerts
 DTSTAMP:20261205T024827Z
 LAST-MODIFIED:20261205T024827Z
@@ -94,23 +65,24 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c@spacex-launch-alerts
-DTSTAMP:20261204T201736Z
-LAST-MODIFIED:20261204T201736Z
-SEQUENCE:218578656
+DTSTAMP:20261207T080543Z
+LAST-MODIFIED:20261207T080543Z
+SEQUENCE:218793943
 SUMMARY:🚀 Falcon 9 · OneWeb 21
 DTSTART:20261207T155000Z
 DTEND:20261207T162000Z
 LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
 DESCRIPTION:Status: Go for Launch\nLaunch: Mon\, 07 Dec 2026 15:50:00 UTC (
  instantaneous window)\nOrbit: Polar Orbit\nPad: Space Launch Complex 4E\, 
- Vandenberg SFB\, CA\, USA\n\n▶ Watch live: https://x.com/i/broadcasts/2O
- dEavMdqmBpqy\n\nA batch of 32 satellites for the OneWeb satellite constell
- ation\, which is intended to provide global Internet broadband service for
-  individual consumers. The constellation is planned to have around 648 mic
- rosatellites (of which 60 are spares)\, around 150 kg each\, operating in 
- Ku-band from low Earth orbit.\n\nCountdown & updates: https://benjaminowen
- s612.github.io/spacex-launch-alerts/#b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c
-URL:https://x.com/i/broadcasts/2OdEavMdqmBpqy
+ Vandenberg SFB\, CA\, USA\n\n▶ Watch live: https://www.youtube.com/watch
+ ?v=oREOOdFlpJ8\n\nA batch of 32 satellites for the OneWeb satellite conste
+ llation\, which is intended to provide global Internet broadband service f
+ or individual consumers. The constellation is planned to have around 648 m
+ icrosatellites (of which 60 are spares)\, around 150 kg each\, operating i
+ n Ku-band from low Earth orbit.\n\nCountdown & updates: https://benjaminow
+ ens612.github.io/spacex-launch-alerts/#b0dc988c-ea4a-423f-81b6-6b0fbe7cc17
+ c
+URL:https://www.youtube.com/watch?v=oREOOdFlpJ8
 CATEGORIES:other
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -195,29 +167,6 @@ ACTION:DISPLAY
 DESCRIPTION:T-10m: Falcon 9 · USSF-xxx ("TH-4")
 TRIGGER:-PT10M
 END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:d3bd7fb2-fac6-49fc-ae52-cee07d2fde67@spacex-launch-alerts
-DTSTAMP:20261109T182221Z
-LAST-MODIFIED:20261109T182221Z
-SEQUENCE:216411741
-SUMMARY:🚀 [TBD] Falcon Heavy · Griffin Mission One
-DTSTART;VALUE=DATE:20270106
-DTEND;VALUE=DATE:20270107
-LOCATION:Launch Complex 39A\, Kennedy Space Center\, FL\, USA
-DESCRIPTION:Status: To Be Determined\nTime precision: Day (exact time not y
- et announced)\nOrbit: Lunar Orbit\nPad: Launch Complex 39A\, Kennedy Space
-  Center\, FL\, USA\n\nDemonstration flight of the Astrobotic Griffin lande
- r and its engines\, initially contracted for the NASA VIPER (Volatiles Inv
- estigating Polar Exploration Rover) mission. The vacated payload spot will
-  now host the FLIP (FLEX Lunar Innovation Platform) lunar rover from Astro
- lab.\n\nCountdown & updates: https://benjaminowens612.github.io/spacex-lau
- nch-alerts/#d3bd7fb2-fac6-49fc-ae52-cee07d2fde67
-URL:https://benjaminowens612.github.io/spacex-launch-alerts/#d3bd7fb2-fac6-
- 49fc-ae52-cee07d2fde67
-CATEGORIES:falcon-heavy
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f3a1a032-5cca-4733-9ca8-04a5a1dba222@spacex-launch-alerts

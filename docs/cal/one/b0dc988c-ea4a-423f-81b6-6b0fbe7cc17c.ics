@@ -6,23 +6,24 @@ METHOD:PUBLISH
 URL:https://benjaminowens612.github.io/spacex-launch-alerts/
 BEGIN:VEVENT
 UID:b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c@spacex-launch-alerts
-DTSTAMP:20261204T201736Z
-LAST-MODIFIED:20261204T201736Z
-SEQUENCE:218578656
+DTSTAMP:20261207T080543Z
+LAST-MODIFIED:20261207T080543Z
+SEQUENCE:218793943
 SUMMARY:🚀 Falcon 9 · OneWeb 21
 DTSTART:20261207T155000Z
 DTEND:20261207T162000Z
 LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
 DESCRIPTION:Status: Go for Launch\nLaunch: Mon\, 07 Dec 2026 15:50:00 UTC (
  instantaneous window)\nOrbit: Polar Orbit\nPad: Space Launch Complex 4E\, 
- Vandenberg SFB\, CA\, USA\n\n▶ Watch live: https://x.com/i/broadcasts/2O
- dEavMdqmBpqy\n\nA batch of 32 satellites for the OneWeb satellite constell
- ation\, which is intended to provide global Internet broadband service for
-  individual consumers. The constellation is planned to have around 648 mic
- rosatellites (of which 60 are spares)\, around 150 kg each\, operating in 
- Ku-band from low Earth orbit.\n\nCountdown & updates: https://benjaminowen
- s612.github.io/spacex-launch-alerts/#b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c
-URL:https://x.com/i/broadcasts/2OdEavMdqmBpqy
+ Vandenberg SFB\, CA\, USA\n\n▶ Watch live: https://www.youtube.com/watch
+ ?v=oREOOdFlpJ8\n\nA batch of 32 satellites for the OneWeb satellite conste
+ llation\, which is intended to provide global Internet broadband service f
+ or individual consumers. The constellation is planned to have around 648 m
+ icrosatellites (of which 60 are spares)\, around 150 kg each\, operating i
+ n Ku-band from low Earth orbit.\n\nCountdown & updates: https://benjaminow
+ ens612.github.io/spacex-launch-alerts/#b0dc988c-ea4a-423f-81b6-6b0fbe7cc17
+ c
+URL:https://www.youtube.com/watch?v=oREOOdFlpJ8
 CATEGORIES:other
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

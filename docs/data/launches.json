@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T01:18:11.927Z",
+ "generatedAt": "2026-12-07T09:57:16.727Z",
  "siteUrl": "https://benjaminowens612.github.io/spacex-launch-alerts/",
  "categories": [
   {
@@ -28,13 +28,13 @@
    "id": "all",
    "name": "SpaceX Launches",
    "description": "Every SpaceX launch",
-   "count": 63
+   "count": 62
   },
   {
    "id": "no-starlink",
    "name": "SpaceX (no Starlink)",
    "description": "Everything except routine Starlink missions",
-   "count": 62
+   "count": 61
   },
   {
    "id": "notable",
@@ -62,39 +62,6 @@
   }
  ],
  "launches": [
-  {
-   "id": "b0d27def-0a88-44c3-a947-1fd5b8503e2c",
-   "name": "Falcon 9 Block 5 | USSF-380",
-   "mission": "USSF-380",
-   "vehicle": "Falcon 9",
-   "categories": [
-    "other"
-   ],
-   "status": "Success",
-   "statusName": "Launch Successful",
-   "net": "2026-11-30T04:22:05Z",
-   "precision": "exact",
-   "precisionName": "Second",
-   "windowStart": "2026-11-30T02:26:00Z",
-   "windowEnd": "2026-11-30T06:26:00Z",
-   "pad": "Space Launch Complex 4E",
-   "padShort": "SLC-4E",
-   "location": "Vandenberg SFB, CA, USA",
-   "site": "Vandenberg",
-   "landing": {
-    "label": "OCISLY",
-    "name": "Of Course I Still Love You",
-    "type": "ASDS"
-   },
-   "orbit": "Low Earth Orbit",
-   "description": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works alongside the Space Development Agency’s (SDA) Transport Layer and will be responsible for high throughput, low latency data backhaul. Together, these systems will form a unified and open architecture to provide critical data transport for current and future Department of War missions.",
-   "probability": null,
-   "webcast": "https://www.youtube.com/watch?v=6l2g2CgK1nM",
-   "webcastLive": false,
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20260816171423.jpeg",
-   "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20260816171423.jpg",
-   "updated": "2026-12-02T20:07:29Z"
-  },
   {
    "id": "8bf5f61e-a7e1-41e6-aede-7b87e4beebab",
    "name": "Falcon 9 Block 5 | CHORUS",
@@ -188,11 +155,11 @@
    "orbit": "Polar Orbit",
    "description": "A batch of 32 satellites for the OneWeb satellite constellation, which is intended to provide global Internet broadband service for individual consumers. The constellation is planned to have around 648 microsatellites (of which 60 are spares), around 150 kg each, operating in Ku-band from low Earth orbit.",
    "probability": null,
-   "webcast": "https://x.com/i/broadcasts/2OdEavMdqmBpqy",
+   "webcast": "https://www.youtube.com/watch?v=oREOOdFlpJ8",
    "webcastLive": false,
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20241020164114.jpeg",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20241020164113.jpeg",
-   "updated": "2026-12-04T20:17:36Z"
+   "updated": "2026-12-07T08:05:43Z"
   },
   {
    "id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
@@ -593,39 +560,6 @@
    "updated": "2025-12-17T00:01:28Z"
   },
   {
-   "id": "d3bd7fb2-fac6-49fc-ae52-cee07d2fde67",
-   "name": "Falcon Heavy | Griffin Mission One",
-   "mission": "Griffin Mission One",
-   "vehicle": "Falcon Heavy",
-   "categories": [
-    "falcon-heavy"
-   ],
-   "status": "TBD",
-   "statusName": "To Be Determined",
-   "net": "2027-01-06T00:00:00Z",
-   "precision": "day",
-   "precisionName": "Day",
-   "windowStart": "2027-01-06T00:00:00Z",
-   "windowEnd": "2027-01-06T00:00:00Z",
-   "pad": "Launch Complex 39A",
-   "padShort": "LC-39A",
-   "location": "Kennedy Space Center, FL, USA",
-   "site": "Kennedy Space Center",
-   "landing": {
-    "label": "N/A",
-    "name": "Unknown",
-    "type": "ASDS"
-   },
-   "orbit": "Lunar Orbit",
-   "description": "Demonstration flight of the Astrobotic Griffin lander and its engines, initially contracted for the NASA VIPER (Volatiles Investigating Polar Exploration Rover) mission. The vacated payload spot will now host the FLIP (FLEX Lunar Innovation Platform) lunar rover from Astrolab.",
-   "probability": null,
-   "webcast": null,
-   "webcastLive": false,
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193632.jpeg",
-   "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_heavy_image_20220129192819.jpeg",
-   "updated": "2026-11-09T18:22:21Z"
-  },
-  {
    "id": "c277ebf9-3ce3-49d6-b212-2f350a2b89ee",
    "name": "Falcon 9 Block 5 | Amazon Leo (LF-05)",
    "mission": "Amazon Leo (LF-05)",
@@ -744,6 +678,39 @@
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
    "updated": "2025-04-10T05:43:50Z"
+  },
+  {
+   "id": "d3bd7fb2-fac6-49fc-ae52-cee07d2fde67",
+   "name": "Falcon Heavy | Griffin Mission One",
+   "mission": "Griffin Mission One",
+   "vehicle": "Falcon Heavy",
+   "categories": [
+    "falcon-heavy"
+   ],
+   "status": "TBD",
+   "statusName": "To Be Determined",
+   "net": "2027-01-31T00:00:00Z",
+   "precision": "vague",
+   "precisionName": "Month",
+   "windowStart": "2027-01-31T00:00:00Z",
+   "windowEnd": "2027-01-31T00:00:00Z",
+   "pad": "Launch Complex 39A",
+   "padShort": "LC-39A",
+   "location": "Kennedy Space Center, FL, USA",
+   "site": "Kennedy Space Center",
+   "landing": {
+    "label": "N/A",
+    "name": "Unknown",
+    "type": "ASDS"
+   },
+   "orbit": "Lunar Orbit",
+   "description": "Demonstration flight of the Astrobotic Griffin lander and its engines, initially contracted for the NASA VIPER (Volatiles Investigating Polar Exploration Rover) mission. The vacated payload spot will now host the FLIP (FLEX Lunar Innovation Platform) lunar rover from Astrolab.",
+   "probability": null,
+   "webcast": null,
+   "webcastLive": false,
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193632.jpeg",
+   "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_heavy_image_20220129192819.jpeg",
+   "updated": "2026-12-07T06:01:51Z"
   },
   {
    "id": "3624047e-9891-420b-820f-7db4a7570383",
