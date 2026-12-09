@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T20:56:57.304Z",
+ "generatedAt": "2026-12-09T05:35:46.636Z",
  "siteUrl": "https://benjaminowens612.github.io/spacex-launch-alerts/",
  "categories": [
   {
@@ -171,11 +171,11 @@
    ],
    "status": "Go",
    "statusName": "Go for Launch",
-   "net": "2026-12-10T14:01:00Z",
+   "net": "2026-12-10T14:00:00Z",
    "precision": "exact",
    "precisionName": "Minute",
-   "windowStart": "2026-12-10T14:01:00Z",
-   "windowEnd": "2026-12-10T15:21:00Z",
+   "windowStart": "2026-12-10T14:00:00Z",
+   "windowEnd": "2026-12-10T15:20:00Z",
    "pad": "Space Launch Complex 4E",
    "padShort": "SLC-4E",
    "location": "Vandenberg SFB, CA, USA",
@@ -192,7 +192,7 @@
    "webcastLive": false,
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-   "updated": "2026-12-08T19:29:38Z"
+   "updated": "2026-12-08T23:57:29Z"
   },
   {
    "id": "204d06d4-dc38-4551-9f8b-129db30504c5",

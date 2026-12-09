@@ -89,15 +89,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:8fca9e92-5fe8-405e-8713-a4c9ccff9c95@spacex-launch-alerts
-DTSTAMP:20261208T192938Z
-LAST-MODIFIED:20261208T192938Z
-SEQUENCE:218921378
+DTSTAMP:20261208T235729Z
+LAST-MODIFIED:20261208T235729Z
+SEQUENCE:218937449
 SUMMARY:🚀 Falcon 9 · NROL-53
-DTSTART:20261210T140100Z
-DTEND:20261210T152100Z
+DTSTART:20261210T140000Z
+DTEND:20261210T152000Z
 LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
-DESCRIPTION:Status: Go for Launch\nWindow: Thu\, 10 Dec 2026 14:01:00 UTC 
- – Thu\, 10 Dec 2026 15:21:00 UTC\nOrbit: Unknown\nPad: Space Launch Comp
+DESCRIPTION:Status: Go for Launch\nWindow: Thu\, 10 Dec 2026 14:00:00 UTC 
+ – Thu\, 10 Dec 2026 15:20:00 UTC\nOrbit: Unknown\nPad: Space Launch Comp
  lex 4E\, Vandenberg SFB\, CA\, USA\n\n▶ Watch live: https://x.com/i/broa
  dcasts/2kEKJMMMkmNnPq\n\nClassified payload for the National Reconnaissanc
  e Office. It is suspected to be a next-generation radar imaging satellite 
