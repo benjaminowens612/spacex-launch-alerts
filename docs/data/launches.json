@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T05:35:46.636Z",
+ "generatedAt": "2026-12-10T08:33:24.015Z",
  "siteUrl": "https://benjaminowens612.github.io/spacex-launch-alerts/",
  "categories": [
   {
@@ -192,7 +192,7 @@
    "webcastLive": false,
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-   "updated": "2026-12-08T23:57:29Z"
+   "updated": "2026-12-10T06:02:30Z"
   },
   {
    "id": "204d06d4-dc38-4551-9f8b-129db30504c5",
@@ -225,7 +225,7 @@
    "webcastLive": false,
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20260816171423.jpeg",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20260816171423.jpg",
-   "updated": "2026-12-08T20:17:20Z"
+   "updated": "2026-12-10T06:02:31Z"
   },
   {
    "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
@@ -294,6 +294,39 @@
    "updated": "2026-12-07T20:22:38Z"
   },
   {
+   "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
+   "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
+   "mission": "Amazon Leo (LF-04)",
+   "vehicle": "Falcon 9",
+   "categories": [
+    "other"
+   ],
+   "status": "Go",
+   "statusName": "Go for Launch",
+   "net": "2026-12-19T08:53:00Z",
+   "precision": "exact",
+   "precisionName": "Minute",
+   "windowStart": "2026-12-19T08:53:00Z",
+   "windowEnd": "2026-12-19T11:18:00Z",
+   "pad": "Space Launch Complex 40",
+   "padShort": "SLC-40",
+   "location": "Cape Canaveral SFS, FL, USA",
+   "site": "Cape Canaveral",
+   "landing": {
+    "label": "ASOG",
+    "name": "A Shortfall of Gravitas",
+    "type": "ASDS"
+   },
+   "orbit": "Low Earth Orbit",
+   "description": "Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit designed to offer broadband internet access managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276 satellites. The satellites are projected to be placed in 98 orbital planes in three orbital layers, one at 590 km, 610 km and 630 km altitude.\r\n\r\nThis launch will carry 24 satellites to orbit.",
+   "probability": null,
+   "webcast": "https://x.com/i/broadcasts/2LPQLRpKyvnjvj",
+   "webcastLive": false,
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
+   "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
+   "updated": "2026-12-09T19:54:01Z"
+  },
+  {
    "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
    "name": "Falcon 9 Block 5 | Starlink Group 15-19",
    "mission": "Starlink Group 15-19",
@@ -325,35 +358,6 @@
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192320.png",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png",
    "updated": "2026-12-08T20:23:26Z"
-  },
-  {
-   "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
-   "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
-   "mission": "Amazon Leo (LF-04)",
-   "vehicle": "Falcon 9",
-   "categories": [
-    "other"
-   ],
-   "status": "TBD",
-   "statusName": "To Be Determined",
-   "net": "2026-12-31T00:00:00Z",
-   "precision": "vague",
-   "precisionName": "Month",
-   "windowStart": "2026-12-31T00:00:00Z",
-   "windowEnd": "2026-12-31T00:00:00Z",
-   "pad": "Unknown Pad",
-   "padShort": null,
-   "location": "Cape Canaveral SFS, FL, USA",
-   "site": "Cape Canaveral",
-   "landing": null,
-   "orbit": "Low Earth Orbit",
-   "description": "Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit designed to offer broadband internet access managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276 satellites. The satellites are projected to be placed in 98 orbital planes in three orbital layers, one at 590 km, 610 km and 630 km altitude.",
-   "probability": null,
-   "webcast": null,
-   "webcastLive": false,
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
-   "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-   "updated": "2026-11-24T19:21:29Z"
   },
   {
    "id": "e61d353c-db55-4a57-8184-0fab187231e6",
