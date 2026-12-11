@@ -6,15 +6,15 @@ METHOD:PUBLISH
 URL:https://benjaminowens612.github.io/spacex-launch-alerts/
 BEGIN:VEVENT
 UID:3cdb9dee-b5cb-406c-bbd1-06a219930fb7@spacex-launch-alerts
-DTSTAMP:20261207T202238Z
-LAST-MODIFIED:20261207T202238Z
-SEQUENCE:218838158
+DTSTAMP:20261210T150512Z
+LAST-MODIFIED:20261210T150512Z
+SEQUENCE:219078312
 SUMMARY:🚀 Falcon 9 · Starlink Group 15-21
-DTSTART:20261218T211400Z
-DTEND:20261219T011400Z
+DTSTART:20261219T163500Z
+DTEND:20261219T203500Z
 LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
-DESCRIPTION:Status: Go for Launch\nWindow: Fri\, 18 Dec 2026 21:14:00 UTC 
- – Sat\, 19 Dec 2026 01:14:00 UTC\nOrbit: Low Earth Orbit\nPad: Space Lau
+DESCRIPTION:Status: Go for Launch\nWindow: Sat\, 19 Dec 2026 16:35:00 UTC 
+ – Sat\, 19 Dec 2026 20:35:00 UTC\nOrbit: Low Earth Orbit\nPad: Space Lau
  nch Complex 4E\, Vandenberg SFB\, CA\, USA\n\n▶ Watch live: https://x.co
  m/i/broadcasts/2dKrPqEaKJeVlP\n\nA batch of 27 satellites for the Starlink
   mega-constellation - SpaceX's project for space-based Internet communicat

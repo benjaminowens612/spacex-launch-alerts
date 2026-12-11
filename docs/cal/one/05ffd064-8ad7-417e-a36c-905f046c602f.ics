@@ -6,15 +6,15 @@ METHOD:PUBLISH
 URL:https://benjaminowens612.github.io/spacex-launch-alerts/
 BEGIN:VEVENT
 UID:05ffd064-8ad7-417e-a36c-905f046c602f@spacex-launch-alerts
-DTSTAMP:20261207T181129Z
-LAST-MODIFIED:20261207T181129Z
-SEQUENCE:218830289
+DTSTAMP:20261210T223210Z
+LAST-MODIFIED:20261210T223210Z
+SEQUENCE:219105130
 SUMMARY:🚀 [TBC] Falcon 9 · USSF-xxx ("R-8")
-DTSTART:20261216T023500Z
-DTEND:20261216T063500Z
+DTSTART:20261217T022100Z
+DTEND:20261217T062100Z
 LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
-DESCRIPTION:Status: To Be Confirmed\nWindow: Wed\, 16 Dec 2026 02:35:00 UTC
-  – Wed\, 16 Dec 2026 06:35:00 UTC\nOrbit: Low Earth Orbit\nPad: Space La
+DESCRIPTION:Status: To Be Confirmed\nWindow: Thu\, 17 Dec 2026 02:21:00 UTC
+  – Thu\, 17 Dec 2026 06:21:00 UTC\nOrbit: Low Earth Orbit\nPad: Space La
  unch Complex 4E\, Vandenberg SFB\, CA\, USA\n\nNote: USSF official designa
  tion is TBD.\n\nA classified mission for the United States Space Force\, w
  ith a batch of Starshield satellites for the SDN Backbone program.\n\nThe 

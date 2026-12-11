@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T08:33:24.015Z",
+ "generatedAt": "2026-12-11T01:57:51.254Z",
  "siteUrl": "https://benjaminowens612.github.io/spacex-launch-alerts/",
  "categories": [
   {
@@ -171,11 +171,11 @@
    ],
    "status": "Go",
    "statusName": "Go for Launch",
-   "net": "2026-12-10T14:00:00Z",
+   "net": "2026-12-11T14:00:00Z",
    "precision": "exact",
    "precisionName": "Minute",
-   "windowStart": "2026-12-10T14:00:00Z",
-   "windowEnd": "2026-12-10T15:20:00Z",
+   "windowStart": "2026-12-11T14:00:00Z",
+   "windowEnd": "2026-12-11T15:20:00Z",
    "pad": "Space Launch Complex 4E",
    "padShort": "SLC-4E",
    "location": "Vandenberg SFB, CA, USA",
@@ -188,11 +188,11 @@
    "orbit": "Unknown",
    "description": "Classified payload for the National Reconnaissance Office. It is suspected to be a next-generation radar imaging satellite based on the launch azimuth that shows it being launched to a retrograde orbit.",
    "probability": null,
-   "webcast": "https://x.com/i/broadcasts/2kEKJMMMkmNnPq",
+   "webcast": "https://www.youtube.com/watch?v=M0POdCgWevQ",
    "webcastLive": false,
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-   "updated": "2026-12-10T06:02:30Z"
+   "updated": "2026-12-10T14:52:23Z"
   },
   {
    "id": "204d06d4-dc38-4551-9f8b-129db30504c5",
@@ -204,11 +204,11 @@
    ],
    "status": "Go",
    "statusName": "Go for Launch",
-   "net": "2026-12-13T00:20:00Z",
+   "net": "2026-12-14T00:11:00Z",
    "precision": "exact",
    "precisionName": "Minute",
-   "windowStart": "2026-12-13T00:20:00Z",
-   "windowEnd": "2026-12-13T04:20:00Z",
+   "windowStart": "2026-12-14T00:11:00Z",
+   "windowEnd": "2026-12-14T04:11:00Z",
    "pad": "Space Launch Complex 4E",
    "padShort": "SLC-4E",
    "location": "Vandenberg SFB, CA, USA",
@@ -221,11 +221,11 @@
    "orbit": "Polar Orbit",
    "description": "A classified mission for the United States Space Force, possibly with a batch of Starshield satellites for the SB-AMTI program.\r\n\r\nThe Space Based Airborne Target Indicator Program (SB-AMTI) aims to enhance the Space Force’s capabilities to the Joint Force through the establishment of a persistent, global capability to sense and track airborne targets from space, complementing military airborne platforms that have increasing difficulties to track moving targets as adversaries develop increasingly sophisticated anti-access/area-denial (A2/AD) systems. These Low Earth orbit satellites will satisfy the requirement for a layered, highly resilient tracking architecture.",
    "probability": null,
-   "webcast": "https://x.com/i/broadcasts/2OdEeKlkKOygBk",
+   "webcast": "https://www.youtube.com/watch?v=UBjU6bTe1iw",
    "webcastLive": false,
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20260816171423.jpeg",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20260816171423.jpg",
-   "updated": "2026-12-10T06:02:31Z"
+   "updated": "2026-12-11T00:11:50Z"
   },
   {
    "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
@@ -237,11 +237,11 @@
    ],
    "status": "TBC",
    "statusName": "To Be Confirmed",
-   "net": "2026-12-16T02:35:00Z",
+   "net": "2026-12-17T02:21:00Z",
    "precision": "exact",
    "precisionName": "Minute",
-   "windowStart": "2026-12-16T02:35:00Z",
-   "windowEnd": "2026-12-16T06:35:00Z",
+   "windowStart": "2026-12-17T02:21:00Z",
+   "windowEnd": "2026-12-17T06:21:00Z",
    "pad": "Space Launch Complex 4E",
    "padShort": "SLC-4E",
    "location": "Vandenberg SFB, CA, USA",
@@ -258,40 +258,7 @@
    "webcastLive": false,
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20260816171423.jpeg",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20260816171423.jpg",
-   "updated": "2026-12-07T18:11:29Z"
-  },
-  {
-   "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
-   "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-   "mission": "Starlink Group 15-21",
-   "vehicle": "Falcon 9",
-   "categories": [
-    "starlink"
-   ],
-   "status": "Go",
-   "statusName": "Go for Launch",
-   "net": "2026-12-18T21:14:00Z",
-   "precision": "exact",
-   "precisionName": "Minute",
-   "windowStart": "2026-12-18T21:14:00Z",
-   "windowEnd": "2026-12-19T01:14:00Z",
-   "pad": "Space Launch Complex 4E",
-   "padShort": "SLC-4E",
-   "location": "Vandenberg SFB, CA, USA",
-   "site": "Vandenberg",
-   "landing": {
-    "label": "OCISLY",
-    "name": "Of Course I Still Love You",
-    "type": "ASDS"
-   },
-   "orbit": "Low Earth Orbit",
-   "description": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
-   "probability": null,
-   "webcast": "https://x.com/i/broadcasts/2dKrPqEaKJeVlP",
-   "webcastLive": false,
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192320.png",
-   "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png",
-   "updated": "2026-12-07T20:22:38Z"
+   "updated": "2026-12-10T22:32:10Z"
   },
   {
    "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
@@ -324,7 +291,40 @@
    "webcastLive": false,
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-   "updated": "2026-12-09T19:54:01Z"
+   "updated": "2026-12-10T14:52:24Z"
+  },
+  {
+   "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
+   "name": "Falcon 9 Block 5 | Starlink Group 15-21",
+   "mission": "Starlink Group 15-21",
+   "vehicle": "Falcon 9",
+   "categories": [
+    "starlink"
+   ],
+   "status": "Go",
+   "statusName": "Go for Launch",
+   "net": "2026-12-19T16:35:00Z",
+   "precision": "exact",
+   "precisionName": "Minute",
+   "windowStart": "2026-12-19T16:35:00Z",
+   "windowEnd": "2026-12-19T20:35:00Z",
+   "pad": "Space Launch Complex 4E",
+   "padShort": "SLC-4E",
+   "location": "Vandenberg SFB, CA, USA",
+   "site": "Vandenberg",
+   "landing": {
+    "label": "OCISLY",
+    "name": "Of Course I Still Love You",
+    "type": "ASDS"
+   },
+   "orbit": "Low Earth Orbit",
+   "description": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
+   "probability": null,
+   "webcast": "https://x.com/i/broadcasts/2dKrPqEaKJeVlP",
+   "webcastLive": false,
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192320.png",
+   "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png",
+   "updated": "2026-12-10T15:05:12Z"
   },
   {
    "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
@@ -334,13 +334,13 @@
    "categories": [
     "starlink"
    ],
-   "status": "Go",
-   "statusName": "Go for Launch",
-   "net": "2026-12-21T20:30:00Z",
-   "precision": "exact",
-   "precisionName": "Minute",
-   "windowStart": "2026-12-21T20:30:00Z",
-   "windowEnd": "2026-12-22T00:30:00Z",
+   "status": "TBD",
+   "statusName": "To Be Determined",
+   "net": "2026-12-22T00:00:00Z",
+   "precision": "day",
+   "precisionName": "Day",
+   "windowStart": "2026-12-22T00:00:00Z",
+   "windowEnd": "2026-12-22T00:00:00Z",
    "pad": "Space Launch Complex 4E",
    "padShort": "SLC-4E",
    "location": "Vandenberg SFB, CA, USA",
@@ -357,7 +357,7 @@
    "webcastLive": false,
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192320.png",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png",
-   "updated": "2026-12-08T20:23:26Z"
+   "updated": "2026-12-10T15:05:12Z"
   },
   {
    "id": "e61d353c-db55-4a57-8184-0fab187231e6",

@@ -6,22 +6,22 @@ METHOD:PUBLISH
 URL:https://benjaminowens612.github.io/spacex-launch-alerts/
 BEGIN:VEVENT
 UID:8fca9e92-5fe8-405e-8713-a4c9ccff9c95@spacex-launch-alerts
-DTSTAMP:20261210T060230Z
-LAST-MODIFIED:20261210T060230Z
-SEQUENCE:219045750
+DTSTAMP:20261210T145223Z
+LAST-MODIFIED:20261210T145223Z
+SEQUENCE:219077543
 SUMMARY:🚀 Falcon 9 · NROL-53
-DTSTART:20261210T140000Z
-DTEND:20261210T152000Z
+DTSTART:20261211T140000Z
+DTEND:20261211T152000Z
 LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
-DESCRIPTION:Status: Go for Launch\nWindow: Thu\, 10 Dec 2026 14:00:00 UTC 
- – Thu\, 10 Dec 2026 15:20:00 UTC\nOrbit: Unknown\nPad: Space Launch Comp
- lex 4E\, Vandenberg SFB\, CA\, USA\n\n▶ Watch live: https://x.com/i/broa
- dcasts/2kEKJMMMkmNnPq\n\nClassified payload for the National Reconnaissanc
- e Office. It is suspected to be a next-generation radar imaging satellite 
- based on the launch azimuth that shows it being launched to a retrograde o
- rbit.\n\nCountdown & updates: https://benjaminowens612.github.io/spacex-la
- unch-alerts/#8fca9e92-5fe8-405e-8713-a4c9ccff9c95
-URL:https://x.com/i/broadcasts/2kEKJMMMkmNnPq
+DESCRIPTION:Status: Go for Launch\nWindow: Fri\, 11 Dec 2026 14:00:00 UTC 
+ – Fri\, 11 Dec 2026 15:20:00 UTC\nOrbit: Unknown\nPad: Space Launch Comp
+ lex 4E\, Vandenberg SFB\, CA\, USA\n\n▶ Watch live: https://www.youtube.
+ com/watch?v=M0POdCgWevQ\n\nClassified payload for the National Reconnaissa
+ nce Office. It is suspected to be a next-generation radar imaging satellit
+ e based on the launch azimuth that shows it being launched to a retrograde
+  orbit.\n\nCountdown & updates: https://benjaminowens612.github.io/spacex-
+ launch-alerts/#8fca9e92-5fe8-405e-8713-a4c9ccff9c95
+URL:https://www.youtube.com/watch?v=M0POdCgWevQ
 CATEGORIES:other
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

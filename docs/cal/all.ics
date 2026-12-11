@@ -89,22 +89,22 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:8fca9e92-5fe8-405e-8713-a4c9ccff9c95@spacex-launch-alerts
-DTSTAMP:20261210T060230Z
-LAST-MODIFIED:20261210T060230Z
-SEQUENCE:219045750
+DTSTAMP:20261210T145223Z
+LAST-MODIFIED:20261210T145223Z
+SEQUENCE:219077543
 SUMMARY:🚀 Falcon 9 · NROL-53
-DTSTART:20261210T140000Z
-DTEND:20261210T152000Z
+DTSTART:20261211T140000Z
+DTEND:20261211T152000Z
 LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
-DESCRIPTION:Status: Go for Launch\nWindow: Thu\, 10 Dec 2026 14:00:00 UTC 
- – Thu\, 10 Dec 2026 15:20:00 UTC\nOrbit: Unknown\nPad: Space Launch Comp
- lex 4E\, Vandenberg SFB\, CA\, USA\n\n▶ Watch live: https://x.com/i/broa
- dcasts/2kEKJMMMkmNnPq\n\nClassified payload for the National Reconnaissanc
- e Office. It is suspected to be a next-generation radar imaging satellite 
- based on the launch azimuth that shows it being launched to a retrograde o
- rbit.\n\nCountdown & updates: https://benjaminowens612.github.io/spacex-la
- unch-alerts/#8fca9e92-5fe8-405e-8713-a4c9ccff9c95
-URL:https://x.com/i/broadcasts/2kEKJMMMkmNnPq
+DESCRIPTION:Status: Go for Launch\nWindow: Fri\, 11 Dec 2026 14:00:00 UTC 
+ – Fri\, 11 Dec 2026 15:20:00 UTC\nOrbit: Unknown\nPad: Space Launch Comp
+ lex 4E\, Vandenberg SFB\, CA\, USA\n\n▶ Watch live: https://www.youtube.
+ com/watch?v=M0POdCgWevQ\n\nClassified payload for the National Reconnaissa
+ nce Office. It is suspected to be a next-generation radar imaging satellit
+ e based on the launch azimuth that shows it being launched to a retrograde
+  orbit.\n\nCountdown & updates: https://benjaminowens612.github.io/spacex-
+ launch-alerts/#8fca9e92-5fe8-405e-8713-a4c9ccff9c95
+URL:https://www.youtube.com/watch?v=M0POdCgWevQ
 CATEGORIES:other
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -121,29 +121,29 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:204d06d4-dc38-4551-9f8b-129db30504c5@spacex-launch-alerts
-DTSTAMP:20261210T060231Z
-LAST-MODIFIED:20261210T060231Z
-SEQUENCE:219045751
+DTSTAMP:20261211T001150Z
+LAST-MODIFIED:20261211T001150Z
+SEQUENCE:219111110
 SUMMARY:🚀 Falcon 9 · USSF-321
-DTSTART:20261213T002000Z
-DTEND:20261213T042000Z
+DTSTART:20261214T001100Z
+DTEND:20261214T041100Z
 LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
-DESCRIPTION:Status: Go for Launch\nWindow: Sun\, 13 Dec 2026 00:20:00 UTC 
- – Sun\, 13 Dec 2026 04:20:00 UTC\nOrbit: Polar Orbit\nPad: Space Launch 
- Complex 4E\, Vandenberg SFB\, CA\, USA\n\n▶ Watch live: https://x.com/i/
- broadcasts/2OdEeKlkKOygBk\n\nA classified mission for the United States Sp
- ace Force\, possibly with a batch of Starshield satellites for the SB-AMTI
-  program.\n\nThe Space Based Airborne Target Indicator Program (SB-AMTI) a
- ims to enhance the Space Force’s capabilities to the Joint Force through
-  the establishment of a persistent\, global capability to sense and track 
- airborne targets from space\, complementing military airborne platforms th
- at have increasing difficulties to track moving targets as adversaries dev
- elop increasingly sophisticated anti-access/area-denial (A2/AD) systems. T
- hese Low Earth orbit satellites will satisfy the requirement for a layered
- \, highly resilient tracking architecture.\n\nCountdown & updates: https:/
- /benjaminowens612.github.io/spacex-launch-alerts/#204d06d4-dc38-4551-9f8b-
- 129db30504c5
-URL:https://x.com/i/broadcasts/2OdEeKlkKOygBk
+DESCRIPTION:Status: Go for Launch\nWindow: Mon\, 14 Dec 2026 00:11:00 UTC 
+ – Mon\, 14 Dec 2026 04:11:00 UTC\nOrbit: Polar Orbit\nPad: Space Launch 
+ Complex 4E\, Vandenberg SFB\, CA\, USA\n\n▶ Watch live: https://www.yout
+ ube.com/watch?v=UBjU6bTe1iw\n\nA classified mission for the United States 
+ Space Force\, possibly with a batch of Starshield satellites for the SB-AM
+ TI program.\n\nThe Space Based Airborne Target Indicator Program (SB-AMTI)
+  aims to enhance the Space Force’s capabilities to the Joint Force throu
+ gh the establishment of a persistent\, global capability to sense and trac
+ k airborne targets from space\, complementing military airborne platforms 
+ that have increasing difficulties to track moving targets as adversaries d
+ evelop increasingly sophisticated anti-access/area-denial (A2/AD) systems.
+  These Low Earth orbit satellites will satisfy the requirement for a layer
+ ed\, highly resilient tracking architecture.\n\nCountdown & updates: https
+ ://benjaminowens612.github.io/spacex-launch-alerts/#204d06d4-dc38-4551-9f8
+ b-129db30504c5
+URL:https://www.youtube.com/watch?v=UBjU6bTe1iw
 CATEGORIES:other
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -160,15 +160,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:05ffd064-8ad7-417e-a36c-905f046c602f@spacex-launch-alerts
-DTSTAMP:20261207T181129Z
-LAST-MODIFIED:20261207T181129Z
-SEQUENCE:218830289
+DTSTAMP:20261210T223210Z
+LAST-MODIFIED:20261210T223210Z
+SEQUENCE:219105130
 SUMMARY:🚀 [TBC] Falcon 9 · USSF-xxx ("R-8")
-DTSTART:20261216T023500Z
-DTEND:20261216T063500Z
+DTSTART:20261217T022100Z
+DTEND:20261217T062100Z
 LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
-DESCRIPTION:Status: To Be Confirmed\nWindow: Wed\, 16 Dec 2026 02:35:00 UTC
-  – Wed\, 16 Dec 2026 06:35:00 UTC\nOrbit: Low Earth Orbit\nPad: Space La
+DESCRIPTION:Status: To Be Confirmed\nWindow: Thu\, 17 Dec 2026 02:21:00 UTC
+  – Thu\, 17 Dec 2026 06:21:00 UTC\nOrbit: Low Earth Orbit\nPad: Space La
  unch Complex 4E\, Vandenberg SFB\, CA\, USA\n\nNote: USSF official designa
  tion is TBD.\n\nA classified mission for the United States Space Force\, w
  ith a batch of Starshield satellites for the SDN Backbone program.\n\nThe 
@@ -199,41 +199,10 @@ TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:3cdb9dee-b5cb-406c-bbd1-06a219930fb7@spacex-launch-alerts
-DTSTAMP:20261207T202238Z
-LAST-MODIFIED:20261207T202238Z
-SEQUENCE:218838158
-SUMMARY:🚀 Falcon 9 · Starlink Group 15-21
-DTSTART:20261218T211400Z
-DTEND:20261219T011400Z
-LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
-DESCRIPTION:Status: Go for Launch\nWindow: Fri\, 18 Dec 2026 21:14:00 UTC 
- – Sat\, 19 Dec 2026 01:14:00 UTC\nOrbit: Low Earth Orbit\nPad: Space Lau
- nch Complex 4E\, Vandenberg SFB\, CA\, USA\n\n▶ Watch live: https://x.co
- m/i/broadcasts/2dKrPqEaKJeVlP\n\nA batch of 27 satellites for the Starlink
-  mega-constellation - SpaceX's project for space-based Internet communicat
- ion system.\n\nCountdown & updates: https://benjaminowens612.github.io/spa
- cex-launch-alerts/#3cdb9dee-b5cb-406c-bbd1-06a219930fb7
-URL:https://x.com/i/broadcasts/2dKrPqEaKJeVlP
-CATEGORIES:starlink
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:T-1h: Falcon 9 · Starlink Group 15-21
-TRIGGER:-PT60M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:T-10m: Falcon 9 · Starlink Group 15-21
-TRIGGER:-PT10M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:9b9db235-8ffb-4569-b09b-0e852ad231a0@spacex-launch-alerts
-DTSTAMP:20261209T195401Z
-LAST-MODIFIED:20261209T195401Z
-SEQUENCE:219009241
+DTSTAMP:20261210T145224Z
+LAST-MODIFIED:20261210T145224Z
+SEQUENCE:219077544
 SUMMARY:🚀 Falcon 9 · Amazon Leo (LF-04)
 DTSTART:20261219T085300Z
 DTEND:20261219T111800Z
@@ -266,35 +235,56 @@ TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:935c53f8-218c-425f-9644-6d083e9aa2fc@spacex-launch-alerts
-DTSTAMP:20261208T202326Z
-LAST-MODIFIED:20261208T202326Z
-SEQUENCE:218924606
-SUMMARY:🚀 Falcon 9 · Starlink Group 15-19
-DTSTART:20261221T203000Z
-DTEND:20261222T003000Z
+UID:3cdb9dee-b5cb-406c-bbd1-06a219930fb7@spacex-launch-alerts
+DTSTAMP:20261210T150512Z
+LAST-MODIFIED:20261210T150512Z
+SEQUENCE:219078312
+SUMMARY:🚀 Falcon 9 · Starlink Group 15-21
+DTSTART:20261219T163500Z
+DTEND:20261219T203500Z
 LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
-DESCRIPTION:Status: Go for Launch\nWindow: Mon\, 21 Dec 2026 20:30:00 UTC 
- – Tue\, 22 Dec 2026 00:30:00 UTC\nOrbit: Low Earth Orbit\nPad: Space Lau
+DESCRIPTION:Status: Go for Launch\nWindow: Sat\, 19 Dec 2026 16:35:00 UTC 
+ – Sat\, 19 Dec 2026 20:35:00 UTC\nOrbit: Low Earth Orbit\nPad: Space Lau
  nch Complex 4E\, Vandenberg SFB\, CA\, USA\n\n▶ Watch live: https://x.co
- m/i/broadcasts/2LPlgaVYRjNkQa\n\nA batch of 27 satellites for the Starlink
+ m/i/broadcasts/2dKrPqEaKJeVlP\n\nA batch of 27 satellites for the Starlink
   mega-constellation - SpaceX's project for space-based Internet communicat
  ion system.\n\nCountdown & updates: https://benjaminowens612.github.io/spa
- cex-launch-alerts/#935c53f8-218c-425f-9644-6d083e9aa2fc
-URL:https://x.com/i/broadcasts/2LPlgaVYRjNkQa
+ cex-launch-alerts/#3cdb9dee-b5cb-406c-bbd1-06a219930fb7
+URL:https://x.com/i/broadcasts/2dKrPqEaKJeVlP
 CATEGORIES:starlink
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:T-1h: Falcon 9 · Starlink Group 15-19
+DESCRIPTION:T-1h: Falcon 9 · Starlink Group 15-21
 TRIGGER:-PT60M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:T-10m: Falcon 9 · Starlink Group 15-19
+DESCRIPTION:T-10m: Falcon 9 · Starlink Group 15-21
 TRIGGER:-PT10M
 END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:935c53f8-218c-425f-9644-6d083e9aa2fc@spacex-launch-alerts
+DTSTAMP:20261210T150512Z
+LAST-MODIFIED:20261210T150512Z
+SEQUENCE:219078312
+SUMMARY:🚀 [TBD] Falcon 9 · Starlink Group 15-19
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
+DESCRIPTION:Status: To Be Determined\nTime precision: Day (exact time not y
+ et announced)\nOrbit: Low Earth Orbit\nPad: Space Launch Complex 4E\, Vand
+ enberg SFB\, CA\, USA\n\n▶ Watch live: https://x.com/i/broadcasts/2LPlga
+ VYRjNkQa\n\nA batch of 27 satellites for the Starlink mega-constellation -
+  SpaceX's project for space-based Internet communication system.\n\nCountd
+ own & updates: https://benjaminowens612.github.io/spacex-launch-alerts/#93
+ 5c53f8-218c-425f-9644-6d083e9aa2fc
+URL:https://x.com/i/broadcasts/2LPlgaVYRjNkQa
+CATEGORIES:starlink
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f3a1a032-5cca-4733-9ca8-04a5a1dba222@spacex-launch-alerts

@@ -6,29 +6,29 @@ METHOD:PUBLISH
 URL:https://benjaminowens612.github.io/spacex-launch-alerts/
 BEGIN:VEVENT
 UID:204d06d4-dc38-4551-9f8b-129db30504c5@spacex-launch-alerts
-DTSTAMP:20261210T060231Z
-LAST-MODIFIED:20261210T060231Z
-SEQUENCE:219045751
+DTSTAMP:20261211T001150Z
+LAST-MODIFIED:20261211T001150Z
+SEQUENCE:219111110
 SUMMARY:🚀 Falcon 9 · USSF-321
-DTSTART:20261213T002000Z
-DTEND:20261213T042000Z
+DTSTART:20261214T001100Z
+DTEND:20261214T041100Z
 LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
-DESCRIPTION:Status: Go for Launch\nWindow: Sun\, 13 Dec 2026 00:20:00 UTC 
- – Sun\, 13 Dec 2026 04:20:00 UTC\nOrbit: Polar Orbit\nPad: Space Launch 
- Complex 4E\, Vandenberg SFB\, CA\, USA\n\n▶ Watch live: https://x.com/i/
- broadcasts/2OdEeKlkKOygBk\n\nA classified mission for the United States Sp
- ace Force\, possibly with a batch of Starshield satellites for the SB-AMTI
-  program.\n\nThe Space Based Airborne Target Indicator Program (SB-AMTI) a
- ims to enhance the Space Force’s capabilities to the Joint Force through
-  the establishment of a persistent\, global capability to sense and track 
- airborne targets from space\, complementing military airborne platforms th
- at have increasing difficulties to track moving targets as adversaries dev
- elop increasingly sophisticated anti-access/area-denial (A2/AD) systems. T
- hese Low Earth orbit satellites will satisfy the requirement for a layered
- \, highly resilient tracking architecture.\n\nCountdown & updates: https:/
- /benjaminowens612.github.io/spacex-launch-alerts/#204d06d4-dc38-4551-9f8b-
- 129db30504c5
-URL:https://x.com/i/broadcasts/2OdEeKlkKOygBk
+DESCRIPTION:Status: Go for Launch\nWindow: Mon\, 14 Dec 2026 00:11:00 UTC 
+ – Mon\, 14 Dec 2026 04:11:00 UTC\nOrbit: Polar Orbit\nPad: Space Launch 
+ Complex 4E\, Vandenberg SFB\, CA\, USA\n\n▶ Watch live: https://www.yout
+ ube.com/watch?v=UBjU6bTe1iw\n\nA classified mission for the United States 
+ Space Force\, possibly with a batch of Starshield satellites for the SB-AM
+ TI program.\n\nThe Space Based Airborne Target Indicator Program (SB-AMTI)
+  aims to enhance the Space Force’s capabilities to the Joint Force throu
+ gh the establishment of a persistent\, global capability to sense and trac
+ k airborne targets from space\, complementing military airborne platforms 
+ that have increasing difficulties to track moving targets as adversaries d
+ evelop increasingly sophisticated anti-access/area-denial (A2/AD) systems.
+  These Low Earth orbit satellites will satisfy the requirement for a layer
+ ed\, highly resilient tracking architecture.\n\nCountdown & updates: https
+ ://benjaminowens612.github.io/spacex-launch-alerts/#204d06d4-dc38-4551-9f8
+ b-129db30504c5
+URL:https://www.youtube.com/watch?v=UBjU6bTe1iw
 CATEGORIES:other
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
