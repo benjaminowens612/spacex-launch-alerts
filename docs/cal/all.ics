@@ -10,38 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
 URL:https://benjaminowens612.github.io/spacex-launch-alerts/
 BEGIN:VEVENT
-UID:8bf5f61e-a7e1-41e6-aede-7b87e4beebab@spacex-launch-alerts
-DTSTAMP:20261205T024827Z
-LAST-MODIFIED:20261205T024827Z
-SEQUENCE:218602107
-SUMMARY:✅ Falcon 9 · CHORUS
-DTSTART:20261204T125500Z
-DTEND:20261204T132400Z
-LOCATION:Space Launch Complex 40\, Cape Canaveral SFS\, FL\, USA
-DESCRIPTION:Status: Launch Successful\nWindow: Fri\, 04 Dec 2026 12:55:00 U
- TC – Fri\, 04 Dec 2026 13:24:00 UTC\nWeather: 85% GO\nOrbit: Low Earth O
- rbit\nPad: Space Launch Complex 40\, Cape Canaveral SFS\, FL\, USA\n\n▶ 
- Watch live: https://www.youtube.com/watch?v=jH1r8hpNY78\n\nCHORUS is MDA's
-  next generation Earth observation constellation\, consisting of 2 radar s
- atellites (C-band SAR and X-band SAR)\, in a 53.5 degree 600 km altitude L
- EO\, with the X-band trailing the C-band by 60 minutes. A collaborative mu
- lti-sensor constellation\, CHORUS will bring together diverse and unique i
- magery and data sources and provide a new level of near real-time insight 
- and innovative Earth observation services. Operating in a unique mid-incli
- nation orbit\, CHORUS will be able to image day or night\, regardless of w
- eather conditions\, with daily access of up to 95% of the coverage area. F
- rom an industry-leading 700km-wide imaging swath down to sub-metre high re
- solution\, CHORUS will provide the most extensive and unrivaled Earth obse
- rvation radar imaging capacity available on the market in a single mission
- .\n\nAlso on board this mission are 2 satellites from ICEYE and PECCY.\n\n
- Countdown & updates: https://benjaminowens612.github.io/spacex-launch-aler
- ts/#8bf5f61e-a7e1-41e6-aede-7b87e4beebab
-URL:https://www.youtube.com/watch?v=jH1r8hpNY78
-CATEGORIES:other
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:5591cfa3-6336-41ab-a37a-7c57aa28ab5f@spacex-launch-alerts
 DTSTAMP:20261206T003920Z
 LAST-MODIFIED:20261206T003920Z
@@ -89,41 +57,31 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:8fca9e92-5fe8-405e-8713-a4c9ccff9c95@spacex-launch-alerts
-DTSTAMP:20261210T145223Z
-LAST-MODIFIED:20261210T145223Z
-SEQUENCE:219077543
-SUMMARY:🚀 Falcon 9 · NROL-53
+DTSTAMP:20261211T154141Z
+LAST-MODIFIED:20261211T154141Z
+SEQUENCE:219166901
+SUMMARY:✅ Falcon 9 · NROL-53
 DTSTART:20261211T140000Z
 DTEND:20261211T152000Z
 LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
-DESCRIPTION:Status: Go for Launch\nWindow: Fri\, 11 Dec 2026 14:00:00 UTC 
- – Fri\, 11 Dec 2026 15:20:00 UTC\nOrbit: Unknown\nPad: Space Launch Comp
- lex 4E\, Vandenberg SFB\, CA\, USA\n\n▶ Watch live: https://www.youtube.
- com/watch?v=M0POdCgWevQ\n\nClassified payload for the National Reconnaissa
- nce Office. It is suspected to be a next-generation radar imaging satellit
- e based on the launch azimuth that shows it being launched to a retrograde
-  orbit.\n\nCountdown & updates: https://benjaminowens612.github.io/spacex-
- launch-alerts/#8fca9e92-5fe8-405e-8713-a4c9ccff9c95
-URL:https://www.youtube.com/watch?v=M0POdCgWevQ
+DESCRIPTION:Status: Launch Successful\nWindow: Fri\, 11 Dec 2026 14:00:00 U
+ TC – Fri\, 11 Dec 2026 15:20:00 UTC\nOrbit: Unknown\nPad: Space Launch C
+ omplex 4E\, Vandenberg SFB\, CA\, USA\n\n▶ Watch live: https://www.youtu
+ be.com/watch?v=wTJnX7n0Vss\n\nClassified payload for the National Reconnai
+ ssance Office. It is suspected to be a next-generation radar imaging satel
+ lite based on the launch azimuth that shows it being launched to a retrogr
+ ade orbit.\n\nCountdown & updates: https://benjaminowens612.github.io/spac
+ ex-launch-alerts/#8fca9e92-5fe8-405e-8713-a4c9ccff9c95
+URL:https://www.youtube.com/watch?v=wTJnX7n0Vss
 CATEGORIES:other
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:T-1h: Falcon 9 · NROL-53
-TRIGGER:-PT60M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:T-10m: Falcon 9 · NROL-53
-TRIGGER:-PT10M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:204d06d4-dc38-4551-9f8b-129db30504c5@spacex-launch-alerts
-DTSTAMP:20261211T001150Z
-LAST-MODIFIED:20261211T001150Z
-SEQUENCE:219111110
+DTSTAMP:20261211T074719Z
+LAST-MODIFIED:20261211T074719Z
+SEQUENCE:219138439
 SUMMARY:🚀 Falcon 9 · USSF-321
 DTSTART:20261214T001100Z
 DTEND:20261214T041100Z
@@ -267,24 +225,34 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:935c53f8-218c-425f-9644-6d083e9aa2fc@spacex-launch-alerts
-DTSTAMP:20261210T150512Z
-LAST-MODIFIED:20261210T150512Z
-SEQUENCE:219078312
-SUMMARY:🚀 [TBD] Falcon 9 · Starlink Group 15-19
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
+DTSTAMP:20261211T022741Z
+LAST-MODIFIED:20261211T022741Z
+SEQUENCE:219119261
+SUMMARY:🚀 Falcon 9 · Starlink Group 15-19
+DTSTART:20261222T201600Z
+DTEND:20261223T001600Z
 LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
-DESCRIPTION:Status: To Be Determined\nTime precision: Day (exact time not y
- et announced)\nOrbit: Low Earth Orbit\nPad: Space Launch Complex 4E\, Vand
- enberg SFB\, CA\, USA\n\n▶ Watch live: https://x.com/i/broadcasts/2LPlga
- VYRjNkQa\n\nA batch of 27 satellites for the Starlink mega-constellation -
-  SpaceX's project for space-based Internet communication system.\n\nCountd
- own & updates: https://benjaminowens612.github.io/spacex-launch-alerts/#93
- 5c53f8-218c-425f-9644-6d083e9aa2fc
+DESCRIPTION:Status: Go for Launch\nWindow: Tue\, 22 Dec 2026 20:16:00 UTC 
+ – Wed\, 23 Dec 2026 00:16:00 UTC\nOrbit: Low Earth Orbit\nPad: Space Lau
+ nch Complex 4E\, Vandenberg SFB\, CA\, USA\n\n▶ Watch live: https://x.co
+ m/i/broadcasts/2LPlgaVYRjNkQa\n\nA batch of 27 satellites for the Starlink
+  mega-constellation - SpaceX's project for space-based Internet communicat
+ ion system.\n\nCountdown & updates: https://benjaminowens612.github.io/spa
+ cex-launch-alerts/#935c53f8-218c-425f-9644-6d083e9aa2fc
 URL:https://x.com/i/broadcasts/2LPlgaVYRjNkQa
 CATEGORIES:starlink
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:T-1h: Falcon 9 · Starlink Group 15-19
+TRIGGER:-PT60M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:T-10m: Falcon 9 · Starlink Group 15-19
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f3a1a032-5cca-4733-9ca8-04a5a1dba222@spacex-launch-alerts

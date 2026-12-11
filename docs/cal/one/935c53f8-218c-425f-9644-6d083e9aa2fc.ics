@@ -6,23 +6,33 @@ METHOD:PUBLISH
 URL:https://benjaminowens612.github.io/spacex-launch-alerts/
 BEGIN:VEVENT
 UID:935c53f8-218c-425f-9644-6d083e9aa2fc@spacex-launch-alerts
-DTSTAMP:20261210T150512Z
-LAST-MODIFIED:20261210T150512Z
-SEQUENCE:219078312
-SUMMARY:🚀 [TBD] Falcon 9 · Starlink Group 15-19
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
+DTSTAMP:20261211T022741Z
+LAST-MODIFIED:20261211T022741Z
+SEQUENCE:219119261
+SUMMARY:🚀 Falcon 9 · Starlink Group 15-19
+DTSTART:20261222T201600Z
+DTEND:20261223T001600Z
 LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
-DESCRIPTION:Status: To Be Determined\nTime precision: Day (exact time not y
- et announced)\nOrbit: Low Earth Orbit\nPad: Space Launch Complex 4E\, Vand
- enberg SFB\, CA\, USA\n\n▶ Watch live: https://x.com/i/broadcasts/2LPlga
- VYRjNkQa\n\nA batch of 27 satellites for the Starlink mega-constellation -
-  SpaceX's project for space-based Internet communication system.\n\nCountd
- own & updates: https://benjaminowens612.github.io/spacex-launch-alerts/#93
- 5c53f8-218c-425f-9644-6d083e9aa2fc
+DESCRIPTION:Status: Go for Launch\nWindow: Tue\, 22 Dec 2026 20:16:00 UTC 
+ – Wed\, 23 Dec 2026 00:16:00 UTC\nOrbit: Low Earth Orbit\nPad: Space Lau
+ nch Complex 4E\, Vandenberg SFB\, CA\, USA\n\n▶ Watch live: https://x.co
+ m/i/broadcasts/2LPlgaVYRjNkQa\n\nA batch of 27 satellites for the Starlink
+  mega-constellation - SpaceX's project for space-based Internet communicat
+ ion system.\n\nCountdown & updates: https://benjaminowens612.github.io/spa
+ cex-launch-alerts/#935c53f8-218c-425f-9644-6d083e9aa2fc
 URL:https://x.com/i/broadcasts/2LPlgaVYRjNkQa
 CATEGORIES:starlink
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:T-1h: Falcon 9 · Starlink Group 15-19
+TRIGGER:-PT60M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:T-10m: Falcon 9 · Starlink Group 15-19
+TRIGGER:-PT10M
+END:VALARM
 END:VEVENT
 END:VCALENDAR
