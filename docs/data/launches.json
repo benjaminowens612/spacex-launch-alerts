@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T17:59:33.912Z",
+ "generatedAt": "2026-12-12T09:25:20.819Z",
  "siteUrl": "https://benjaminowens612.github.io/spacex-launch-alerts/",
  "categories": [
   {
@@ -159,7 +159,7 @@
    "webcastLive": false,
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-   "updated": "2026-12-11T15:41:41Z"
+   "updated": "2026-12-12T00:00:45Z"
   },
   {
    "id": "204d06d4-dc38-4551-9f8b-129db30504c5",
@@ -192,18 +192,18 @@
    "webcastLive": false,
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20260816171423.jpeg",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20260816171423.jpg",
-   "updated": "2026-12-11T07:47:19Z"
+   "updated": "2026-12-11T23:41:20Z"
   },
   {
    "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
-   "name": "Falcon 9 Block 5 | USSF-xxx (\"R-8\")",
-   "mission": "USSF-xxx (\"R-8\")",
+   "name": "Falcon 9 Block 5 | USSF-491",
+   "mission": "USSF-491",
    "vehicle": "Falcon 9",
    "categories": [
     "other"
    ],
-   "status": "TBC",
-   "statusName": "To Be Confirmed",
+   "status": "Go",
+   "statusName": "Go for Launch",
    "net": "2026-12-17T02:21:00Z",
    "precision": "exact",
    "precisionName": "Minute",
@@ -219,13 +219,13 @@
     "type": "ASDS"
    },
    "orbit": "Low Earth Orbit",
-   "description": "Note: USSF official designation is TBD.\r\n\r\nA classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works alongside the Space Development Agency’s (SDA) Transport Layer and will be responsible for high throughput, low latency data backhaul. Together, these systems will form a unified and open architecture to provide critical data transport for current and future Department of War missions.",
+   "description": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works alongside the Space Development Agency’s (SDA) Transport Layer and will be responsible for high throughput, low latency data backhaul. Together, these systems will form a unified and open architecture to provide critical data transport for current and future Department of War missions.",
    "probability": null,
-   "webcast": null,
+   "webcast": "https://x.com/i/broadcasts/2lgXAnpmAebLqr",
    "webcastLive": false,
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20260816171423.jpeg",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20260816171423.jpg",
-   "updated": "2026-12-10T22:32:10Z"
+   "updated": "2026-12-12T05:23:28Z"
   },
   {
    "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
@@ -717,6 +717,36 @@
    "updated": "2026-12-07T06:01:51Z"
   },
   {
+   "id": "edede59d-b2c5-4596-8f5a-78230d7aca4b",
+   "name": "Starship | Starlink Group 30-1 (Starship Flight 17)",
+   "mission": "Starlink Group 30-1 (Starship Flight 17)",
+   "vehicle": "Starship",
+   "categories": [
+    "starlink",
+    "starship"
+   ],
+   "status": "TBD",
+   "statusName": "To Be Determined",
+   "net": "2027-01-31T00:00:00Z",
+   "precision": "vague",
+   "precisionName": "Month",
+   "windowStart": "2027-01-31T00:00:00Z",
+   "windowEnd": "2027-01-31T00:00:00Z",
+   "pad": "Launch Complex 39A Starship Pad",
+   "padShort": "Launch Complex 39A Starship Pad",
+   "location": "Kennedy Space Center, FL, USA",
+   "site": "Kennedy Space Center",
+   "landing": null,
+   "orbit": "Low Earth Orbit",
+   "description": "17th test flight of the two-stage Starship launch vehicle and 6th flight of Starship V3. 4th Starship flight to deploy Starlink satellites (Starlink Group 30-1) into Low Earth Orbit. Currently planned to be the first ever Starship launch from Cape Canaveral, Florida.",
+   "probability": null,
+   "webcast": null,
+   "webcastLive": false,
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_42_dur_image_thumbnail_20261118092531.jpeg",
+   "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_42_dur_image_20261118092530.jpeg",
+   "updated": "2026-12-11T18:31:06Z"
+  },
+  {
    "id": "3624047e-9891-420b-820f-7db4a7570383",
    "name": "Falcon 9 Block 5 | SDA Tranche 2 Transport Layer G",
    "mission": "SDA Tranche 2 Transport Layer G",
@@ -1013,36 +1043,6 @@
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
    "updated": "2026-08-20T20:12:53Z"
-  },
-  {
-   "id": "edede59d-b2c5-4596-8f5a-78230d7aca4b",
-   "name": "Starship | Starlink Group 30-1 (Starship Flight 17)",
-   "mission": "Starlink Group 30-1 (Starship Flight 17)",
-   "vehicle": "Starship",
-   "categories": [
-    "starlink",
-    "starship"
-   ],
-   "status": "TBD",
-   "statusName": "To Be Determined",
-   "net": "2027-03-31T00:00:00Z",
-   "precision": "vague",
-   "precisionName": "Quarter 1",
-   "windowStart": "2027-03-31T00:00:00Z",
-   "windowEnd": "2027-03-31T00:00:00Z",
-   "pad": "Launch Complex 39A Starship Pad",
-   "padShort": "Launch Complex 39A Starship Pad",
-   "location": "Kennedy Space Center, FL, USA",
-   "site": "Kennedy Space Center",
-   "landing": null,
-   "orbit": "Low Earth Orbit",
-   "description": "17th test flight of the two-stage Starship launch vehicle and 6th flight of Starship V3. 4th Starship flight to deploy Starlink satellites (Starlink Group 30-1) into Low Earth Orbit. Currently planned to be the first ever Starship launch from Cape Canaveral, Florida.",
-   "probability": null,
-   "webcast": null,
-   "webcastLive": false,
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_42_dur_image_thumbnail_20261118092531.jpeg",
-   "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_42_dur_image_20261118092530.jpeg",
-   "updated": "2026-12-06T23:17:33Z"
   },
   {
    "id": "d89815f1-7cc8-4dad-b3c4-5db80a9f4c01",
