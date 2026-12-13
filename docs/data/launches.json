@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T09:25:20.819Z",
+ "generatedAt": "2026-12-13T01:30:29.446Z",
  "siteUrl": "https://benjaminowens612.github.io/spacex-launch-alerts/",
  "categories": [
   {
@@ -62,39 +62,6 @@
   }
  ],
  "launches": [
-  {
-   "id": "5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
-   "name": "Falcon 9 Block 5 | NROL-132",
-   "mission": "NROL-132",
-   "vehicle": "Falcon 9",
-   "categories": [
-    "other"
-   ],
-   "status": "Success",
-   "statusName": "Launch Successful",
-   "net": "2026-12-05T21:00:00Z",
-   "precision": "exact",
-   "precisionName": "Minute",
-   "windowStart": "2026-12-05T19:48:00Z",
-   "windowEnd": "2026-12-05T23:48:00Z",
-   "pad": "Space Launch Complex 4E",
-   "padShort": "SLC-4E",
-   "location": "Vandenberg SFB, CA, USA",
-   "site": "Vandenberg",
-   "landing": {
-    "label": "OCISLY",
-    "name": "Of Course I Still Love You",
-    "type": "ASDS"
-   },
-   "orbit": "Low Earth Orbit",
-   "description": "Sixteenth batch of satellites for a reconnaissance satellite constellation built by SpaceX and Northrop Grumman for the National Reconnaissance Office to provide imaging and other reconnaissance capabilities.",
-   "probability": null,
-   "webcast": "https://www.youtube.com/watch?v=z-838WHey7A",
-   "webcastLive": false,
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_on_slc_image_thumbnail_20261205204359.jpeg",
-   "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_on_slc_image_20261205204358.jpg",
-   "updated": "2026-12-06T00:39:20Z"
-  },
   {
    "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
    "name": "Falcon 9 Block 5 | OneWeb 21",
@@ -192,7 +159,7 @@
    "webcastLive": false,
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20260816171423.jpeg",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20260816171423.jpg",
-   "updated": "2026-12-11T23:41:20Z"
+   "updated": "2026-12-12T12:29:22Z"
   },
   {
    "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
@@ -225,7 +192,7 @@
    "webcastLive": false,
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20260816171423.jpeg",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20260816171423.jpg",
-   "updated": "2026-12-12T05:23:28Z"
+   "updated": "2026-12-12T12:29:23Z"
   },
   {
    "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
@@ -258,7 +225,7 @@
    "webcastLive": false,
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-   "updated": "2026-12-10T14:52:24Z"
+   "updated": "2026-12-12T12:29:25Z"
   },
   {
    "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
@@ -324,7 +291,7 @@
    "webcastLive": false,
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192320.png",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png",
-   "updated": "2026-12-11T02:27:41Z"
+   "updated": "2026-12-12T12:29:26Z"
   },
   {
    "id": "e61d353c-db55-4a57-8184-0fab187231e6",
@@ -1922,6 +1889,35 @@
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
    "updated": "2025-08-07T12:00:33Z"
+  },
+  {
+   "id": "387aadc6-68ca-4090-9be7-d57603ad7c79",
+   "name": "Falcon 9 Block 5 | Blue Ghost Lunar Lander Mission 2",
+   "mission": "Blue Ghost Lunar Lander Mission 2",
+   "vehicle": "Falcon 9",
+   "categories": [
+    "other"
+   ],
+   "status": "TBD",
+   "statusName": "To Be Determined",
+   "net": "2027-12-31T00:00:00Z",
+   "precision": "vague",
+   "precisionName": "Year",
+   "windowStart": "2027-12-31T00:00:00Z",
+   "windowEnd": "2027-12-31T00:00:00Z",
+   "pad": "Unknown Pad",
+   "padShort": null,
+   "location": "Cape Canaveral SFS, FL, USA",
+   "site": "Cape Canaveral",
+   "landing": null,
+   "orbit": "Lunar Orbit",
+   "description": "2nd lunar lander developed by Firefly Aerospace. The Blue Ghost lander will be of a new two-stage version utilizing an Elytra Dark transfer vehicle to place it and the European Space Agency's Lunar Pathfinder experimental communication satellite into Lunar orbit.\r\n\r\nThe lander will land on the far side of the Moon with 2 NASA payloads:\r\n\r\n* Lunar Surface Electromagnetics Experiment (LuSEE-Night)\r\n* User Terminal (UT)",
+   "probability": null,
+   "webcast": null,
+   "webcastLive": false,
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
+   "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
+   "updated": "2026-08-15T05:16:27Z"
   }
  ]
 }
