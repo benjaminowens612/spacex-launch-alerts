@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T05:36:01.381Z",
+ "generatedAt": "2026-12-14T23:22:30.662Z",
  "siteUrl": "https://benjaminowens612.github.io/spacex-launch-alerts/",
  "categories": [
   {
@@ -28,13 +28,13 @@
    "id": "all",
    "name": "SpaceX Launches",
    "description": "Every SpaceX launch",
-   "count": 62
+   "count": 61
   },
   {
    "id": "no-starlink",
    "name": "SpaceX (no Starlink)",
    "description": "Everything except routine Starlink missions",
-   "count": 60
+   "count": 59
   },
   {
    "id": "notable",
@@ -62,39 +62,6 @@
   }
  ],
  "launches": [
-  {
-   "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
-   "name": "Falcon 9 Block 5 | OneWeb 21",
-   "mission": "OneWeb 21",
-   "vehicle": "Falcon 9",
-   "categories": [
-    "other"
-   ],
-   "status": "Success",
-   "statusName": "Launch Successful",
-   "net": "2026-12-07T15:50:00Z",
-   "precision": "exact",
-   "precisionName": "Minute",
-   "windowStart": "2026-12-07T15:50:00Z",
-   "windowEnd": "2026-12-07T15:50:00Z",
-   "pad": "Space Launch Complex 4E",
-   "padShort": "SLC-4E",
-   "location": "Vandenberg SFB, CA, USA",
-   "site": "Vandenberg",
-   "landing": {
-    "label": "LZ-4",
-    "name": "Landing Zone 4",
-    "type": "RTLS"
-   },
-   "orbit": "Polar Orbit",
-   "description": "A batch of 32 satellites for the OneWeb satellite constellation, which is intended to provide global Internet broadband service for individual consumers. The constellation is planned to have around 648 microsatellites (of which 60 are spares), around 150 kg each, operating in Ku-band from low Earth orbit.",
-   "probability": null,
-   "webcast": "https://www.youtube.com/watch?v=-vXedsRcBMI",
-   "webcastLive": false,
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20241020164114.jpeg",
-   "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20241020164113.jpeg",
-   "updated": "2026-12-08T02:30:14Z"
-  },
   {
    "id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
    "name": "Falcon 9 Block 5 | NROL-53",
@@ -159,7 +126,7 @@
    "webcastLive": false,
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20260816171423.jpeg",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20260816171423.jpg",
-   "updated": "2026-12-14T05:14:29Z"
+   "updated": "2026-12-14T22:32:12Z"
   },
   {
    "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
@@ -261,6 +228,40 @@
    "updated": "2026-12-13T22:29:21Z"
   },
   {
+   "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
+   "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
+   "mission": "Starlink Group 31-3 (Starship Flight 16)",
+   "vehicle": "Starship",
+   "categories": [
+    "starlink",
+    "starship"
+   ],
+   "status": "TBC",
+   "statusName": "To Be Confirmed",
+   "net": "2026-12-20T21:00:00Z",
+   "precision": "exact",
+   "precisionName": "Minute",
+   "windowStart": "2026-12-20T21:00:00Z",
+   "windowEnd": "2026-12-20T22:15:00Z",
+   "pad": "Orbital Launch Pad 2",
+   "padShort": "OLP 2",
+   "location": "SpaceX Starbase, TX, USA",
+   "site": "Starbase",
+   "landing": {
+    "label": "OLM-B",
+    "name": "Orbital Launch Mount B",
+    "type": "RTLS"
+   },
+   "orbit": "Low Earth Orbit",
+   "description": "16th test flight of the two-stage Starship launch vehicle and 5th flight of Starship V3. 3rd Starship flight to deploy Starlink satellites (Starlink Group 31-3) into Low Earth Orbit. Both the booster and the ship are planned to be returned to their launch site at Pad 2 of Starbase by catching.\r\n\r\nThe ship is expected to fly at an altitude approximately 275 km above Earth and complete approximately 14 orbits around the planet for more than 22 hours, with the ship expected to attempt returning back to Starbase, Texas on its launch pad by pad arms catching.\r\n\r\nThe booster’s primary objective on Flight 16 will be executing a successful launch, ascent, stage separation, boostback burn, and return to the launch site for catch. This will potentially become the 1st ever orbital launch vehicle to fully recover all hardware stages.\r\n\r\nStarship will deliver 24 Starlink V3 satellites to orbit, which aim to greatly expand the network's capacity and user speeds. Each Starlink V3 satellite will add 1 Tbps of capacity to the constellation. 3 of the satellites have been modified with a suite of cameras to scan Starship’s heatshield and transmit imagery down to operators.",
+   "probability": null,
+   "webcast": null,
+   "webcastLive": false,
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_42_dur_image_thumbnail_20261118092531.jpeg",
+   "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_42_dur_image_20261118092530.jpeg",
+   "updated": "2026-12-14T19:23:08Z"
+  },
+  {
    "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
    "name": "Falcon 9 Block 5 | Starlink Group 15-19",
    "mission": "Starlink Group 15-19",
@@ -325,36 +326,6 @@
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
    "updated": "2026-11-05T18:03:47Z"
-  },
-  {
-   "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
-   "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
-   "mission": "Starlink Group 31-3 (Starship Flight 16)",
-   "vehicle": "Starship",
-   "categories": [
-    "starlink",
-    "starship"
-   ],
-   "status": "TBD",
-   "statusName": "To Be Determined",
-   "net": "2026-12-31T00:00:00Z",
-   "precision": "vague",
-   "precisionName": "Month",
-   "windowStart": "2026-12-31T00:00:00Z",
-   "windowEnd": "2026-12-31T00:00:00Z",
-   "pad": "Orbital Launch Pad 2",
-   "padShort": "OLP 2",
-   "location": "SpaceX Starbase, TX, USA",
-   "site": "Starbase",
-   "landing": null,
-   "orbit": "Low Earth Orbit",
-   "description": "16th test flight of the two-stage Starship launch vehicle and 5th flight of Starship V3. 3rd Starship flight to deploy Starlink satellites (Starlink Group 31-3) into Low Earth Orbit.",
-   "probability": null,
-   "webcast": null,
-   "webcastLive": false,
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_42_dur_image_thumbnail_20261118092531.jpeg",
-   "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_42_dur_image_20261118092530.jpeg",
-   "updated": "2026-12-03T20:17:55Z"
   },
   {
    "id": "2d0472b9-463d-49c8-afb1-7925e49a3368",
