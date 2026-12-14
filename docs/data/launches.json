@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T14:58:54.310Z",
+ "generatedAt": "2026-12-14T05:36:01.381Z",
  "siteUrl": "https://benjaminowens612.github.io/spacex-launch-alerts/",
  "categories": [
   {
@@ -136,8 +136,8 @@
    "categories": [
     "other"
    ],
-   "status": "Go",
-   "statusName": "Go for Launch",
+   "status": "Success",
+   "statusName": "Launch Successful",
    "net": "2026-12-14T02:10:58Z",
    "precision": "exact",
    "precisionName": "Second",
@@ -155,11 +155,11 @@
    "orbit": "Polar Orbit",
    "description": "A classified mission for the United States Space Force, possibly with a batch of Starshield satellites for the SB-AMTI program.\r\n\r\nThe Space Based Airborne Target Indicator Program (SB-AMTI) aims to enhance the Space Force’s capabilities to the Joint Force through the establishment of a persistent, global capability to sense and track airborne targets from space, complementing military airborne platforms that have increasing difficulties to track moving targets as adversaries develop increasingly sophisticated anti-access/area-denial (A2/AD) systems. These Low Earth orbit satellites will satisfy the requirement for a layered, highly resilient tracking architecture.",
    "probability": null,
-   "webcast": "https://www.youtube.com/watch?v=UBjU6bTe1iw",
+   "webcast": "https://www.youtube.com/watch?v=XZOgRpGg8hc",
    "webcastLive": false,
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20260816171423.jpeg",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20260816171423.jpg",
-   "updated": "2026-12-13T12:32:30Z"
+   "updated": "2026-12-14T05:14:29Z"
   },
   {
    "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
@@ -188,11 +188,11 @@
    "orbit": "Low Earth Orbit",
    "description": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works alongside the Space Development Agency’s (SDA) Transport Layer and will be responsible for high throughput, low latency data backhaul. Together, these systems will form a unified and open architecture to provide critical data transport for current and future Department of War missions.",
    "probability": null,
-   "webcast": "https://x.com/i/broadcasts/2lgXAnpmAebLqr",
+   "webcast": "https://www.youtube.com/watch?v=-ViTRYm3coQ",
    "webcastLive": false,
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20260816171423.jpeg",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20260816171423.jpg",
-   "updated": "2026-12-12T12:29:23Z"
+   "updated": "2026-12-13T22:28:44Z"
   },
   {
    "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
@@ -221,11 +221,11 @@
    "orbit": "Low Earth Orbit",
    "description": "Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit designed to offer broadband internet access managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276 satellites. The satellites are projected to be placed in 98 orbital planes in three orbital layers, one at 590 km, 610 km and 630 km altitude.\r\n\r\nThis launch will carry 24 satellites to orbit.",
    "probability": null,
-   "webcast": "https://x.com/i/broadcasts/2LPQLRpKyvnjvj",
+   "webcast": "https://www.youtube.com/watch?v=XjiPXy16CPo",
    "webcastLive": false,
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-   "updated": "2026-12-12T12:29:25Z"
+   "updated": "2026-12-13T22:29:04Z"
   },
   {
    "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
@@ -254,11 +254,11 @@
    "orbit": "Low Earth Orbit",
    "description": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
    "probability": null,
-   "webcast": "https://x.com/i/broadcasts/2dKrPqEaKJeVlP",
+   "webcast": "https://www.youtube.com/watch?v=z9uME3O2xHk",
    "webcastLive": false,
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192320.png",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png",
-   "updated": "2026-12-10T15:05:12Z"
+   "updated": "2026-12-13T22:29:21Z"
   },
   {
    "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
@@ -287,11 +287,11 @@
    "orbit": "Low Earth Orbit",
    "description": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
    "probability": null,
-   "webcast": "https://x.com/i/broadcasts/2LPlgaVYRjNkQa",
+   "webcast": "https://www.youtube.com/watch?v=sS0NXLyR0k4",
    "webcastLive": false,
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192320.png",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png",
-   "updated": "2026-12-12T12:29:26Z"
+   "updated": "2026-12-13T22:29:37Z"
   },
   {
    "id": "e61d353c-db55-4a57-8184-0fab187231e6",
