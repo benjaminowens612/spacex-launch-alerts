@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T23:22:30.662Z",
+ "generatedAt": "2026-12-15T17:00:04.043Z",
  "siteUrl": "https://benjaminowens612.github.io/spacex-launch-alerts/",
  "categories": [
   {
@@ -28,13 +28,13 @@
    "id": "all",
    "name": "SpaceX Launches",
    "description": "Every SpaceX launch",
-   "count": 61
+   "count": 62
   },
   {
    "id": "no-starlink",
    "name": "SpaceX (no Starlink)",
    "description": "Everything except routine Starlink missions",
-   "count": 59
+   "count": 60
   },
   {
    "id": "notable",
@@ -1889,6 +1889,35 @@
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
    "updated": "2026-08-15T05:16:27Z"
+  },
+  {
+   "id": "c42d6d44-8130-4f38-8ff5-f32e2f566711",
+   "name": "Falcon 9 Block 5 | Chinggis Sat",
+   "mission": "Chinggis Sat",
+   "vehicle": "Falcon 9",
+   "categories": [
+    "other"
+   ],
+   "status": "TBD",
+   "statusName": "To Be Determined",
+   "net": "2027-12-31T00:00:00Z",
+   "precision": "vague",
+   "precisionName": "Year",
+   "windowStart": "2027-12-31T00:00:00Z",
+   "windowEnd": "2027-12-31T00:00:00Z",
+   "pad": "Unknown Pad",
+   "padShort": null,
+   "location": "Cape Canaveral SFS, FL, USA",
+   "site": "Cape Canaveral",
+   "landing": null,
+   "orbit": "Geostationary Transfer Orbit",
+   "description": "Chinggis Sat is a Mongolian national geostationary orbit telecommunications satellite for the Mongolia Ministry of Digital Development and Communications. Thales Alenia Space will be responsible for construction of the high-performance Ku-Band satellite. Once launched, the satellite will make high-speed internet available throughout Mongolia, including to those in rural areas and under-served nomadic communities, enabling easier and wider access to services such as tele-medicine, e-learning, e-government services and supporting the growth of high value add sectors of the economy. It will be positioned at the 113.6° E orbital slot and will be based on the space-proven, cutting-edge SpaceBus 4000 satellite bus.",
+   "probability": null,
+   "webcast": null,
+   "webcastLive": false,
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
+   "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
+   "updated": "2025-12-07T17:54:42Z"
   }
  ]
 }
