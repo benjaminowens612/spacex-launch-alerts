@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T17:00:04.043Z",
+ "generatedAt": "2026-12-16T07:59:42.986Z",
  "siteUrl": "https://benjaminowens612.github.io/spacex-launch-alerts/",
  "categories": [
   {
@@ -236,8 +236,8 @@
     "starlink",
     "starship"
    ],
-   "status": "TBC",
-   "statusName": "To Be Confirmed",
+   "status": "Go",
+   "statusName": "Go for Launch",
    "net": "2026-12-20T21:00:00Z",
    "precision": "exact",
    "precisionName": "Minute",
@@ -259,7 +259,7 @@
    "webcastLive": false,
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_42_dur_image_thumbnail_20261118092531.jpeg",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_42_dur_image_20261118092530.jpeg",
-   "updated": "2026-12-14T19:23:08Z"
+   "updated": "2026-12-15T18:57:17Z"
   },
   {
    "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",

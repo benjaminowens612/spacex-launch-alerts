@@ -137,38 +137,38 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:82873f6f-dc68-46bd-a3cb-456a3871ed27@spacex-launch-alerts
-DTSTAMP:20261214T192308Z
-LAST-MODIFIED:20261214T192308Z
-SEQUENCE:219439388
-SUMMARY:🚀 [TBC] Starship · Starlink Group 31-3 (Starship Flight 16)
+DTSTAMP:20261215T185717Z
+LAST-MODIFIED:20261215T185717Z
+SEQUENCE:219524237
+SUMMARY:🚀 Starship · Starlink Group 31-3 (Starship Flight 16)
 DTSTART:20261220T210000Z
 DTEND:20261220T221500Z
 LOCATION:Orbital Launch Pad 2\, SpaceX Starbase\, TX\, USA
-DESCRIPTION:Status: To Be Confirmed\nWindow: Sun\, 20 Dec 2026 21:00:00 UTC
-  – Sun\, 20 Dec 2026 22:15:00 UTC\nOrbit: Low Earth Orbit\nPad: Orbital 
- Launch Pad 2\, SpaceX Starbase\, TX\, USA\n\n16th test flight of the two-s
- tage Starship launch vehicle and 5th flight of Starship V3. 3rd Starship f
- light to deploy Starlink satellites (Starlink Group 31-3) into Low Earth O
- rbit. Both the booster and the ship are planned to be returned to their la
- unch site at Pad 2 of Starbase by catching.\n\nThe ship is expected to fly
-  at an altitude approximately 275 km above Earth and complete approximatel
- y 14 orbits around the planet for more than 22 hours\, with the ship expec
- ted to attempt returning back to Starbase\, Texas on its launch pad by pad
-  arms catching.\n\nThe booster’s primary objective on Flight 16 will be 
- executing a successful launch\, ascent\, stage separation\, boostback burn
- \, and return to the launch site for catch. This will potentially become t
- he 1st ever orbital launch vehicle to fully recover all hardware stages.\n
- \nStarship will deliver 24 Starlink V3 satellites to orbit\, which aim to 
- greatly expand the network's capacity and user speeds. Each Starlink V3 sa
- tellite will add 1 Tbps of capacity to the constellation. 3 of the satelli
- tes have been modified with a suite of cameras to scan Starship’s heatsh
- ield and transmit imagery down to operators.\n\nCountdown & updates: https
- ://benjaminowens612.github.io/spacex-launch-alerts/#82873f6f-dc68-46bd-a3c
- b-456a3871ed27
+DESCRIPTION:Status: Go for Launch\nWindow: Sun\, 20 Dec 2026 21:00:00 UTC 
+ – Sun\, 20 Dec 2026 22:15:00 UTC\nOrbit: Low Earth Orbit\nPad: Orbital L
+ aunch Pad 2\, SpaceX Starbase\, TX\, USA\n\n16th test flight of the two-st
+ age Starship launch vehicle and 5th flight of Starship V3. 3rd Starship fl
+ ight to deploy Starlink satellites (Starlink Group 31-3) into Low Earth Or
+ bit. Both the booster and the ship are planned to be returned to their lau
+ nch site at Pad 2 of Starbase by catching.\n\nThe ship is expected to fly 
+ at an altitude approximately 275 km above Earth and complete approximately
+  14 orbits around the planet for more than 22 hours\, with the ship expect
+ ed to attempt returning back to Starbase\, Texas on its launch pad by pad 
+ arms catching.\n\nThe booster’s primary objective on Flight 16 will be e
+ xecuting a successful launch\, ascent\, stage separation\, boostback burn\
+ , and return to the launch site for catch. This will potentially become th
+ e 1st ever orbital launch vehicle to fully recover all hardware stages.\n\
+ nStarship will deliver 24 Starlink V3 satellites to orbit\, which aim to g
+ reatly expand the network's capacity and user speeds. Each Starlink V3 sat
+ ellite will add 1 Tbps of capacity to the constellation. 3 of the satellit
+ es have been modified with a suite of cameras to scan Starship’s heatshi
+ eld and transmit imagery down to operators.\n\nCountdown & updates: https:
+ //benjaminowens612.github.io/spacex-launch-alerts/#82873f6f-dc68-46bd-a3cb
+ -456a3871ed27
 URL:https://benjaminowens612.github.io/spacex-launch-alerts/#82873f6f-dc68-
  46bd-a3cb-456a3871ed27
 CATEGORIES:starlink,starship
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
