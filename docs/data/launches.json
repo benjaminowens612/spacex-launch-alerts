@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T07:59:42.986Z",
+ "generatedAt": "2026-12-16T18:52:17.201Z",
  "siteUrl": "https://benjaminowens612.github.io/spacex-launch-alerts/",
  "categories": [
   {
@@ -138,9 +138,9 @@
    ],
    "status": "Go",
    "statusName": "Go for Launch",
-   "net": "2026-12-17T02:21:00Z",
+   "net": "2026-12-17T02:25:37Z",
    "precision": "exact",
-   "precisionName": "Minute",
+   "precisionName": "Second",
    "windowStart": "2026-12-17T02:21:00Z",
    "windowEnd": "2026-12-17T06:21:00Z",
    "pad": "Space Launch Complex 4E",
@@ -159,7 +159,7 @@
    "webcastLive": false,
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20260816171423.jpeg",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20260816171423.jpg",
-   "updated": "2026-12-13T22:28:44Z"
+   "updated": "2026-12-16T17:13:13Z"
   },
   {
    "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
@@ -225,7 +225,7 @@
    "webcastLive": false,
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192320.png",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png",
-   "updated": "2026-12-13T22:29:21Z"
+   "updated": "2026-12-16T16:35:21Z"
   },
   {
    "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
