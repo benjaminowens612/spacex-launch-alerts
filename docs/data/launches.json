@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T18:52:17.201Z",
+ "generatedAt": "2026-12-17T00:41:05.833Z",
  "siteUrl": "https://benjaminowens612.github.io/spacex-launch-alerts/",
  "categories": [
   {
@@ -138,7 +138,7 @@
    ],
    "status": "Go",
    "statusName": "Go for Launch",
-   "net": "2026-12-17T02:25:37Z",
+   "net": "2026-12-17T04:16:56Z",
    "precision": "exact",
    "precisionName": "Second",
    "windowStart": "2026-12-17T02:21:00Z",
@@ -159,7 +159,7 @@
    "webcastLive": false,
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20260816171423.jpeg",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20260816171423.jpg",
-   "updated": "2026-12-16T17:13:13Z"
+   "updated": "2026-12-16T22:22:23Z"
   },
   {
    "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
@@ -192,7 +192,7 @@
    "webcastLive": false,
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-   "updated": "2026-12-13T22:29:04Z"
+   "updated": "2026-12-17T00:15:16Z"
   },
   {
    "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
@@ -255,11 +255,11 @@
    "orbit": "Low Earth Orbit",
    "description": "16th test flight of the two-stage Starship launch vehicle and 5th flight of Starship V3. 3rd Starship flight to deploy Starlink satellites (Starlink Group 31-3) into Low Earth Orbit. Both the booster and the ship are planned to be returned to their launch site at Pad 2 of Starbase by catching.\r\n\r\nThe ship is expected to fly at an altitude approximately 275 km above Earth and complete approximately 14 orbits around the planet for more than 22 hours, with the ship expected to attempt returning back to Starbase, Texas on its launch pad by pad arms catching.\r\n\r\nThe booster’s primary objective on Flight 16 will be executing a successful launch, ascent, stage separation, boostback burn, and return to the launch site for catch. This will potentially become the 1st ever orbital launch vehicle to fully recover all hardware stages.\r\n\r\nStarship will deliver 24 Starlink V3 satellites to orbit, which aim to greatly expand the network's capacity and user speeds. Each Starlink V3 satellite will add 1 Tbps of capacity to the constellation. 3 of the satellites have been modified with a suite of cameras to scan Starship’s heatshield and transmit imagery down to operators.",
    "probability": null,
-   "webcast": null,
+   "webcast": "https://www.youtube.com/watch?v=xf5Wf5uXIdI",
    "webcastLive": false,
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_42_dur_image_thumbnail_20261118092531.jpeg",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_42_dur_image_20261118092530.jpeg",
-   "updated": "2026-12-15T18:57:17Z"
+   "updated": "2026-12-17T00:17:08Z"
   },
   {
    "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
@@ -1717,6 +1717,35 @@
    "updated": "2026-05-27T15:50:10Z"
   },
   {
+   "id": "388a2d4d-7779-4967-a825-56e751cc5ced",
+   "name": "Falcon 9 Block 5 | MUSE (Multi-slit Solar Explorer)",
+   "mission": "MUSE (Multi-slit Solar Explorer)",
+   "vehicle": "Falcon 9",
+   "categories": [
+    "other"
+   ],
+   "status": "TBD",
+   "statusName": "To Be Determined",
+   "net": "2027-12-31T00:00:00Z",
+   "precision": "vague",
+   "precisionName": "Quarter 4",
+   "windowStart": "2027-12-31T00:00:00Z",
+   "windowEnd": "2027-12-31T00:00:00Z",
+   "pad": "Space Launch Complex 4E",
+   "padShort": "SLC-4E",
+   "location": "Vandenberg SFB, CA, USA",
+   "site": "Vandenberg",
+   "landing": null,
+   "orbit": "Sun-Synchronous Orbit",
+   "description": "NASA’s Multi-slit Solar Explorer (MUSE) mission will help scientists understand the forces driving the heating of the Sun’s corona and the eruptions in that outermost region that are at the foundation of space weather. The mission will offer deeper insight into the physics of the solar atmosphere by using a powerful instrument known as a multi-slit spectrometer to observe the Sun’s extreme ultraviolet radiation and obtain the highest resolution images ever captured of the solar transition region and the corona.\r\n\r\nThe mission will also provide complementary observations from heliophysics research such as the Extreme UltraViolet Spectroscopic Telescope and ground-based observatories and improve our understanding of the dynamics of the Sun, the Sun-Earth connection, and the constantly changing space environment.\r\n\r\nThe primary goal of the MUSE mission is to investigate the causes of coronal heating and instability, such as flares and coronal mass ejections, and gain insight into the basic plasma properties of the corona. MUSE will obtain high-resolution images of the evolution of solar flare ribbons in a field of view focused on a large, active region on the Sun. It will use breakthrough imaging spectroscopy techniques to observe radial motion and heating at ten times the current resolution – and 35 times faster – a key capability when trying to study the phenomena driving heating and eruption processes, which occur on time scales shorter than previous spectrographs could observe. Such data would enable advanced numerical solar modelling and help unpack long-standing questions about coronal heating and the foundation of space weather events that can send giant bursts of solar particles and energy toward Earth.",
+   "probability": null,
+   "webcast": null,
+   "webcastLive": false,
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
+   "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
+   "updated": "2026-12-16T19:32:17Z"
+  },
+  {
    "id": "f615ff6a-a077-4b89-bb9a-f07c2171b962",
    "name": "Falcon 9 Block 5 | Thor 8",
    "mission": "Thor 8",
@@ -1889,35 +1918,6 @@
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
    "updated": "2026-08-15T05:16:27Z"
-  },
-  {
-   "id": "c42d6d44-8130-4f38-8ff5-f32e2f566711",
-   "name": "Falcon 9 Block 5 | Chinggis Sat",
-   "mission": "Chinggis Sat",
-   "vehicle": "Falcon 9",
-   "categories": [
-    "other"
-   ],
-   "status": "TBD",
-   "statusName": "To Be Determined",
-   "net": "2027-12-31T00:00:00Z",
-   "precision": "vague",
-   "precisionName": "Year",
-   "windowStart": "2027-12-31T00:00:00Z",
-   "windowEnd": "2027-12-31T00:00:00Z",
-   "pad": "Unknown Pad",
-   "padShort": null,
-   "location": "Cape Canaveral SFS, FL, USA",
-   "site": "Cape Canaveral",
-   "landing": null,
-   "orbit": "Geostationary Transfer Orbit",
-   "description": "Chinggis Sat is a Mongolian national geostationary orbit telecommunications satellite for the Mongolia Ministry of Digital Development and Communications. Thales Alenia Space will be responsible for construction of the high-performance Ku-Band satellite. Once launched, the satellite will make high-speed internet available throughout Mongolia, including to those in rural areas and under-served nomadic communities, enabling easier and wider access to services such as tele-medicine, e-learning, e-government services and supporting the growth of high value add sectors of the economy. It will be positioned at the 113.6° E orbital slot and will be based on the space-proven, cutting-edge SpaceBus 4000 satellite bus.",
-   "probability": null,
-   "webcast": null,
-   "webcastLive": false,
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
-   "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-   "updated": "2025-12-07T17:54:42Z"
   }
  ]
 }
