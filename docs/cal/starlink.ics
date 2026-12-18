@@ -11,9 +11,9 @@ X-PUBLISHED-TTL:PT15M
 URL:https://benjaminowens612.github.io/spacex-launch-alerts/
 BEGIN:VEVENT
 UID:3cdb9dee-b5cb-406c-bbd1-06a219930fb7@spacex-launch-alerts
-DTSTAMP:20261218T123615Z
-LAST-MODIFIED:20261218T123615Z
-SEQUENCE:219760575
+DTSTAMP:20261218T165442Z
+LAST-MODIFIED:20261218T165442Z
+SEQUENCE:219776082
 SUMMARY:🚀 Falcon 9 · Starlink Group 15-21
 DTSTART:20261220T204500Z
 DTEND:20261221T004500Z
@@ -88,15 +88,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:935c53f8-218c-425f-9644-6d083e9aa2fc@spacex-launch-alerts
-DTSTAMP:20261213T222937Z
-LAST-MODIFIED:20261213T222937Z
-SEQUENCE:219364177
+DTSTAMP:20261218T182728Z
+LAST-MODIFIED:20261218T182728Z
+SEQUENCE:219781648
 SUMMARY:🚀 Falcon 9 · Starlink Group 15-19
-DTSTART:20261222T201600Z
-DTEND:20261223T001600Z
+DTSTART:20261223T200200Z
+DTEND:20261224T000200Z
 LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
-DESCRIPTION:Status: Go for Launch\nWindow: Tue\, 22 Dec 2026 20:16:00 UTC 
- – Wed\, 23 Dec 2026 00:16:00 UTC\nOrbit: Low Earth Orbit\nPad: Space Lau
+DESCRIPTION:Status: Go for Launch\nWindow: Wed\, 23 Dec 2026 20:02:00 UTC 
+ – Thu\, 24 Dec 2026 00:02:00 UTC\nOrbit: Low Earth Orbit\nPad: Space Lau
  nch Complex 4E\, Vandenberg SFB\, CA\, USA\n\n▶ Watch live: https://www.
  youtube.com/watch?v=sS0NXLyR0k4\n\nA batch of 27 satellites for the Starli
  nk mega-constellation - SpaceX's project for space-based Internet communic
