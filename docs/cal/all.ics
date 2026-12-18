@@ -127,15 +127,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3cdb9dee-b5cb-406c-bbd1-06a219930fb7@spacex-launch-alerts
-DTSTAMP:20261216T163521Z
-LAST-MODIFIED:20261216T163521Z
-SEQUENCE:219602121
+DTSTAMP:20261218T011225Z
+LAST-MODIFIED:20261218T011225Z
+SEQUENCE:219719545
 SUMMARY:🚀 Falcon 9 · Starlink Group 15-21
-DTSTART:20261219T163500Z
-DTEND:20261219T203500Z
+DTSTART:20261220T204500Z
+DTEND:20261221T004500Z
 LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
-DESCRIPTION:Status: Go for Launch\nWindow: Sat\, 19 Dec 2026 16:35:00 UTC 
- – Sat\, 19 Dec 2026 20:35:00 UTC\nOrbit: Low Earth Orbit\nPad: Space Lau
+DESCRIPTION:Status: Go for Launch\nWindow: Sun\, 20 Dec 2026 20:45:00 UTC 
+ – Mon\, 21 Dec 2026 00:45:00 UTC\nOrbit: Low Earth Orbit\nPad: Space Lau
  nch Complex 4E\, Vandenberg SFB\, CA\, USA\n\n▶ Watch live: https://www.
  youtube.com/watch?v=z9uME3O2xHk\n\nA batch of 27 satellites for the Starli
  nk mega-constellation - SpaceX's project for space-based Internet communic
