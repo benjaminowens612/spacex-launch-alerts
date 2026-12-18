@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T07:22:36.400Z",
+ "generatedAt": "2026-12-18T14:10:21.103Z",
  "siteUrl": "https://benjaminowens612.github.io/spacex-launch-alerts/",
  "categories": [
   {
@@ -28,13 +28,13 @@
    "id": "all",
    "name": "SpaceX Launches",
    "description": "Every SpaceX launch",
-   "count": 63
+   "count": 62
   },
   {
    "id": "no-starlink",
    "name": "SpaceX (no Starlink)",
    "description": "Everything except routine Starlink missions",
-   "count": 61
+   "count": 60
   },
   {
    "id": "notable",
@@ -62,39 +62,6 @@
   }
  ],
  "launches": [
-  {
-   "id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
-   "name": "Falcon 9 Block 5 | NROL-53",
-   "mission": "NROL-53",
-   "vehicle": "Falcon 9",
-   "categories": [
-    "other"
-   ],
-   "status": "Success",
-   "statusName": "Launch Successful",
-   "net": "2026-12-11T14:00:00Z",
-   "precision": "exact",
-   "precisionName": "Second",
-   "windowStart": "2026-12-11T14:00:00Z",
-   "windowEnd": "2026-12-11T15:20:00Z",
-   "pad": "Space Launch Complex 4E",
-   "padShort": "SLC-4E",
-   "location": "Vandenberg SFB, CA, USA",
-   "site": "Vandenberg",
-   "landing": {
-    "label": "LZ-4",
-    "name": "Landing Zone 4",
-    "type": "RTLS"
-   },
-   "orbit": "Unknown",
-   "description": "Classified payload for the National Reconnaissance Office. It is suspected to be a next-generation radar imaging satellite based on the launch azimuth that shows it being launched to a retrograde orbit.",
-   "probability": null,
-   "webcast": "https://www.youtube.com/watch?v=wTJnX7n0Vss",
-   "webcastLive": false,
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
-   "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-   "updated": "2026-12-12T00:00:45Z"
-  },
   {
    "id": "204d06d4-dc38-4551-9f8b-129db30504c5",
    "name": "Falcon 9 Block 5 | USSF-321",
@@ -225,7 +192,7 @@
    "webcastLive": false,
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192320.png",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png",
-   "updated": "2026-12-18T01:12:25Z"
+   "updated": "2026-12-18T12:36:15Z"
   },
   {
    "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
