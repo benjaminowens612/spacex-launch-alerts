@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T19:02:28.775Z",
+ "generatedAt": "2026-12-18T22:42:08.391Z",
  "siteUrl": "https://benjaminowens612.github.io/spacex-launch-alerts/",
  "categories": [
   {
@@ -154,12 +154,12 @@
    },
    "orbit": "Low Earth Orbit",
    "description": "Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit designed to offer broadband internet access managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276 satellites. The satellites are projected to be placed in 98 orbital planes in three orbital layers, one at 590 km, 610 km and 630 km altitude.\r\n\r\nThis launch will carry 24 satellites to orbit.",
-   "probability": null,
+   "probability": 55,
    "webcast": "https://www.youtube.com/watch?v=XjiPXy16CPo",
    "webcastLive": false,
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-   "updated": "2026-12-17T00:15:16Z"
+   "updated": "2026-12-18T19:44:03Z"
   },
   {
    "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
@@ -192,7 +192,7 @@
    "webcastLive": false,
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192320.png",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png",
-   "updated": "2026-12-18T16:54:42Z"
+   "updated": "2026-12-18T21:47:31Z"
   },
   {
    "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
@@ -259,18 +259,18 @@
    "webcastLive": false,
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192320.png",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png",
-   "updated": "2026-12-18T18:27:28Z"
+   "updated": "2026-12-18T21:47:31Z"
   },
   {
    "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
-   "name": "Falcon 9 Block 5 | USSF-xxx (\"R-9\")",
-   "mission": "USSF-xxx (\"R-9\")",
+   "name": "Falcon 9 Block 5 | USSF-494",
+   "mission": "USSF-494",
    "vehicle": "Falcon 9",
    "categories": [
     "other"
    ],
-   "status": "TBC",
-   "statusName": "To Be Confirmed",
+   "status": "Go",
+   "statusName": "Go for Launch",
    "net": "2026-12-28T01:48:00Z",
    "precision": "exact",
    "precisionName": "Minute",
@@ -288,11 +288,11 @@
    "orbit": "Low Earth Orbit",
    "description": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works alongside the Space Development Agency’s (SDA) Transport Layer and will be responsible for high throughput, low latency data backhaul. Together, these systems will form a unified and open architecture to provide critical data transport for current and future Department of War missions.",
    "probability": null,
-   "webcast": null,
+   "webcast": "https://x.com/i/broadcasts/2VNzaXJAnLvKld",
    "webcastLive": false,
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20260816171423.jpeg",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20260816171423.jpg",
-   "updated": "2026-12-18T14:13:00Z"
+   "updated": "2026-12-18T21:53:32Z"
   },
   {
    "id": "56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49",

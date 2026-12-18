@@ -6,25 +6,25 @@ METHOD:PUBLISH
 URL:https://benjaminowens612.github.io/spacex-launch-alerts/
 BEGIN:VEVENT
 UID:9b9db235-8ffb-4569-b09b-0e852ad231a0@spacex-launch-alerts
-DTSTAMP:20261217T001516Z
-LAST-MODIFIED:20261217T001516Z
-SEQUENCE:219629716
+DTSTAMP:20261218T194403Z
+LAST-MODIFIED:20261218T194403Z
+SEQUENCE:219786243
 SUMMARY:🚀 Falcon 9 · Amazon Leo (LF-04)
 DTSTART:20261219T085300Z
 DTEND:20261219T111800Z
 LOCATION:Space Launch Complex 40\, Cape Canaveral SFS\, FL\, USA
 DESCRIPTION:Status: Go for Launch\nWindow: Sat\, 19 Dec 2026 08:53:00 UTC 
- – Sat\, 19 Dec 2026 11:18:00 UTC\nOrbit: Low Earth Orbit\nPad: Space Lau
- nch Complex 40\, Cape Canaveral SFS\, FL\, USA\n\n▶ Watch live: https://
- www.youtube.com/watch?v=XjiPXy16CPo\n\nAmazon Leo\, formerly known as Proj
- ect Kuiper\, is a mega constellation of satellites in Low Earth Orbit desi
- gned to offer broadband internet access managed by Kuiper Systems LLC\, a 
- subsidiary of Amazon. This constellation is planned to be composed of 3\,2
- 76 satellites. The satellites are projected to be placed in 98 orbital pla
- nes in three orbital layers\, one at 590 km\, 610 km and 630 km altitude.\
- n\nThis launch will carry 24 satellites to orbit.\n\nCountdown & updates: 
- https://benjaminowens612.github.io/spacex-launch-alerts/#9b9db235-8ffb-456
- 9-b09b-0e852ad231a0
+ – Sat\, 19 Dec 2026 11:18:00 UTC\nWeather: 55% GO\nOrbit: Low Earth Orbi
+ t\nPad: Space Launch Complex 40\, Cape Canaveral SFS\, FL\, USA\n\n▶ Wat
+ ch live: https://www.youtube.com/watch?v=XjiPXy16CPo\n\nAmazon Leo\, forme
+ rly known as Project Kuiper\, is a mega constellation of satellites in Low
+  Earth Orbit designed to offer broadband internet access managed by Kuiper
+  Systems LLC\, a subsidiary of Amazon. This constellation is planned to be
+  composed of 3\,276 satellites. The satellites are projected to be placed 
+ in 98 orbital planes in three orbital layers\, one at 590 km\, 610 km and 
+ 630 km altitude.\n\nThis launch will carry 24 satellites to orbit.\n\nCoun
+ tdown & updates: https://benjaminowens612.github.io/spacex-launch-alerts/#
+ 9b9db235-8ffb-4569-b09b-0e852ad231a0
 URL:https://www.youtube.com/watch?v=XjiPXy16CPo
 CATEGORIES:other
 STATUS:CONFIRMED
