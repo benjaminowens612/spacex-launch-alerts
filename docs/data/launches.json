@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T13:07:59.935Z",
+ "generatedAt": "2026-12-19T17:42:30.428Z",
  "siteUrl": "https://benjaminowens612.github.io/spacex-launch-alerts/",
  "categories": [
   {
@@ -136,8 +136,8 @@
    "categories": [
     "other"
    ],
-   "status": "In Flight",
-   "statusName": "Launch in Flight",
+   "status": "Success",
+   "statusName": "Launch Successful",
    "net": "2026-12-19T11:18:00Z",
    "precision": "exact",
    "precisionName": "Minute",
@@ -159,7 +159,7 @@
    "webcastLive": false,
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-   "updated": "2026-12-19T11:40:12Z"
+   "updated": "2026-12-19T17:06:24Z"
   },
   {
    "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
@@ -342,8 +342,8 @@
    "precisionName": "Month",
    "windowStart": "2027-01-31T00:00:00Z",
    "windowEnd": "2027-01-31T00:00:00Z",
-   "pad": "Unknown Pad",
-   "padShort": null,
+   "pad": "Space Launch Complex 40",
+   "padShort": "SLC-40",
    "location": "Cape Canaveral SFS, FL, USA",
    "site": "Cape Canaveral",
    "landing": null,
@@ -354,7 +354,36 @@
    "webcastLive": false,
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-   "updated": "2026-11-29T17:22:58Z"
+   "updated": "2026-12-19T16:58:31Z"
+  },
+  {
+   "id": "602dd99f-c8da-43cb-b984-424ce57a50de",
+   "name": "Falcon 9 Block 5 | Amazon Leo (LF-06)",
+   "mission": "Amazon Leo (LF-06)",
+   "vehicle": "Falcon 9",
+   "categories": [
+    "other"
+   ],
+   "status": "TBD",
+   "statusName": "To Be Determined",
+   "net": "2027-01-31T00:00:00Z",
+   "precision": "vague",
+   "precisionName": "Month",
+   "windowStart": "2027-01-31T00:00:00Z",
+   "windowEnd": "2027-01-31T00:00:00Z",
+   "pad": "Space Launch Complex 40",
+   "padShort": "SLC-40",
+   "location": "Cape Canaveral SFS, FL, USA",
+   "site": "Cape Canaveral",
+   "landing": null,
+   "orbit": "Low Earth Orbit",
+   "description": "Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit designed to offer broadband internet access managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276 satellites. The satellites are projected to be placed in 98 orbital planes in three orbital layers, one at 590 km, 610 km and 630 km altitude.",
+   "probability": null,
+   "webcast": null,
+   "webcastLive": false,
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
+   "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
+   "updated": "2026-12-19T16:57:39Z"
   },
   {
    "id": "de3d5d91-f115-4a86-b923-203a91a08735",
@@ -1893,35 +1922,6 @@
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
    "updated": "2025-08-07T12:00:33Z"
-  },
-  {
-   "id": "387aadc6-68ca-4090-9be7-d57603ad7c79",
-   "name": "Falcon 9 Block 5 | Blue Ghost Lunar Lander Mission 2",
-   "mission": "Blue Ghost Lunar Lander Mission 2",
-   "vehicle": "Falcon 9",
-   "categories": [
-    "other"
-   ],
-   "status": "TBD",
-   "statusName": "To Be Determined",
-   "net": "2027-12-31T00:00:00Z",
-   "precision": "vague",
-   "precisionName": "Year",
-   "windowStart": "2027-12-31T00:00:00Z",
-   "windowEnd": "2027-12-31T00:00:00Z",
-   "pad": "Unknown Pad",
-   "padShort": null,
-   "location": "Cape Canaveral SFS, FL, USA",
-   "site": "Cape Canaveral",
-   "landing": null,
-   "orbit": "Lunar Orbit",
-   "description": "2nd lunar lander developed by Firefly Aerospace. The Blue Ghost lander will be of a new two-stage version utilizing an Elytra Dark transfer vehicle to place it and the European Space Agency's Lunar Pathfinder experimental communication satellite into Lunar orbit.\r\n\r\nThe lander will land on the far side of the Moon with 2 NASA payloads:\r\n\r\n* Lunar Surface Electromagnetics Experiment (LuSEE-Night)\r\n* User Terminal (UT)",
-   "probability": null,
-   "webcast": null,
-   "webcastLive": false,
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
-   "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-   "updated": "2026-08-15T05:16:27Z"
   }
  ]
 }
