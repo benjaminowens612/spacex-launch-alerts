@@ -6,26 +6,26 @@ METHOD:PUBLISH
 URL:https://benjaminowens612.github.io/spacex-launch-alerts/
 BEGIN:VEVENT
 UID:9b9db235-8ffb-4569-b09b-0e852ad231a0@spacex-launch-alerts
-DTSTAMP:20261218T225509Z
-LAST-MODIFIED:20261218T225509Z
-SEQUENCE:219797709
+DTSTAMP:20261219T114012Z
+LAST-MODIFIED:20261219T114012Z
+SEQUENCE:219843612
 SUMMARY:🚀 Falcon 9 · Amazon Leo (LF-04)
-DTSTART:20261219T085300Z
-DTEND:20261219T111800Z
+DTSTART:20261219T111800Z
+DTEND:20261219T134200Z
 LOCATION:Space Launch Complex 40\, Cape Canaveral SFS\, FL\, USA
-DESCRIPTION:Status: Go for Launch\nWindow: Sat\, 19 Dec 2026 08:53:00 UTC 
- – Sat\, 19 Dec 2026 11:18:00 UTC\nWeather: 55% GO\nOrbit: Low Earth Orbi
- t\nPad: Space Launch Complex 40\, Cape Canaveral SFS\, FL\, USA\n\n▶ Wat
- ch live: https://www.youtube.com/watch?v=XjiPXy16CPo\n\nAmazon Leo\, forme
- rly known as Project Kuiper\, is a mega constellation of satellites in Low
-  Earth Orbit designed to offer broadband internet access managed by Kuiper
-  Systems LLC\, a subsidiary of Amazon. This constellation is planned to be
-  composed of 3\,276 satellites. The satellites are projected to be placed 
- in 98 orbital planes in three orbital layers\, one at 590 km\, 610 km and 
- 630 km altitude.\n\nThis launch will carry 24 satellites to orbit.\n\nCoun
- tdown & updates: https://benjaminowens612.github.io/spacex-launch-alerts/#
- 9b9db235-8ffb-4569-b09b-0e852ad231a0
-URL:https://www.youtube.com/watch?v=XjiPXy16CPo
+DESCRIPTION:Status: Launch in Flight\nWindow: Sat\, 19 Dec 2026 08:54:00 UT
+ C – Sat\, 19 Dec 2026 11:18:00 UTC\nWeather: 70% GO\nOrbit: Low Earth Or
+ bit\nPad: Space Launch Complex 40\, Cape Canaveral SFS\, FL\, USA\n\n▶ W
+ atch live: https://www.youtube.com/watch?v=8aPGY741lMg\n\nAmazon Leo\, for
+ merly known as Project Kuiper\, is a mega constellation of satellites in L
+ ow Earth Orbit designed to offer broadband internet access managed by Kuip
+ er Systems LLC\, a subsidiary of Amazon. This constellation is planned to 
+ be composed of 3\,276 satellites. The satellites are projected to be place
+ d in 98 orbital planes in three orbital layers\, one at 590 km\, 610 km an
+ d 630 km altitude.\n\nThis launch will carry 24 satellites to orbit.\n\nCo
+ untdown & updates: https://benjaminowens612.github.io/spacex-launch-alerts
+ /#9b9db235-8ffb-4569-b09b-0e852ad231a0
+URL:https://www.youtube.com/watch?v=8aPGY741lMg
 CATEGORIES:other
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

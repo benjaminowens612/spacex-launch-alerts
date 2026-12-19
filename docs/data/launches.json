@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T01:44:54.785Z",
+ "generatedAt": "2026-12-19T13:07:59.935Z",
  "siteUrl": "https://benjaminowens612.github.io/spacex-launch-alerts/",
  "categories": [
   {
@@ -136,12 +136,12 @@
    "categories": [
     "other"
    ],
-   "status": "Go",
-   "statusName": "Go for Launch",
-   "net": "2026-12-19T08:53:00Z",
+   "status": "In Flight",
+   "statusName": "Launch in Flight",
+   "net": "2026-12-19T11:18:00Z",
    "precision": "exact",
    "precisionName": "Minute",
-   "windowStart": "2026-12-19T08:53:00Z",
+   "windowStart": "2026-12-19T08:54:00Z",
    "windowEnd": "2026-12-19T11:18:00Z",
    "pad": "Space Launch Complex 40",
    "padShort": "SLC-40",
@@ -154,12 +154,12 @@
    },
    "orbit": "Low Earth Orbit",
    "description": "Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit designed to offer broadband internet access managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276 satellites. The satellites are projected to be placed in 98 orbital planes in three orbital layers, one at 590 km, 610 km and 630 km altitude.\r\n\r\nThis launch will carry 24 satellites to orbit.",
-   "probability": 55,
-   "webcast": "https://www.youtube.com/watch?v=XjiPXy16CPo",
+   "probability": 70,
+   "webcast": "https://www.youtube.com/watch?v=8aPGY741lMg",
    "webcastLive": false,
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-   "updated": "2026-12-18T22:55:09Z"
+   "updated": "2026-12-19T11:40:12Z"
   },
   {
    "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
@@ -292,7 +292,7 @@
    "webcastLive": false,
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20260816171423.jpeg",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20260816171423.jpg",
-   "updated": "2026-12-18T21:53:32Z"
+   "updated": "2026-12-19T12:29:19Z"
   },
   {
    "id": "56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49",
