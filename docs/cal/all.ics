@@ -94,16 +94,62 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:82873f6f-dc68-46bd-a3cb-456a3871ed27@spacex-launch-alerts
+DTSTAMP:20261220T175953Z
+LAST-MODIFIED:20261220T175953Z
+SEQUENCE:219952793
+SUMMARY:🚀 Starship · Starlink Group 31-3 (Starship Flight 16)
+DTSTART:20261220T210129Z
+DTEND:20261220T221629Z
+LOCATION:Orbital Launch Pad 2\, SpaceX Starbase\, TX\, USA
+DESCRIPTION:Status: Go for Launch\nWindow: Sun\, 20 Dec 2026 21:00:00 UTC 
+ – Sun\, 20 Dec 2026 22:15:00 UTC\nWeather: 45% GO\nOrbit: Low Earth Orbi
+ t\nPad: Orbital Launch Pad 2\, SpaceX Starbase\, TX\, USA\n\n▶ Watch liv
+ e: https://www.youtube.com/watch?v=xf5Wf5uXIdI\n\n16th test flight of the 
+ two-stage Starship launch vehicle and 5th flight of Starship V3. 3rd Stars
+ hip flight to deploy Starlink satellites (Starlink Group 31-3) into Low Ea
+ rth Orbit. Both the booster and the ship are planned to be returned to the
+ ir launch site at Pad 2 of Starbase by catching.\n\nThe ship is expected t
+ o fly at an altitude approximately 275 km above Earth and complete approxi
+ mately 14 orbits around the planet for more than 22 hours\, with the ship 
+ expected to attempt returning back to Starbase\, Texas on its launch pad b
+ y pad arms catching.\n\nThe booster’s primary objective on Flight 16 wil
+ l be executing a successful launch\, ascent\, stage separation\, boostback
+  burn\, and return to the launch site for catch. This will potentially bec
+ ome the 1st ever orbital launch vehicle to fully recover all hardware stag
+ es.\n\nStarship will deliver 24 Starlink V3 satellites to orbit\, which ai
+ m to greatly expand the network's capacity and user speeds. Each Starlink 
+ V3 satellite will add 1 Tbps of capacity to the constellation. 3 of the sa
+ tellites have been modified with a suite of cameras to scan Starship’s h
+ eatshield and transmit imagery down to operators.\n\nCountdown & updates: 
+ https://benjaminowens612.github.io/spacex-launch-alerts/#82873f6f-dc68-46b
+ d-a3cb-456a3871ed27
+URL:https://www.youtube.com/watch?v=xf5Wf5uXIdI
+CATEGORIES:starlink,starship
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:T-1h: Starship · Starlink Group 31-3 (Starship Flight 16)
+TRIGGER:-PT60M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:T-10m: Starship · Starlink Group 31-3 (Starship Flight 16)
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:3cdb9dee-b5cb-406c-bbd1-06a219930fb7@spacex-launch-alerts
-DTSTAMP:20261220T082221Z
-LAST-MODIFIED:20261220T082221Z
-SEQUENCE:219918141
+DTSTAMP:20261220T165720Z
+LAST-MODIFIED:20261220T165720Z
+SEQUENCE:219949040
 SUMMARY:🚀 Falcon 9 · Starlink Group 15-21
-DTSTART:20261220T205929Z
-DTEND:20261221T005929Z
+DTSTART:20261223T200200Z
+DTEND:20261224T000200Z
 LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
-DESCRIPTION:Status: Go for Launch\nWindow: Sun\, 20 Dec 2026 20:45:00 UTC 
- – Mon\, 21 Dec 2026 00:45:00 UTC\nOrbit: Low Earth Orbit\nPad: Space Lau
+DESCRIPTION:Status: Go for Launch\nWindow: Wed\, 23 Dec 2026 20:02:00 UTC 
+ – Thu\, 24 Dec 2026 00:02:00 UTC\nOrbit: Low Earth Orbit\nPad: Space Lau
  nch Complex 4E\, Vandenberg SFB\, CA\, USA\n\n▶ Watch live: https://www.
  youtube.com/watch?v=z9uME3O2xHk\n\nA batch of 27 satellites for the Starli
  nk mega-constellation - SpaceX's project for space-based Internet communic
@@ -121,83 +167,6 @@ END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:T-10m: Falcon 9 · Starlink Group 15-21
-TRIGGER:-PT10M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:82873f6f-dc68-46bd-a3cb-456a3871ed27@spacex-launch-alerts
-DTSTAMP:20261220T080914Z
-LAST-MODIFIED:20261220T080914Z
-SEQUENCE:219917354
-SUMMARY:🚀 Starship · Starlink Group 31-3 (Starship Flight 16)
-DTSTART:20261220T210000Z
-DTEND:20261220T221500Z
-LOCATION:Orbital Launch Pad 2\, SpaceX Starbase\, TX\, USA
-DESCRIPTION:Status: Go for Launch\nWindow: Sun\, 20 Dec 2026 21:00:00 UTC 
- – Sun\, 20 Dec 2026 22:15:00 UTC\nOrbit: Low Earth Orbit\nPad: Orbital L
- aunch Pad 2\, SpaceX Starbase\, TX\, USA\n\n▶ Watch live: https://www.yo
- utube.com/watch?v=xf5Wf5uXIdI\n\n16th test flight of the two-stage Starshi
- p launch vehicle and 5th flight of Starship V3. 3rd Starship flight to dep
- loy Starlink satellites (Starlink Group 31-3) into Low Earth Orbit. Both t
- he booster and the ship are planned to be returned to their launch site at
-  Pad 2 of Starbase by catching.\n\nThe ship is expected to fly at an altit
- ude approximately 275 km above Earth and complete approximately 14 orbits 
- around the planet for more than 22 hours\, with the ship expected to attem
- pt returning back to Starbase\, Texas on its launch pad by pad arms catchi
- ng.\n\nThe booster’s primary objective on Flight 16 will be executing a 
- successful launch\, ascent\, stage separation\, boostback burn\, and retur
- n to the launch site for catch. This will potentially become the 1st ever 
- orbital launch vehicle to fully recover all hardware stages.\n\nStarship w
- ill deliver 24 Starlink V3 satellites to orbit\, which aim to greatly expa
- nd the network's capacity and user speeds. Each Starlink V3 satellite will
-  add 1 Tbps of capacity to the constellation. 3 of the satellites have bee
- n modified with a suite of cameras to scan Starship’s heatshield and tra
- nsmit imagery down to operators.\n\nCountdown & updates: https://benjamino
- wens612.github.io/spacex-launch-alerts/#82873f6f-dc68-46bd-a3cb-456a3871ed
- 27
-URL:https://www.youtube.com/watch?v=xf5Wf5uXIdI
-CATEGORIES:starlink,starship
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:T-1h: Starship · Starlink Group 31-3 (Starship Flight 16)
-TRIGGER:-PT60M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:T-10m: Starship · Starlink Group 31-3 (Starship Flight 16)
-TRIGGER:-PT10M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:935c53f8-218c-425f-9644-6d083e9aa2fc@spacex-launch-alerts
-DTSTAMP:20261218T214731Z
-LAST-MODIFIED:20261218T214731Z
-SEQUENCE:219793651
-SUMMARY:🚀 Falcon 9 · Starlink Group 15-19
-DTSTART:20261223T200200Z
-DTEND:20261224T000200Z
-LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
-DESCRIPTION:Status: Go for Launch\nWindow: Wed\, 23 Dec 2026 20:02:00 UTC 
- – Thu\, 24 Dec 2026 00:02:00 UTC\nOrbit: Low Earth Orbit\nPad: Space Lau
- nch Complex 4E\, Vandenberg SFB\, CA\, USA\n\n▶ Watch live: https://www.
- youtube.com/watch?v=sS0NXLyR0k4\n\nA batch of 27 satellites for the Starli
- nk mega-constellation - SpaceX's project for space-based Internet communic
- ation system.\n\nCountdown & updates: https://benjaminowens612.github.io/s
- pacex-launch-alerts/#935c53f8-218c-425f-9644-6d083e9aa2fc
-URL:https://www.youtube.com/watch?v=sS0NXLyR0k4
-CATEGORIES:starlink
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:T-1h: Falcon 9 · Starlink Group 15-19
-TRIGGER:-PT60M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:T-10m: Falcon 9 · Starlink Group 15-19
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
@@ -237,6 +206,37 @@ END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:T-10m: Falcon 9 · USSF-494
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:935c53f8-218c-425f-9644-6d083e9aa2fc@spacex-launch-alerts
+DTSTAMP:20261220T172233Z
+LAST-MODIFIED:20261220T172233Z
+SEQUENCE:219950553
+SUMMARY:🚀 Falcon 9 · Starlink Group 15-19
+DTSTART:20261230T182100Z
+DTEND:20261230T222100Z
+LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
+DESCRIPTION:Status: Go for Launch\nWindow: Wed\, 30 Dec 2026 18:21:00 UTC 
+ – Wed\, 30 Dec 2026 22:21:00 UTC\nOrbit: Low Earth Orbit\nPad: Space Lau
+ nch Complex 4E\, Vandenberg SFB\, CA\, USA\n\n▶ Watch live: https://www.
+ youtube.com/watch?v=sS0NXLyR0k4\n\nA batch of 27 satellites for the Starli
+ nk mega-constellation - SpaceX's project for space-based Internet communic
+ ation system.\n\nCountdown & updates: https://benjaminowens612.github.io/s
+ pacex-launch-alerts/#935c53f8-218c-425f-9644-6d083e9aa2fc
+URL:https://www.youtube.com/watch?v=sS0NXLyR0k4
+CATEGORIES:starlink
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:T-1h: Falcon 9 · Starlink Group 15-19
+TRIGGER:-PT60M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:T-10m: Falcon 9 · Starlink Group 15-19
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT

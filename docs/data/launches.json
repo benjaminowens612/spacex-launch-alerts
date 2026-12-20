@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T14:47:17.695Z",
+ "generatedAt": "2026-12-20T18:55:40.257Z",
  "siteUrl": "https://benjaminowens612.github.io/spacex-launch-alerts/",
  "categories": [
   {
@@ -162,39 +162,6 @@
    "updated": "2026-12-19T17:06:24Z"
   },
   {
-   "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
-   "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-   "mission": "Starlink Group 15-21",
-   "vehicle": "Falcon 9",
-   "categories": [
-    "starlink"
-   ],
-   "status": "Go",
-   "statusName": "Go for Launch",
-   "net": "2026-12-20T20:59:29Z",
-   "precision": "exact",
-   "precisionName": "Second",
-   "windowStart": "2026-12-20T20:45:00Z",
-   "windowEnd": "2026-12-21T00:45:00Z",
-   "pad": "Space Launch Complex 4E",
-   "padShort": "SLC-4E",
-   "location": "Vandenberg SFB, CA, USA",
-   "site": "Vandenberg",
-   "landing": {
-    "label": "OCISLY",
-    "name": "Of Course I Still Love You",
-    "type": "ASDS"
-   },
-   "orbit": "Low Earth Orbit",
-   "description": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
-   "probability": null,
-   "webcast": "https://www.youtube.com/watch?v=z9uME3O2xHk",
-   "webcastLive": false,
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192320.png",
-   "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png",
-   "updated": "2026-12-20T08:22:21Z"
-  },
-  {
    "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
    "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
    "mission": "Starlink Group 31-3 (Starship Flight 16)",
@@ -205,9 +172,9 @@
    ],
    "status": "Go",
    "statusName": "Go for Launch",
-   "net": "2026-12-20T21:00:00Z",
+   "net": "2026-12-20T21:01:29Z",
    "precision": "exact",
-   "precisionName": "Minute",
+   "precisionName": "Second",
    "windowStart": "2026-12-20T21:00:00Z",
    "windowEnd": "2026-12-20T22:15:00Z",
    "pad": "Orbital Launch Pad 2",
@@ -221,17 +188,17 @@
    },
    "orbit": "Low Earth Orbit",
    "description": "16th test flight of the two-stage Starship launch vehicle and 5th flight of Starship V3. 3rd Starship flight to deploy Starlink satellites (Starlink Group 31-3) into Low Earth Orbit. Both the booster and the ship are planned to be returned to their launch site at Pad 2 of Starbase by catching.\r\n\r\nThe ship is expected to fly at an altitude approximately 275 km above Earth and complete approximately 14 orbits around the planet for more than 22 hours, with the ship expected to attempt returning back to Starbase, Texas on its launch pad by pad arms catching.\r\n\r\nThe booster’s primary objective on Flight 16 will be executing a successful launch, ascent, stage separation, boostback burn, and return to the launch site for catch. This will potentially become the 1st ever orbital launch vehicle to fully recover all hardware stages.\r\n\r\nStarship will deliver 24 Starlink V3 satellites to orbit, which aim to greatly expand the network's capacity and user speeds. Each Starlink V3 satellite will add 1 Tbps of capacity to the constellation. 3 of the satellites have been modified with a suite of cameras to scan Starship’s heatshield and transmit imagery down to operators.",
-   "probability": null,
+   "probability": 45,
    "webcast": "https://www.youtube.com/watch?v=xf5Wf5uXIdI",
-   "webcastLive": false,
+   "webcastLive": true,
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_42_dur_image_thumbnail_20261118092531.jpeg",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_42_dur_image_20261118092530.jpeg",
-   "updated": "2026-12-20T08:09:14Z"
+   "updated": "2026-12-20T17:59:53Z"
   },
   {
-   "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
-   "name": "Falcon 9 Block 5 | Starlink Group 15-19",
-   "mission": "Starlink Group 15-19",
+   "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
+   "name": "Falcon 9 Block 5 | Starlink Group 15-21",
+   "mission": "Starlink Group 15-21",
    "vehicle": "Falcon 9",
    "categories": [
     "starlink"
@@ -255,11 +222,11 @@
    "orbit": "Low Earth Orbit",
    "description": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
    "probability": null,
-   "webcast": "https://www.youtube.com/watch?v=sS0NXLyR0k4",
+   "webcast": "https://www.youtube.com/watch?v=z9uME3O2xHk",
    "webcastLive": false,
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192320.png",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png",
-   "updated": "2026-12-18T21:47:31Z"
+   "updated": "2026-12-20T16:57:20Z"
   },
   {
    "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
@@ -293,6 +260,39 @@
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20260816171423.jpeg",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20260816171423.jpg",
    "updated": "2026-12-19T23:48:02Z"
+  },
+  {
+   "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
+   "name": "Falcon 9 Block 5 | Starlink Group 15-19",
+   "mission": "Starlink Group 15-19",
+   "vehicle": "Falcon 9",
+   "categories": [
+    "starlink"
+   ],
+   "status": "Go",
+   "statusName": "Go for Launch",
+   "net": "2026-12-30T18:21:00Z",
+   "precision": "exact",
+   "precisionName": "Minute",
+   "windowStart": "2026-12-30T18:21:00Z",
+   "windowEnd": "2026-12-30T22:21:00Z",
+   "pad": "Space Launch Complex 4E",
+   "padShort": "SLC-4E",
+   "location": "Vandenberg SFB, CA, USA",
+   "site": "Vandenberg",
+   "landing": {
+    "label": "OCISLY",
+    "name": "Of Course I Still Love You",
+    "type": "ASDS"
+   },
+   "orbit": "Low Earth Orbit",
+   "description": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
+   "probability": null,
+   "webcast": "https://www.youtube.com/watch?v=sS0NXLyR0k4",
+   "webcastLive": false,
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192320.png",
+   "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png",
+   "updated": "2026-12-20T17:22:33Z"
   },
   {
    "id": "56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49",
