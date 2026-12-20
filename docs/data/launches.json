@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T02:18:24.089Z",
+ "generatedAt": "2026-12-20T08:26:17.533Z",
  "siteUrl": "https://benjaminowens612.github.io/spacex-launch-alerts/",
  "categories": [
   {
@@ -192,7 +192,7 @@
    "webcastLive": false,
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192320.png",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png",
-   "updated": "2026-12-20T02:02:30Z"
+   "updated": "2026-12-20T08:22:21Z"
   },
   {
    "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
@@ -226,7 +226,7 @@
    "webcastLive": false,
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_42_dur_image_thumbnail_20261118092531.jpeg",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_42_dur_image_20261118092530.jpeg",
-   "updated": "2026-12-20T01:02:13Z"
+   "updated": "2026-12-20T08:09:14Z"
   },
   {
    "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
