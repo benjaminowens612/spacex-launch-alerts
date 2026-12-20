@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T23:30:19.218Z",
+ "generatedAt": "2026-12-20T02:18:24.089Z",
  "siteUrl": "https://benjaminowens612.github.io/spacex-launch-alerts/",
  "categories": [
   {
@@ -171,9 +171,9 @@
    ],
    "status": "Go",
    "statusName": "Go for Launch",
-   "net": "2026-12-20T20:45:00Z",
+   "net": "2026-12-20T20:59:29Z",
    "precision": "exact",
-   "precisionName": "Minute",
+   "precisionName": "Second",
    "windowStart": "2026-12-20T20:45:00Z",
    "windowEnd": "2026-12-21T00:45:00Z",
    "pad": "Space Launch Complex 4E",
@@ -192,7 +192,7 @@
    "webcastLive": false,
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192320.png",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png",
-   "updated": "2026-12-19T23:18:32Z"
+   "updated": "2026-12-20T02:02:30Z"
   },
   {
    "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
@@ -226,7 +226,7 @@
    "webcastLive": false,
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_42_dur_image_thumbnail_20261118092531.jpeg",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_42_dur_image_20261118092530.jpeg",
-   "updated": "2026-12-19T23:29:09Z"
+   "updated": "2026-12-20T01:02:13Z"
   },
   {
    "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
@@ -288,11 +288,11 @@
    "orbit": "Low Earth Orbit",
    "description": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works alongside the Space Development Agency’s (SDA) Transport Layer and will be responsible for high throughput, low latency data backhaul. Together, these systems will form a unified and open architecture to provide critical data transport for current and future Department of War missions.",
    "probability": null,
-   "webcast": "https://x.com/i/broadcasts/2VNzaXJAnLvKld",
+   "webcast": "https://www.youtube.com/watch?v=V8VS5QP2HAQ",
    "webcastLive": false,
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20260816171423.jpeg",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20260816171423.jpg",
-   "updated": "2026-12-19T12:29:19Z"
+   "updated": "2026-12-19T23:48:02Z"
   },
   {
    "id": "56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49",
