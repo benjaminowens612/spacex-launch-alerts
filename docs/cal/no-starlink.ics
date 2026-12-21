@@ -66,17 +66,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:82873f6f-dc68-46bd-a3cb-456a3871ed27@spacex-launch-alerts
-DTSTAMP:20261220T221021Z
-LAST-MODIFIED:20261220T221021Z
-SEQUENCE:219967821
+DTSTAMP:20261221T170008Z
+LAST-MODIFIED:20261221T170008Z
+SEQUENCE:220035608
 SUMMARY:🚀 Starship · Starlink Group 31-3 (Starship Flight 16)
-DTSTART:20261221T210000Z
-DTEND:20261221T221500Z
+DTSTART:20261221T210135Z
+DTEND:20261221T221635Z
 LOCATION:Orbital Launch Pad 2\, SpaceX Starbase\, TX\, USA
 DESCRIPTION:Status: Go for Launch\nWindow: Mon\, 21 Dec 2026 21:00:00 UTC 
  – Mon\, 21 Dec 2026 22:15:00 UTC\nOrbit: Low Earth Orbit\nPad: Orbital L
  aunch Pad 2\, SpaceX Starbase\, TX\, USA\n\n▶ Watch live: https://www.yo
- utube.com/watch?v=xf5Wf5uXIdI\n\n16th test flight of the two-stage Starshi
+ utube.com/watch?v=sZ1Q-9AcoAs\n\n16th test flight of the two-stage Starshi
  p launch vehicle and 5th flight of Starship V3. 3rd Starship flight to dep
  loy Starlink satellites (Starlink Group 31-3) into Low Earth Orbit. Both t
  he booster and the ship are planned to be returned to their launch site at
@@ -95,7 +95,7 @@ DESCRIPTION:Status: Go for Launch\nWindow: Mon\, 21 Dec 2026 21:00:00 UTC
  nsmit imagery down to operators.\n\nCountdown & updates: https://benjamino
  wens612.github.io/spacex-launch-alerts/#82873f6f-dc68-46bd-a3cb-456a3871ed
  27
-URL:https://www.youtube.com/watch?v=xf5Wf5uXIdI
+URL:https://www.youtube.com/watch?v=sZ1Q-9AcoAs
 CATEGORIES:starlink,starship
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
