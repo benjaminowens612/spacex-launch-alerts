@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T23:40:13.624Z",
+ "generatedAt": "2026-12-22T04:23:47.058Z",
  "siteUrl": "https://benjaminowens612.github.io/spacex-launch-alerts/",
  "categories": [
   {
@@ -139,7 +139,7 @@
    ],
    "status": "Deployed",
    "statusName": "Payload Deployed",
-   "net": "2026-12-21T21:13:56Z",
+   "net": "2026-12-21T21:13:57Z",
    "precision": "exact",
    "precisionName": "Second",
    "windowStart": "2026-12-21T21:00:00Z",
@@ -160,7 +160,7 @@
    "webcastLive": true,
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_42_dur_image_thumbnail_20261118092531.jpeg",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_42_dur_image_20261118092530.jpeg",
-   "updated": "2026-12-21T23:29:09Z"
+   "updated": "2026-12-22T01:13:05Z"
   },
   {
    "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
