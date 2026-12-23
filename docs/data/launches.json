@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T19:21:45.886Z",
+ "generatedAt": "2026-12-23T23:46:59.966Z",
  "siteUrl": "https://benjaminowens612.github.io/spacex-launch-alerts/",
  "categories": [
   {
@@ -160,7 +160,7 @@
    "webcastLive": false,
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_42_dur_image_thumbnail_20261118092531.jpeg",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_42_dur_image_20261118092530.jpeg",
-   "updated": "2026-12-23T14:50:41Z"
+   "updated": "2026-12-23T23:33:40Z"
   },
   {
    "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
@@ -170,9 +170,9 @@
    "categories": [
     "starlink"
    ],
-   "status": "Go",
-   "statusName": "Go for Launch",
-   "net": "2026-12-23T22:49:25Z",
+   "status": "Hold",
+   "statusName": "On Hold",
+   "net": "2026-12-23T23:08:47Z",
    "precision": "exact",
    "precisionName": "Second",
    "windowStart": "2026-12-23T20:02:00Z",
@@ -193,7 +193,7 @@
    "webcastLive": false,
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192320.png",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png",
-   "updated": "2026-12-23T18:40:32Z"
+   "updated": "2026-12-23T23:30:15Z"
   },
   {
    "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
