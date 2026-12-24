@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T23:46:59.966Z",
+ "generatedAt": "2026-12-24T03:44:32.536Z",
  "siteUrl": "https://benjaminowens612.github.io/spacex-launch-alerts/",
  "categories": [
   {
@@ -170,13 +170,13 @@
    "categories": [
     "starlink"
    ],
-   "status": "Hold",
-   "statusName": "On Hold",
-   "net": "2026-12-23T23:08:47Z",
+   "status": "Go",
+   "statusName": "Go for Launch",
+   "net": "2026-12-26T19:18:00Z",
    "precision": "exact",
-   "precisionName": "Second",
-   "windowStart": "2026-12-23T20:02:00Z",
-   "windowEnd": "2026-12-24T00:02:00Z",
+   "precisionName": "Minute",
+   "windowStart": "2026-12-26T19:18:00Z",
+   "windowEnd": "2026-12-26T23:18:00Z",
    "pad": "Space Launch Complex 4E",
    "padShort": "SLC-4E",
    "location": "Vandenberg SFB, CA, USA",
@@ -189,11 +189,11 @@
    "orbit": "Low Earth Orbit",
    "description": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
    "probability": null,
-   "webcast": "https://x.com/i/broadcasts/2dKrPqEaKJeVlP",
+   "webcast": null,
    "webcastLive": false,
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192320.png",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png",
-   "updated": "2026-12-23T23:30:15Z"
+   "updated": "2026-12-24T03:42:30Z"
   },
   {
    "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
