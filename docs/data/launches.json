@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T17:39:22.961Z",
+ "generatedAt": "2026-12-24T22:13:44.489Z",
  "siteUrl": "https://benjaminowens612.github.io/spacex-launch-alerts/",
  "categories": [
   {
@@ -193,7 +193,7 @@
    "webcastLive": false,
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20260816171423.jpeg",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20260816171423.jpg",
-   "updated": "2026-12-24T16:52:12Z"
+   "updated": "2026-12-24T18:00:10Z"
   },
   {
    "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
@@ -205,11 +205,11 @@
    ],
    "status": "Go",
    "statusName": "Go for Launch",
-   "net": "2026-12-30T18:21:00Z",
+   "net": "2027-01-02T17:38:00Z",
    "precision": "exact",
    "precisionName": "Minute",
-   "windowStart": "2026-12-30T18:21:00Z",
-   "windowEnd": "2026-12-30T22:21:00Z",
+   "windowStart": "2027-01-02T17:38:00Z",
+   "windowEnd": "2027-01-02T21:38:00Z",
    "pad": "Space Launch Complex 4E",
    "padShort": "SLC-4E",
    "location": "Vandenberg SFB, CA, USA",
@@ -226,40 +226,7 @@
    "webcastLive": false,
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192320.png",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png",
-   "updated": "2026-12-24T16:35:37Z"
-  },
-  {
-   "id": "56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49",
-   "name": "Falcon 9 Block 5 | NROL-195",
-   "mission": "NROL-195",
-   "vehicle": "Falcon 9",
-   "categories": [
-    "other"
-   ],
-   "status": "TBC",
-   "statusName": "To Be Confirmed",
-   "net": "2027-01-03T08:50:00Z",
-   "precision": "exact",
-   "precisionName": "Minute",
-   "windowStart": "2027-01-03T08:50:00Z",
-   "windowEnd": "2027-01-03T12:50:00Z",
-   "pad": "Space Launch Complex 4E",
-   "padShort": "SLC-4E",
-   "location": "Vandenberg SFB, CA, USA",
-   "site": "Vandenberg",
-   "landing": {
-    "label": "LZ-4",
-    "name": "Landing Zone 4",
-    "type": "RTLS"
-   },
-   "orbit": "Low Earth Orbit",
-   "description": "Seventeenth batch of satellites for a reconnaissance satellite constellation built by SpaceX and Northrop Grumman for the National Reconnaissance Office to provide imaging and other reconnaissance capabilities.",
-   "probability": null,
-   "webcast": null,
-   "webcastLive": false,
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_on_slc_image_thumbnail_20241024165957.jpeg",
-   "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_on_slc_image_20241024165956.jpg",
-   "updated": "2026-12-18T14:49:18Z"
+   "updated": "2026-12-24T18:02:26Z"
   },
   {
    "id": "c277ebf9-3ce3-49d6-b212-2f350a2b89ee",
@@ -351,6 +318,39 @@
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192522.jpeg",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20210525170218.jpeg",
    "updated": "2026-01-30T23:49:40Z"
+  },
+  {
+   "id": "56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49",
+   "name": "Falcon 9 Block 5 | NROL-195",
+   "mission": "NROL-195",
+   "vehicle": "Falcon 9",
+   "categories": [
+    "other"
+   ],
+   "status": "TBD",
+   "statusName": "To Be Determined",
+   "net": "2027-01-31T00:00:00Z",
+   "precision": "vague",
+   "precisionName": "Month",
+   "windowStart": "2027-01-31T00:00:00Z",
+   "windowEnd": "2027-01-31T00:00:00Z",
+   "pad": "Space Launch Complex 4E",
+   "padShort": "SLC-4E",
+   "location": "Vandenberg SFB, CA, USA",
+   "site": "Vandenberg",
+   "landing": {
+    "label": "LZ-4",
+    "name": "Landing Zone 4",
+    "type": "RTLS"
+   },
+   "orbit": "Low Earth Orbit",
+   "description": "Seventeenth batch of satellites for a reconnaissance satellite constellation built by SpaceX and Northrop Grumman for the National Reconnaissance Office to provide imaging and other reconnaissance capabilities.",
+   "probability": null,
+   "webcast": null,
+   "webcastLive": false,
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_on_slc_image_thumbnail_20241024165957.jpeg",
+   "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_on_slc_image_20241024165956.jpg",
+   "updated": "2026-12-24T19:01:57Z"
   },
   {
    "id": "542a51bb-2351-48b9-98c5-9db130fb4c29",

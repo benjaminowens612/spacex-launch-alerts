@@ -104,9 +104,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0825dab9-0f0f-4855-818e-3e88038d5799@spacex-launch-alerts
-DTSTAMP:20261224T165212Z
-LAST-MODIFIED:20261224T165212Z
-SEQUENCE:220294332
+DTSTAMP:20261224T180010Z
+LAST-MODIFIED:20261224T180010Z
+SEQUENCE:220298410
 SUMMARY:🚀 Falcon 9 · USSF-494
 DTSTART:20261230T012000Z
 DTEND:20261230T052000Z
@@ -143,15 +143,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:935c53f8-218c-425f-9644-6d083e9aa2fc@spacex-launch-alerts
-DTSTAMP:20261224T163537Z
-LAST-MODIFIED:20261224T163537Z
-SEQUENCE:220293337
+DTSTAMP:20261224T180226Z
+LAST-MODIFIED:20261224T180226Z
+SEQUENCE:220298546
 SUMMARY:🚀 Falcon 9 · Starlink Group 15-19
-DTSTART:20261230T182100Z
-DTEND:20261230T222100Z
+DTSTART:20270102T173800Z
+DTEND:20270102T213800Z
 LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
-DESCRIPTION:Status: Go for Launch\nWindow: Wed\, 30 Dec 2026 18:21:00 UTC 
- – Wed\, 30 Dec 2026 22:21:00 UTC\nOrbit: Low Earth Orbit\nPad: Space Lau
+DESCRIPTION:Status: Go for Launch\nWindow: Sat\, 02 Jan 2027 17:38:00 UTC 
+ – Sat\, 02 Jan 2027 21:38:00 UTC\nOrbit: Low Earth Orbit\nPad: Space Lau
  nch Complex 4E\, Vandenberg SFB\, CA\, USA\n\n▶ Watch live: https://x.co
  m/i/broadcasts/2LPlgaVYRjNkQa\n\nA batch of 27 satellites for the Starlink
   mega-constellation - SpaceX's project for space-based Internet communicat
@@ -169,39 +169,6 @@ END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:T-10m: Falcon 9 · Starlink Group 15-19
-TRIGGER:-PT10M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49@spacex-launch-alerts
-DTSTAMP:20261218T144918Z
-LAST-MODIFIED:20261218T144918Z
-SEQUENCE:219768558
-SUMMARY:🚀 [TBC] Falcon 9 · NROL-195
-DTSTART:20270103T085000Z
-DTEND:20270103T125000Z
-LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
-DESCRIPTION:Status: To Be Confirmed\nWindow: Sun\, 03 Jan 2027 08:50:00 UTC
-  – Sun\, 03 Jan 2027 12:50:00 UTC\nOrbit: Low Earth Orbit\nPad: Space La
- unch Complex 4E\, Vandenberg SFB\, CA\, USA\n\nSeventeenth batch of satell
- ites for a reconnaissance satellite constellation built by SpaceX and Nort
- hrop Grumman for the National Reconnaissance Office to provide imaging and
-  other reconnaissance capabilities.\n\nCountdown & updates: https://benjam
- inowens612.github.io/spacex-launch-alerts/#56ca6058-7ccc-4ec0-b1b0-fb49f3b
- fee49
-URL:https://benjaminowens612.github.io/spacex-launch-alerts/#56ca6058-7ccc-
- 4ec0-b1b0-fb49f3bfee49
-CATEGORIES:other
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:T-1h: Falcon 9 · NROL-195
-TRIGGER:-PT60M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:T-10m: Falcon 9 · NROL-195
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
