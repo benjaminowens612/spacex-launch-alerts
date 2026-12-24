@@ -6,29 +6,29 @@ METHOD:PUBLISH
 URL:https://benjaminowens612.github.io/spacex-launch-alerts/
 BEGIN:VEVENT
 UID:0825dab9-0f0f-4855-818e-3e88038d5799@spacex-launch-alerts
-DTSTAMP:20261219T234802Z
-LAST-MODIFIED:20261219T234802Z
-SEQUENCE:219887282
+DTSTAMP:20261224T165212Z
+LAST-MODIFIED:20261224T165212Z
+SEQUENCE:220294332
 SUMMARY:🚀 Falcon 9 · USSF-494
-DTSTART:20261228T014800Z
-DTEND:20261228T054800Z
+DTSTART:20261230T012000Z
+DTEND:20261230T052000Z
 LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
-DESCRIPTION:Status: Go for Launch\nWindow: Mon\, 28 Dec 2026 01:48:00 UTC 
- – Mon\, 28 Dec 2026 05:48:00 UTC\nOrbit: Low Earth Orbit\nPad: Space Lau
- nch Complex 4E\, Vandenberg SFB\, CA\, USA\n\n▶ Watch live: https://www.
- youtube.com/watch?v=V8VS5QP2HAQ\n\nA classified mission for the United Sta
- tes Space Force\, with a batch of Starshield satellites for the SDN Backbo
- ne program.\n\nThe Space Data Network Backbone (SDN Backbone) is a prolife
- rated LEO satellite constellation which functions as an integrated communi
- cation network\, providing robust\, resilient\, high-capacity\, and low-la
- tency data transport for the Joint Force. The SDN Backbone works alongside
-  the Space Development Agency’s (SDA) Transport Layer and will be respon
- sible for high throughput\, low latency data backhaul. Together\, these sy
- stems will form a unified and open architecture to provide critical data t
- ransport for current and future Department of War missions.\n\nCountdown &
-  updates: https://benjaminowens612.github.io/spacex-launch-alerts/#0825dab
- 9-0f0f-4855-818e-3e88038d5799
-URL:https://www.youtube.com/watch?v=V8VS5QP2HAQ
+DESCRIPTION:Status: Go for Launch\nWindow: Wed\, 30 Dec 2026 01:20:00 UTC 
+ – Wed\, 30 Dec 2026 05:20:00 UTC\nOrbit: Low Earth Orbit\nPad: Space Lau
+ nch Complex 4E\, Vandenberg SFB\, CA\, USA\n\n▶ Watch live: https://x.co
+ m/i/broadcasts/2VNzaXJAnLvKld\n\nA classified mission for the United State
+ s Space Force\, with a batch of Starshield satellites for the SDN Backbone
+  program.\n\nThe Space Data Network Backbone (SDN Backbone) is a prolifera
+ ted LEO satellite constellation which functions as an integrated communica
+ tion network\, providing robust\, resilient\, high-capacity\, and low-late
+ ncy data transport for the Joint Force. The SDN Backbone works alongside t
+ he Space Development Agency’s (SDA) Transport Layer and will be responsi
+ ble for high throughput\, low latency data backhaul. Together\, these syst
+ ems will form a unified and open architecture to provide critical data tra
+ nsport for current and future Department of War missions.\n\nCountdown & u
+ pdates: https://benjaminowens612.github.io/spacex-launch-alerts/#0825dab9-
+ 0f0f-4855-818e-3e88038d5799
+URL:https://x.com/i/broadcasts/2VNzaXJAnLvKld
 CATEGORIES:other
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T10:58:32.051Z",
+ "generatedAt": "2026-12-24T17:39:22.961Z",
  "siteUrl": "https://benjaminowens612.github.io/spacex-launch-alerts/",
  "categories": [
   {
@@ -172,11 +172,11 @@
    ],
    "status": "Go",
    "statusName": "Go for Launch",
-   "net": "2026-12-28T01:48:00Z",
+   "net": "2026-12-30T01:20:00Z",
    "precision": "exact",
    "precisionName": "Minute",
-   "windowStart": "2026-12-28T01:48:00Z",
-   "windowEnd": "2026-12-28T05:48:00Z",
+   "windowStart": "2026-12-30T01:20:00Z",
+   "windowEnd": "2026-12-30T05:20:00Z",
    "pad": "Space Launch Complex 4E",
    "padShort": "SLC-4E",
    "location": "Vandenberg SFB, CA, USA",
@@ -189,11 +189,11 @@
    "orbit": "Low Earth Orbit",
    "description": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works alongside the Space Development Agency’s (SDA) Transport Layer and will be responsible for high throughput, low latency data backhaul. Together, these systems will form a unified and open architecture to provide critical data transport for current and future Department of War missions.",
    "probability": null,
-   "webcast": "https://www.youtube.com/watch?v=V8VS5QP2HAQ",
+   "webcast": "https://x.com/i/broadcasts/2VNzaXJAnLvKld",
    "webcastLive": false,
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20260816171423.jpeg",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20260816171423.jpg",
-   "updated": "2026-12-19T23:48:02Z"
+   "updated": "2026-12-24T16:52:12Z"
   },
   {
    "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
@@ -222,11 +222,11 @@
    "orbit": "Low Earth Orbit",
    "description": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
    "probability": null,
-   "webcast": "https://www.youtube.com/watch?v=sS0NXLyR0k4",
+   "webcast": "https://x.com/i/broadcasts/2LPlgaVYRjNkQa",
    "webcastLive": false,
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192320.png",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png",
-   "updated": "2026-12-20T17:22:33Z"
+   "updated": "2026-12-24T16:35:37Z"
   },
   {
    "id": "56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49",
