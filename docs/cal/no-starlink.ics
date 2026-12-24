@@ -10,35 +10,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT15M
 X-PUBLISHED-TTL:PT15M
 URL:https://benjaminowens612.github.io/spacex-launch-alerts/
 BEGIN:VEVENT
-UID:05ffd064-8ad7-417e-a36c-905f046c602f@spacex-launch-alerts
-DTSTAMP:20261217T134221Z
-LAST-MODIFIED:20261217T134221Z
-SEQUENCE:219678141
-SUMMARY:✅ Falcon 9 · USSF-491
-DTSTART:20261217T061916Z
-DTEND:20261217T101916Z
-LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
-DESCRIPTION:Status: Launch Successful\nWindow: Thu\, 17 Dec 2026 02:21:00 U
- TC – Thu\, 17 Dec 2026 06:21:00 UTC\nOrbit: Low Earth Orbit\nPad: Space 
- Launch Complex 4E\, Vandenberg SFB\, CA\, USA\n\n▶ Watch live: https://w
- ww.youtube.com/watch?v=BGvEVoGb7Ck\n\nA classified mission for the United 
- States Space Force\, with a batch of Starshield satellites for the SDN Bac
- kbone program.\n\nThe Space Data Network Backbone (SDN Backbone) is a prol
- iferated LEO satellite constellation which functions as an integrated comm
- unication network\, providing robust\, resilient\, high-capacity\, and low
- -latency data transport for the Joint Force. The SDN Backbone works alongs
- ide the Space Development Agency’s (SDA) Transport Layer and will be res
- ponsible for high throughput\, low latency data backhaul. Together\, these
-  systems will form a unified and open architecture to provide critical dat
- a transport for current and future Department of War missions.\n\nCountdow
- n & updates: https://benjaminowens612.github.io/spacex-launch-alerts/#05ff
- d064-8ad7-417e-a36c-905f046c602f
-URL:https://www.youtube.com/watch?v=BGvEVoGb7Ck
-CATEGORIES:other
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:9b9db235-8ffb-4569-b09b-0e852ad231a0@spacex-launch-alerts
 DTSTAMP:20261219T170624Z
 LAST-MODIFIED:20261219T170624Z
