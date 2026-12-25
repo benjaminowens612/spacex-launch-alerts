@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T09:34:17.567Z",
+ "generatedAt": "2026-12-25T21:41:13.522Z",
  "siteUrl": "https://benjaminowens612.github.io/spacex-launch-alerts/",
  "categories": [
   {
@@ -139,9 +139,9 @@
    ],
    "status": "Go",
    "statusName": "Go for Launch",
-   "net": "2026-12-26T19:18:00Z",
+   "net": "2026-12-26T20:00:00Z",
    "precision": "exact",
-   "precisionName": "Minute",
+   "precisionName": "Second",
    "windowStart": "2026-12-26T19:18:00Z",
    "windowEnd": "2026-12-26T23:18:00Z",
    "pad": "Space Launch Complex 4E",
@@ -160,7 +160,7 @@
    "webcastLive": false,
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192320.png",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png",
-   "updated": "2026-12-25T06:50:18Z"
+   "updated": "2026-12-25T20:56:31Z"
   },
   {
    "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
