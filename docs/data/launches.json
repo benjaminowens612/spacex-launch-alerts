@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T21:41:13.522Z",
+ "generatedAt": "2026-12-26T14:50:52.388Z",
  "siteUrl": "https://benjaminowens612.github.io/spacex-launch-alerts/",
  "categories": [
   {
@@ -28,13 +28,13 @@
    "id": "all",
    "name": "SpaceX Launches",
    "description": "Every SpaceX launch",
-   "count": 62
+   "count": 61
   },
   {
    "id": "no-starlink",
    "name": "SpaceX (no Starlink)",
    "description": "Everything except routine Starlink missions",
-   "count": 60
+   "count": 59
   },
   {
    "id": "notable",
@@ -62,39 +62,6 @@
   }
  ],
  "launches": [
-  {
-   "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
-   "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
-   "mission": "Amazon Leo (LF-04)",
-   "vehicle": "Falcon 9",
-   "categories": [
-    "other"
-   ],
-   "status": "Success",
-   "statusName": "Launch Successful",
-   "net": "2026-12-19T11:18:00Z",
-   "precision": "exact",
-   "precisionName": "Minute",
-   "windowStart": "2026-12-19T08:54:00Z",
-   "windowEnd": "2026-12-19T11:18:00Z",
-   "pad": "Space Launch Complex 40",
-   "padShort": "SLC-40",
-   "location": "Cape Canaveral SFS, FL, USA",
-   "site": "Cape Canaveral",
-   "landing": {
-    "label": "ASOG",
-    "name": "A Shortfall of Gravitas",
-    "type": "ASDS"
-   },
-   "orbit": "Low Earth Orbit",
-   "description": "Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit designed to offer broadband internet access managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276 satellites. The satellites are projected to be placed in 98 orbital planes in three orbital layers, one at 590 km, 610 km and 630 km altitude.\r\n\r\nThis launch will carry 24 satellites to orbit.",
-   "probability": 70,
-   "webcast": "https://www.youtube.com/watch?v=8aPGY741lMg",
-   "webcastLive": false,
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
-   "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-   "updated": "2026-12-19T17:06:24Z"
-  },
   {
    "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
    "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
@@ -139,7 +106,7 @@
    ],
    "status": "Go",
    "statusName": "Go for Launch",
-   "net": "2026-12-26T20:00:00Z",
+   "net": "2026-12-26T20:07:45Z",
    "precision": "exact",
    "precisionName": "Second",
    "windowStart": "2026-12-26T19:18:00Z",
@@ -160,7 +127,7 @@
    "webcastLive": false,
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192320.png",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png",
-   "updated": "2026-12-25T20:56:31Z"
+   "updated": "2026-12-26T14:25:49Z"
   },
   {
    "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
@@ -411,39 +378,6 @@
    "updated": "2025-04-10T05:43:50Z"
   },
   {
-   "id": "d3bd7fb2-fac6-49fc-ae52-cee07d2fde67",
-   "name": "Falcon Heavy | Griffin Mission One",
-   "mission": "Griffin Mission One",
-   "vehicle": "Falcon Heavy",
-   "categories": [
-    "falcon-heavy"
-   ],
-   "status": "TBD",
-   "statusName": "To Be Determined",
-   "net": "2027-01-31T00:00:00Z",
-   "precision": "vague",
-   "precisionName": "Month",
-   "windowStart": "2027-01-31T00:00:00Z",
-   "windowEnd": "2027-01-31T00:00:00Z",
-   "pad": "Launch Complex 39A",
-   "padShort": "LC-39A",
-   "location": "Kennedy Space Center, FL, USA",
-   "site": "Kennedy Space Center",
-   "landing": {
-    "label": "N/A",
-    "name": "Unknown",
-    "type": "ASDS"
-   },
-   "orbit": "Lunar Orbit",
-   "description": "Demonstration flight of the Astrobotic Griffin lander and its engines, initially contracted for the NASA VIPER (Volatiles Investigating Polar Exploration Rover) mission. The vacated payload spot will now host the FLIP (FLEX Lunar Innovation Platform) lunar rover from Astrolab.",
-   "probability": null,
-   "webcast": null,
-   "webcastLive": false,
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193632.jpeg",
-   "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_heavy_image_20220129192819.jpeg",
-   "updated": "2026-12-07T06:01:51Z"
-  },
-  {
    "id": "edede59d-b2c5-4596-8f5a-78230d7aca4b",
    "name": "Starship | Starlink Group 30-1 (Starship Flight 17)",
    "mission": "Starlink Group 30-1 (Starship Flight 17)",
@@ -559,6 +493,39 @@
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
    "updated": "2026-09-30T06:39:42Z"
+  },
+  {
+   "id": "d3bd7fb2-fac6-49fc-ae52-cee07d2fde67",
+   "name": "Falcon Heavy | Griffin Mission One",
+   "mission": "Griffin Mission One",
+   "vehicle": "Falcon Heavy",
+   "categories": [
+    "falcon-heavy"
+   ],
+   "status": "TBD",
+   "statusName": "To Be Determined",
+   "net": "2027-02-28T00:00:00Z",
+   "precision": "vague",
+   "precisionName": "Month",
+   "windowStart": "2027-02-28T00:00:00Z",
+   "windowEnd": "2027-02-28T00:00:00Z",
+   "pad": "Launch Complex 39A",
+   "padShort": "LC-39A",
+   "location": "Kennedy Space Center, FL, USA",
+   "site": "Kennedy Space Center",
+   "landing": {
+    "label": "N/A",
+    "name": "Unknown",
+    "type": "ASDS"
+   },
+   "orbit": "Lunar Orbit",
+   "description": "Demonstration flight of the Astrobotic Griffin lander and its engines, initially contracted for the NASA VIPER (Volatiles Investigating Polar Exploration Rover) mission. The vacated payload spot will now host the FLIP (FLEX Lunar Innovation Platform) lunar rover from Astrolab.",
+   "probability": null,
+   "webcast": null,
+   "webcastLive": false,
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193632.jpeg",
+   "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_heavy_image_20220129192819.jpeg",
+   "updated": "2026-12-26T11:41:59Z"
   },
   {
    "id": "a5556e79-a01f-48c6-b822-69bbadb4460d",
