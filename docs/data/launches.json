@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T19:09:33.826Z",
+ "generatedAt": "2026-12-26T22:51:36.280Z",
  "siteUrl": "https://benjaminowens612.github.io/spacex-launch-alerts/",
  "categories": [
   {
@@ -104,9 +104,9 @@
    "categories": [
     "starlink"
    ],
-   "status": "Go",
-   "statusName": "Go for Launch",
-   "net": "2026-12-26T20:07:45Z",
+   "status": "In Flight",
+   "statusName": "Launch in Flight",
+   "net": "2026-12-26T22:28:02Z",
    "precision": "exact",
    "precisionName": "Second",
    "windowStart": "2026-12-26T19:18:00Z",
@@ -127,7 +127,7 @@
    "webcastLive": false,
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192320.png",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png",
-   "updated": "2026-12-26T16:06:28Z"
+   "updated": "2026-12-26T22:48:29Z"
   },
   {
    "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
@@ -160,7 +160,7 @@
    "webcastLive": false,
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20260816171423.jpeg",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20260816171423.jpg",
-   "updated": "2026-12-25T06:57:23Z"
+   "updated": "2026-12-26T22:23:57Z"
   },
   {
    "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
@@ -193,7 +193,7 @@
    "webcastLive": false,
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305192320.png",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png",
-   "updated": "2026-12-25T06:57:23Z"
+   "updated": "2026-12-26T22:24:12Z"
   },
   {
    "id": "c277ebf9-3ce3-49d6-b212-2f350a2b89ee",
