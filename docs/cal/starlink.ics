@@ -47,34 +47,24 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3cdb9dee-b5cb-406c-bbd1-06a219930fb7@spacex-launch-alerts
-DTSTAMP:20261226T224829Z
-LAST-MODIFIED:20261226T224829Z
-SEQUENCE:220488509
-SUMMARY:🚀 Falcon 9 · Starlink Group 15-21
+DTSTAMP:20261226T235859Z
+LAST-MODIFIED:20261226T235859Z
+SEQUENCE:220492739
+SUMMARY:✅ Falcon 9 · Starlink Group 15-21
 DTSTART:20261226T222802Z
 DTEND:20261227T022802Z
 LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
-DESCRIPTION:Status: Launch in Flight\nWindow: Sat\, 26 Dec 2026 19:18:00 UT
- C – Sat\, 26 Dec 2026 23:18:00 UTC\nOrbit: Low Earth Orbit\nPad: Space L
- aunch Complex 4E\, Vandenberg SFB\, CA\, USA\n\n▶ Watch live: https://x.
- com/i/broadcasts/2LPEklXbaRzaPX\n\nA batch of 27 satellites for the Starli
- nk mega-constellation - SpaceX's project for space-based Internet communic
- ation system.\n\nCountdown & updates: https://benjaminowens612.github.io/s
- pacex-launch-alerts/#3cdb9dee-b5cb-406c-bbd1-06a219930fb7
+DESCRIPTION:Status: Launch Successful\nWindow: Sat\, 26 Dec 2026 19:18:00 U
+ TC – Sat\, 26 Dec 2026 23:18:00 UTC\nOrbit: Low Earth Orbit\nPad: Space 
+ Launch Complex 4E\, Vandenberg SFB\, CA\, USA\n\n▶ Watch live: https://x
+ .com/i/broadcasts/2LPEklXbaRzaPX\n\nA batch of 27 satellites for the Starl
+ ink mega-constellation - SpaceX's project for space-based Internet communi
+ cation system.\n\nCountdown & updates: https://benjaminowens612.github.io/
+ spacex-launch-alerts/#3cdb9dee-b5cb-406c-bbd1-06a219930fb7
 URL:https://x.com/i/broadcasts/2LPEklXbaRzaPX
 CATEGORIES:starlink
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:T-1h: Falcon 9 · Starlink Group 15-21
-TRIGGER:-PT60M
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:T-10m: Falcon 9 · Starlink Group 15-21
-TRIGGER:-PT10M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:935c53f8-218c-425f-9644-6d083e9aa2fc@spacex-launch-alerts
