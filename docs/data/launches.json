@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T02:04:41.099Z",
+ "generatedAt": "2026-12-28T00:01:40.470Z",
  "siteUrl": "https://benjaminowens612.github.io/spacex-launch-alerts/",
  "categories": [
   {
@@ -28,13 +28,13 @@
    "id": "all",
    "name": "SpaceX Launches",
    "description": "Every SpaceX launch",
-   "count": 61
+   "count": 62
   },
   {
    "id": "no-starlink",
    "name": "SpaceX (no Starlink)",
    "description": "Everything except routine Starlink missions",
-   "count": 59
+   "count": 60
   },
   {
    "id": "notable",
@@ -1893,6 +1893,39 @@
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
    "updated": "2026-11-24T12:38:13Z"
+  },
+  {
+   "id": "d08d8b46-353b-4eee-ab5e-e1385b329008",
+   "name": "Falcon 9 Block 5 | Rivada 11",
+   "mission": "Rivada 11",
+   "vehicle": "Falcon 9",
+   "categories": [
+    "other"
+   ],
+   "status": "TBD",
+   "statusName": "To Be Determined",
+   "net": "2027-12-31T00:00:00Z",
+   "precision": "vague",
+   "precisionName": "Year",
+   "windowStart": "2027-12-31T00:00:00Z",
+   "windowEnd": "2027-12-31T00:00:00Z",
+   "pad": "Space Launch Complex 4E",
+   "padShort": "SLC-4E",
+   "location": "Vandenberg SFB, CA, USA",
+   "site": "Vandenberg",
+   "landing": {
+    "label": "OCISLY",
+    "name": "Of Course I Still Love You",
+    "type": "ASDS"
+   },
+   "orbit": "Polar Orbit",
+   "description": "24 satellites for Rivada's internet constellation.",
+   "probability": null,
+   "webcast": null,
+   "webcastLive": false,
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
+   "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
+   "updated": "2026-11-24T12:38:28Z"
   }
  ]
 }
