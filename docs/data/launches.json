@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T06:01:34.569Z",
+ "generatedAt": "2026-12-29T00:41:30.805Z",
  "siteUrl": "https://benjaminowens612.github.io/spacex-launch-alerts/",
  "categories": [
   {
@@ -28,25 +28,25 @@
    "id": "all",
    "name": "SpaceX Launches",
    "description": "Every SpaceX launch",
-   "count": 62
+   "count": 61
   },
   {
    "id": "no-starlink",
    "name": "SpaceX (no Starlink)",
    "description": "Everything except routine Starlink missions",
-   "count": 60
+   "count": 59
   },
   {
    "id": "notable",
    "name": "SpaceX Notable",
    "description": "Starship, crewed and Falcon Heavy only",
-   "count": 13
+   "count": 12
   },
   {
    "id": "starship",
    "name": "SpaceX Starship",
    "description": "Starship flight tests",
-   "count": 3
+   "count": 2
   },
   {
    "id": "crewed",
@@ -58,44 +58,10 @@
    "id": "starlink",
    "name": "SpaceX Starlink",
    "description": "Starlink missions only",
-   "count": 4
+   "count": 3
   }
  ],
  "launches": [
-  {
-   "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
-   "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
-   "mission": "Starlink Group 31-3 (Starship Flight 16)",
-   "vehicle": "Starship",
-   "categories": [
-    "starlink",
-    "starship"
-   ],
-   "status": "Success",
-   "statusName": "Launch Successful",
-   "net": "2026-12-21T21:13:57Z",
-   "precision": "exact",
-   "precisionName": "Second",
-   "windowStart": "2026-12-21T21:00:00Z",
-   "windowEnd": "2026-12-21T22:15:00Z",
-   "pad": "Orbital Launch Pad 2",
-   "padShort": "OLP 2",
-   "location": "SpaceX Starbase, TX, USA",
-   "site": "Starbase",
-   "landing": {
-    "label": "OLM-B",
-    "name": "Orbital Launch Mount B",
-    "type": "RTLS"
-   },
-   "orbit": "Low Earth Orbit",
-   "description": "16th test flight of the two-stage Starship launch vehicle and 5th flight of Starship V3. 3rd Starship flight to deploy Starlink satellites (Starlink Group 31-3) into Low Earth Orbit. Both the booster and the ship are planned to be returned to their launch site at Pad 2 of Starbase by catching.\r\n\r\nThe ship is expected to fly at an altitude approximately 275 km above Earth and complete approximately 14 orbits around the planet for more than 22 hours, with the ship expected to attempt returning back to Starbase, Texas on its launch pad by pad arms catching.\r\n\r\nThe booster’s primary objective on Flight 16 will be executing a successful launch, ascent, stage separation, boostback burn, and return to the launch site for catch. This will potentially become the 1st ever orbital launch vehicle to fully recover all hardware stages.\r\n\r\nStarship will deliver 24 Starlink V3 satellites to orbit, which aim to greatly expand the network's capacity and user speeds. Each Starlink V3 satellite will add 1 Tbps of capacity to the constellation. 3 of the satellites have been modified with a suite of cameras to scan Starship’s heatshield and transmit imagery down to operators.",
-   "probability": 100,
-   "webcast": "https://www.youtube.com/watch?v=sZ1Q-9AcoAs",
-   "webcastLive": false,
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_42_dur_image_thumbnail_20261118092531.jpeg",
-   "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_42_dur_image_20261118092530.jpeg",
-   "updated": "2026-12-23T23:33:40Z"
-  },
   {
    "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
    "name": "Falcon 9 Block 5 | Starlink Group 15-21",
@@ -585,13 +551,13 @@
    "site": "Cape Canaveral",
    "landing": null,
    "orbit": "Lunar Orbit",
-   "description": "This is the third mission to the Moon for Intuitive Machines with its Nova-C lunar lander. It is to deliver 130 kg of payloads to the lunar surface. This mission also includes a rideshare possibility due to available excess capacity on the launch vehicle.",
+   "description": "This is the third mission to the Moon for Intuitive Machines with its Nova-C lunar lander. It is to deliver 130 kg of payloads to the lunar surface.\r\n\r\nThe launch will also carry Altus-1, Intuitive Machines' first lunar data‑relay satellite designed to relay data between Earth and landers on the Moon's surface. It will also carry 3 NASA payloads.",
    "probability": null,
    "webcast": null,
    "webcastLive": false,
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-   "updated": "2026-08-13T20:57:20Z"
+   "updated": "2026-12-28T21:02:15Z"
   },
   {
    "id": "bb34dbf6-9b46-400a-94d6-a0b6dbd6cb03",
@@ -766,7 +732,7 @@
    "webcastLive": false,
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_on_the_image_thumbnail_20250111100521.jpeg",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_on_the_image_20250111100520.jpg",
-   "updated": "2026-08-22T00:37:57Z"
+   "updated": "2026-12-28T17:39:09Z"
   },
   {
    "id": "02e34864-4363-4056-b884-9d4a7a9cd5e8",
@@ -1622,6 +1588,35 @@
    "updated": "2026-08-15T05:16:27Z"
   },
   {
+   "id": "19b106df-000a-486c-b82f-31574b47866d",
+   "name": "Falcon 9 Block 5 | CAPSTONE 02",
+   "mission": "CAPSTONE 02",
+   "vehicle": "Falcon 9",
+   "categories": [
+    "other"
+   ],
+   "status": "TBD",
+   "statusName": "To Be Determined",
+   "net": "2027-12-31T00:00:00Z",
+   "precision": "vague",
+   "precisionName": "Year",
+   "windowStart": "2027-12-31T00:00:00Z",
+   "windowEnd": "2027-12-31T00:00:00Z",
+   "pad": "Space Launch Complex 40",
+   "padShort": "SLC-40",
+   "location": "Cape Canaveral SFS, FL, USA",
+   "site": "Cape Canaveral",
+   "landing": null,
+   "orbit": "Lunar Orbit",
+   "description": "NASA’s CAPSTONE 02 mission (Cislunar Autonomous Positioning System Technology Operations and Navigation Experiment 02) will demonstrate rendezvous and proximity operations, autonomous navigation, and cis-lunar communication capabilities while continuing to characterize the radiation environment at the Moon. \r\n\r\nBased on the original CAPSTONE mission launched in 2022, CAPSTONE 02 consists of 2 identical spacecraft of approximately 400 kg from Terran Orbital Systems, Inc. Mission operators will conduct a series of rendezvous and proximity operations and loitering – or formation flying – techniques in lunar orbit with each spacecraft to better understand the trajectories of the spacecraft under the simultaneous influence of Earth and Moon's gravitational fields, otherwise known as three-body orbits.   \r\n\r\nThe CAPSTONE 02 mission will use ground tracking measurements, optical sensors, and celestial bodies to help one spacecraft locate and rendezvous with another. The mission will apply  navigation strategies similar to those planned for Orion’s approach to a lunar lander in deep space, helping NASA build confidence in these techniques for future exploration. In addition, the CAPSTONE 02 mission will serve as an operational test bed, enabling testing of three NASA-developed navigation software suites.",
+   "probability": null,
+   "webcast": null,
+   "webcastLive": false,
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
+   "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
+   "updated": "2026-12-28T20:46:19Z"
+  },
+  {
    "id": "c42d6d44-8130-4f38-8ff5-f32e2f566711",
    "name": "Falcon 9 Block 5 | Chinggis Sat",
    "mission": "Chinggis Sat",
@@ -1893,39 +1888,6 @@
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
    "updated": "2026-11-24T12:38:13Z"
-  },
-  {
-   "id": "d08d8b46-353b-4eee-ab5e-e1385b329008",
-   "name": "Falcon 9 Block 5 | Rivada 11",
-   "mission": "Rivada 11",
-   "vehicle": "Falcon 9",
-   "categories": [
-    "other"
-   ],
-   "status": "TBD",
-   "statusName": "To Be Determined",
-   "net": "2027-12-31T00:00:00Z",
-   "precision": "vague",
-   "precisionName": "Year",
-   "windowStart": "2027-12-31T00:00:00Z",
-   "windowEnd": "2027-12-31T00:00:00Z",
-   "pad": "Space Launch Complex 4E",
-   "padShort": "SLC-4E",
-   "location": "Vandenberg SFB, CA, USA",
-   "site": "Vandenberg",
-   "landing": {
-    "label": "OCISLY",
-    "name": "Of Course I Still Love You",
-    "type": "ASDS"
-   },
-   "orbit": "Polar Orbit",
-   "description": "24 satellites for Rivada's internet constellation.",
-   "probability": null,
-   "webcast": null,
-   "webcastLive": false,
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
-   "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-   "updated": "2026-11-24T12:38:28Z"
   }
  ]
 }
