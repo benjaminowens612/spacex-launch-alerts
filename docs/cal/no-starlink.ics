@@ -11,9 +11,9 @@ X-PUBLISHED-TTL:PT15M
 URL:https://benjaminowens612.github.io/spacex-launch-alerts/
 BEGIN:VEVENT
 UID:0825dab9-0f0f-4855-818e-3e88038d5799@spacex-launch-alerts
-DTSTAMP:20261229T122423Z
-LAST-MODIFIED:20261229T122423Z
-SEQUENCE:220710263
+DTSTAMP:20261229T165425Z
+LAST-MODIFIED:20261229T165425Z
+SEQUENCE:220726465
 SUMMARY:🚀 Falcon 9 · USSF-494
 DTSTART:20261230T012811Z
 DTEND:20261230T052811Z
@@ -45,6 +45,38 @@ END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:T-10m: Falcon 9 · USSF-494
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cde8d0ac-6b26-4da7-8c96-58666b0ab26d@spacex-launch-alerts
+DTSTAMP:20261229T203323Z
+LAST-MODIFIED:20261229T203323Z
+SEQUENCE:220739603
+SUMMARY:🚀 Falcon 9 · NROL-159
+DTSTART:20270112T182000Z
+DTEND:20270112T185000Z
+LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
+DESCRIPTION:Status: Go for Launch\nWindow: Tue\, 12 Jan 2027 18:20:00 UTC 
+ – Tue\, 12 Jan 2027 18:50:00 UTC\nOrbit: Low Earth Orbit\nPad: Space Lau
+ nch Complex 4E\, Vandenberg SFB\, CA\, USA\n\n▶ Watch live: https://x.co
+ m/i/broadcasts/2LPVyKPjVJqlvv\n\nSeventeenth batch of satellites for a rec
+ onnaissance satellite constellation built by SpaceX and Northrop Grumman f
+ or the National Reconnaissance Office to provide imaging and other reconna
+ issance capabilities.\n\nCountdown & updates: https://benjaminowens612.git
+ hub.io/spacex-launch-alerts/#cde8d0ac-6b26-4da7-8c96-58666b0ab26d
+URL:https://x.com/i/broadcasts/2LPVyKPjVJqlvv
+CATEGORIES:other
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:T-1h: Falcon 9 · NROL-159
+TRIGGER:-PT60M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:T-10m: Falcon 9 · NROL-159
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
