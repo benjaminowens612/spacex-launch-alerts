@@ -70,6 +70,80 @@ TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:c277ebf9-3ce3-49d6-b212-2f350a2b89ee@spacex-launch-alerts
+DTSTAMP:20261230T152403Z
+LAST-MODIFIED:20261230T152403Z
+SEQUENCE:220807443
+SUMMARY:🚀 [TBC] Falcon 9 · Amazon Leo (LF-05)
+DTSTART:20270107T234900Z
+DTEND:20270108T030600Z
+LOCATION:Space Launch Complex 40\, Cape Canaveral SFS\, FL\, USA
+DESCRIPTION:Status: To Be Confirmed\nWindow: Thu\, 07 Jan 2027 23:49:00 UTC
+  – Fri\, 08 Jan 2027 03:06:00 UTC\nOrbit: Low Earth Orbit\nPad: Space La
+ unch Complex 40\, Cape Canaveral SFS\, FL\, USA\n\nAmazon Leo\, formerly k
+ nown as Project Kuiper\, is a mega constellation of satellites in Low Eart
+ h Orbit designed to offer broadband internet access managed by Kuiper Syst
+ ems LLC\, a subsidiary of Amazon. This constellation is planned to be comp
+ osed of 3\,276 satellites. The satellites are projected to be placed in 98
+  orbital planes in three orbital layers\, one at 590 km\, 610 km and 630 k
+ m altitude.\n\nCountdown & updates: https://benjaminowens612.github.io/spa
+ cex-launch-alerts/#c277ebf9-3ce3-49d6-b212-2f350a2b89ee
+URL:https://benjaminowens612.github.io/spacex-launch-alerts/#c277ebf9-3ce3-
+ 49d6-b212-2f350a2b89ee
+CATEGORIES:other
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:T-1h: Falcon 9 · Amazon Leo (LF-05)
+TRIGGER:-PT60M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:T-10m: Falcon 9 · Amazon Leo (LF-05)
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5ec63207-4b41-4a8c-ad8b-1d8f1d9031fb@spacex-launch-alerts
+DTSTAMP:20261230T152420Z
+LAST-MODIFIED:20261230T152420Z
+SEQUENCE:220807460
+SUMMARY:🚀 [TBC] Falcon 9 · USSF-xxx ("R-10")
+DTSTART:20270110T024500Z
+DTEND:20270110T064500Z
+LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
+DESCRIPTION:Status: To Be Confirmed\nWindow: Sun\, 10 Jan 2027 02:45:00 UTC
+  – Sun\, 10 Jan 2027 06:45:00 UTC\nOrbit: Low Earth Orbit\nPad: Space La
+ unch Complex 4E\, Vandenberg SFB\, CA\, USA\n\nNote: USSF designation TBD.
+ \n\nA classified mission for the United States Space Force\, with a batch 
+ of Starshield satellites for the SDN Backbone program.\n\nThe Space Data N
+ etwork Backbone (SDN Backbone) is a proliferated LEO satellite constellati
+ on which functions as an integrated communication network\, providing robu
+ st\, resilient\, high-capacity\, and low-latency data transport for the Jo
+ int Force. The SDN Backbone works alongside the Space Development Agency
+ ’s (SDA) Transport Layer and will be responsible for high throughput\, l
+ ow latency data backhaul. Together\, these systems will form a unified and
+  open architecture to provide critical data transport for current and futu
+ re Department of War missions.\n\nCountdown & updates: https://benjaminowe
+ ns612.github.io/spacex-launch-alerts/#5ec63207-4b41-4a8c-ad8b-1d8f1d9031fb
+URL:https://benjaminowens612.github.io/spacex-launch-alerts/#5ec63207-4b41-
+ 4a8c-ad8b-1d8f1d9031fb
+CATEGORIES:other
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:T-1h: Falcon 9 · USSF-xxx ("R-10")
+TRIGGER:-PT60M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:T-10m: Falcon 9 · USSF-xxx ("R-10")
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:cde8d0ac-6b26-4da7-8c96-58666b0ab26d@spacex-launch-alerts
 DTSTAMP:20261229T203323Z
 LAST-MODIFIED:20261229T203323Z

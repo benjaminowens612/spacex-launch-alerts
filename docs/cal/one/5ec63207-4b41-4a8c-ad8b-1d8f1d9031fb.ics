@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//spacex-launch-alerts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+URL:https://benjaminowens612.github.io/spacex-launch-alerts/
+BEGIN:VEVENT
+UID:5ec63207-4b41-4a8c-ad8b-1d8f1d9031fb@spacex-launch-alerts
+DTSTAMP:20261230T152420Z
+LAST-MODIFIED:20261230T152420Z
+SEQUENCE:220807460
+SUMMARY:🚀 [TBC] Falcon 9 · USSF-xxx ("R-10")
+DTSTART:20270110T024500Z
+DTEND:20270110T064500Z
+LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
+DESCRIPTION:Status: To Be Confirmed\nWindow: Sun\, 10 Jan 2027 02:45:00 UTC
+  – Sun\, 10 Jan 2027 06:45:00 UTC\nOrbit: Low Earth Orbit\nPad: Space La
+ unch Complex 4E\, Vandenberg SFB\, CA\, USA\n\nNote: USSF designation TBD.
+ \n\nA classified mission for the United States Space Force\, with a batch 
+ of Starshield satellites for the SDN Backbone program.\n\nThe Space Data N
+ etwork Backbone (SDN Backbone) is a proliferated LEO satellite constellati
+ on which functions as an integrated communication network\, providing robu
+ st\, resilient\, high-capacity\, and low-latency data transport for the Jo
+ int Force. The SDN Backbone works alongside the Space Development Agency
+ ’s (SDA) Transport Layer and will be responsible for high throughput\, l
+ ow latency data backhaul. Together\, these systems will form a unified and
+  open architecture to provide critical data transport for current and futu
+ re Department of War missions.\n\nCountdown & updates: https://benjaminowe
+ ns612.github.io/spacex-launch-alerts/#5ec63207-4b41-4a8c-ad8b-1d8f1d9031fb
+URL:https://benjaminowens612.github.io/spacex-launch-alerts/#5ec63207-4b41-
+ 4a8c-ad8b-1d8f1d9031fb
+CATEGORIES:other
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:T-1h: Falcon 9 · USSF-xxx ("R-10")
+TRIGGER:-PT60M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:T-10m: Falcon 9 · USSF-xxx ("R-10")
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
