@@ -6,15 +6,15 @@ METHOD:PUBLISH
 URL:https://benjaminowens612.github.io/spacex-launch-alerts/
 BEGIN:VEVENT
 UID:0825dab9-0f0f-4855-818e-3e88038d5799@spacex-launch-alerts
-DTSTAMP:20261230T011320Z
-LAST-MODIFIED:20261230T011320Z
-SEQUENCE:220756400
+DTSTAMP:20261230T203723Z
+LAST-MODIFIED:20261230T203723Z
+SEQUENCE:220826243
 SUMMARY:🚀 Falcon 9 · USSF-494
-DTSTART:20270104T001100Z
-DTEND:20270104T041100Z
+DTSTART:20270108T230200Z
+DTEND:20270109T030200Z
 LOCATION:Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA
-DESCRIPTION:Status: Go for Launch\nWindow: Mon\, 04 Jan 2027 00:11:00 UTC 
- – Mon\, 04 Jan 2027 04:11:00 UTC\nOrbit: Low Earth Orbit\nPad: Space Lau
+DESCRIPTION:Status: Go for Launch\nWindow: Fri\, 08 Jan 2027 23:02:00 UTC 
+ – Sat\, 09 Jan 2027 03:02:00 UTC\nOrbit: Low Earth Orbit\nPad: Space Lau
  nch Complex 4E\, Vandenberg SFB\, CA\, USA\n\n▶ Watch live: https://x.co
  m/i/broadcasts/2VNzaXJAnLvKld\n\nA classified mission for the United State
  s Space Force\, with a batch of Starshield satellites for the SDN Backbone

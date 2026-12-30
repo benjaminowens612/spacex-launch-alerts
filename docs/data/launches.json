@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T17:37:10.745Z",
+ "generatedAt": "2026-12-30T22:57:08.751Z",
  "siteUrl": "https://benjaminowens612.github.io/spacex-launch-alerts/",
  "categories": [
   {
@@ -96,39 +96,6 @@
    "updated": "2026-12-26T23:58:59Z"
   },
   {
-   "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
-   "name": "Falcon 9 Block 5 | USSF-494",
-   "mission": "USSF-494",
-   "vehicle": "Falcon 9",
-   "categories": [
-    "other"
-   ],
-   "status": "Go",
-   "statusName": "Go for Launch",
-   "net": "2027-01-04T00:11:00Z",
-   "precision": "exact",
-   "precisionName": "Minute",
-   "windowStart": "2027-01-04T00:11:00Z",
-   "windowEnd": "2027-01-04T04:11:00Z",
-   "pad": "Space Launch Complex 4E",
-   "padShort": "SLC-4E",
-   "location": "Vandenberg SFB, CA, USA",
-   "site": "Vandenberg",
-   "landing": {
-    "label": "OCISLY",
-    "name": "Of Course I Still Love You",
-    "type": "ASDS"
-   },
-   "orbit": "Low Earth Orbit",
-   "description": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works alongside the Space Development Agency’s (SDA) Transport Layer and will be responsible for high throughput, low latency data backhaul. Together, these systems will form a unified and open architecture to provide critical data transport for current and future Department of War missions.",
-   "probability": null,
-   "webcast": "https://x.com/i/broadcasts/2VNzaXJAnLvKld",
-   "webcastLive": false,
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20260816171423.jpeg",
-   "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20260816171423.jpg",
-   "updated": "2026-12-30T01:13:20Z"
-  },
-  {
    "id": "c277ebf9-3ce3-49d6-b212-2f350a2b89ee",
    "name": "Falcon 9 Block 5 | Amazon Leo (LF-05)",
    "mission": "Amazon Leo (LF-05)",
@@ -160,6 +127,39 @@
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
    "updated": "2026-12-30T15:24:03Z"
+  },
+  {
+   "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
+   "name": "Falcon 9 Block 5 | USSF-494",
+   "mission": "USSF-494",
+   "vehicle": "Falcon 9",
+   "categories": [
+    "other"
+   ],
+   "status": "Go",
+   "statusName": "Go for Launch",
+   "net": "2027-01-08T23:02:00Z",
+   "precision": "exact",
+   "precisionName": "Minute",
+   "windowStart": "2027-01-08T23:02:00Z",
+   "windowEnd": "2027-01-09T03:02:00Z",
+   "pad": "Space Launch Complex 4E",
+   "padShort": "SLC-4E",
+   "location": "Vandenberg SFB, CA, USA",
+   "site": "Vandenberg",
+   "landing": {
+    "label": "OCISLY",
+    "name": "Of Course I Still Love You",
+    "type": "ASDS"
+   },
+   "orbit": "Low Earth Orbit",
+   "description": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works alongside the Space Development Agency’s (SDA) Transport Layer and will be responsible for high throughput, low latency data backhaul. Together, these systems will form a unified and open architecture to provide critical data transport for current and future Department of War missions.",
+   "probability": null,
+   "webcast": "https://x.com/i/broadcasts/2VNzaXJAnLvKld",
+   "webcastLive": false,
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_thumbnail_20260816171423.jpeg",
+   "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20260816171423.jpg",
+   "updated": "2026-12-30T20:37:23Z"
   },
   {
    "id": "5ec63207-4b41-4a8c-ad8b-1d8f1d9031fb",
