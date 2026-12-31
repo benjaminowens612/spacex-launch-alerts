@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T22:57:08.751Z",
+ "generatedAt": "2026-12-31T19:05:27.812Z",
  "siteUrl": "https://benjaminowens612.github.io/spacex-launch-alerts/",
  "categories": [
   {
@@ -103,13 +103,13 @@
    "categories": [
     "other"
    ],
-   "status": "TBC",
-   "statusName": "To Be Confirmed",
-   "net": "2027-01-07T23:49:00Z",
+   "status": "Go",
+   "statusName": "Go for Launch",
+   "net": "2027-01-07T23:59:00Z",
    "precision": "exact",
    "precisionName": "Minute",
-   "windowStart": "2027-01-07T23:49:00Z",
-   "windowEnd": "2027-01-08T03:06:00Z",
+   "windowStart": "2027-01-07T23:59:00Z",
+   "windowEnd": "2027-01-08T04:10:00Z",
    "pad": "Space Launch Complex 40",
    "padShort": "SLC-40",
    "location": "Cape Canaveral SFS, FL, USA",
@@ -120,13 +120,13 @@
     "type": "ASDS"
    },
    "orbit": "Low Earth Orbit",
-   "description": "Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit designed to offer broadband internet access managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276 satellites. The satellites are projected to be placed in 98 orbital planes in three orbital layers, one at 590 km, 610 km and 630 km altitude.",
+   "description": "Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit designed to offer broadband internet access managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276 satellites. The satellites are projected to be placed in 98 orbital planes in three orbital layers, one at 590 km, 610 km and 630 km altitude.\r\n\r\nThis launch will carry 24 satellites to orbit.",
    "probability": null,
-   "webcast": null,
+   "webcast": "https://x.com/i/broadcasts/2ReNZvEprgWVBZ",
    "webcastLive": false,
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/255bauto255d__image_thumbnail_20240305193628.jpeg",
    "imageLarge": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg",
-   "updated": "2026-12-30T15:24:03Z"
+   "updated": "2026-12-31T18:03:25Z"
   },
   {
    "id": "0825dab9-0f0f-4855-818e-3e88038d5799",

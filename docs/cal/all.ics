@@ -32,27 +32,28 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c277ebf9-3ce3-49d6-b212-2f350a2b89ee@spacex-launch-alerts
-DTSTAMP:20261230T152403Z
-LAST-MODIFIED:20261230T152403Z
-SEQUENCE:220807443
-SUMMARY:🚀 [TBC] Falcon 9 · Amazon Leo (LF-05)
-DTSTART:20270107T234900Z
-DTEND:20270108T030600Z
+DTSTAMP:20261231T180325Z
+LAST-MODIFIED:20261231T180325Z
+SEQUENCE:220903405
+SUMMARY:🚀 Falcon 9 · Amazon Leo (LF-05)
+DTSTART:20270107T235900Z
+DTEND:20270108T041000Z
 LOCATION:Space Launch Complex 40\, Cape Canaveral SFS\, FL\, USA
-DESCRIPTION:Status: To Be Confirmed\nWindow: Thu\, 07 Jan 2027 23:49:00 UTC
-  – Fri\, 08 Jan 2027 03:06:00 UTC\nOrbit: Low Earth Orbit\nPad: Space La
- unch Complex 40\, Cape Canaveral SFS\, FL\, USA\n\nAmazon Leo\, formerly k
- nown as Project Kuiper\, is a mega constellation of satellites in Low Eart
- h Orbit designed to offer broadband internet access managed by Kuiper Syst
- ems LLC\, a subsidiary of Amazon. This constellation is planned to be comp
- osed of 3\,276 satellites. The satellites are projected to be placed in 98
-  orbital planes in three orbital layers\, one at 590 km\, 610 km and 630 k
- m altitude.\n\nCountdown & updates: https://benjaminowens612.github.io/spa
- cex-launch-alerts/#c277ebf9-3ce3-49d6-b212-2f350a2b89ee
-URL:https://benjaminowens612.github.io/spacex-launch-alerts/#c277ebf9-3ce3-
- 49d6-b212-2f350a2b89ee
+DESCRIPTION:Status: Go for Launch\nWindow: Thu\, 07 Jan 2027 23:59:00 UTC 
+ – Fri\, 08 Jan 2027 04:10:00 UTC\nOrbit: Low Earth Orbit\nPad: Space Lau
+ nch Complex 40\, Cape Canaveral SFS\, FL\, USA\n\n▶ Watch live: https://
+ x.com/i/broadcasts/2ReNZvEprgWVBZ\n\nAmazon Leo\, formerly known as Projec
+ t Kuiper\, is a mega constellation of satellites in Low Earth Orbit design
+ ed to offer broadband internet access managed by Kuiper Systems LLC\, a su
+ bsidiary of Amazon. This constellation is planned to be composed of 3\,276
+  satellites. The satellites are projected to be placed in 98 orbital plane
+ s in three orbital layers\, one at 590 km\, 610 km and 630 km altitude.\n\
+ nThis launch will carry 24 satellites to orbit.\n\nCountdown & updates: ht
+ tps://benjaminowens612.github.io/spacex-launch-alerts/#c277ebf9-3ce3-49d6-
+ b212-2f350a2b89ee
+URL:https://x.com/i/broadcasts/2ReNZvEprgWVBZ
 CATEGORIES:other
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
